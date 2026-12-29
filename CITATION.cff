@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+type: software
+message: "Please cite the paper and identify the CONCORD software version or commit you used."
+title: "CONCORD: two-cell recalibration for GWAS fine-mapping"
+version: "0.2.0"
+authors:
+  - family-names: Cui
+    given-names: Kevin
+license: GPL-3.0-only
+keywords:
+  - genetic fine-mapping
+  - linkage disequilibrium
+  - probability calibration
+  - posterior inclusion probability
+preferred-citation:
+  type: conference-paper
+  authors:
+    - family-names: Cui
+      given-names: Kevin
+  title: "Saturated Posterior Inclusion Probabilities Under LD Mismatch: An Aggregation Failure and Its Correction"
+  collection-title: "2026 11th International Conference on Intelligent Informatics and Biomedical Sciences (ICIIBMS)"
+  year: 2026
+  start: 51
+  end: 58
+  doi: 10.1109/ICIIBMS70799.2026.11842223

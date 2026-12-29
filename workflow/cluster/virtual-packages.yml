@@ -1,0 +1,8 @@
+# Virtual packages used when solving the portable linux-64 execution lock.
+# glibc 2.17 is the conservative conda-forge linux-64 compatibility floor; x86_64 avoids
+# accidentally solving for a host-specific Apple Silicon architecture.
+subdirs:
+  linux-64:
+    packages:
+      __glibc: "2.17"
+      __archspec: "1 x86_64"

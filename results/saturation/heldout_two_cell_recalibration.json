@@ -1,0 +1,215 @@
+{
+  "scope": {
+    "question": "does the development-fit two-cell recalibration hold on the 40 sealed held-out loci, applied once without refitting",
+    "estimand": "one-shot ARTIFACT estimate on the held-out population",
+    "not_comparable_to": {
+      "path": "results/saturation/saturation_flag_baselines.json:ladder.iso_pip_by_satflag",
+      "auroc": 0.8772028368994754,
+      "ece": 0.001553298219103763,
+      "why": "Out-of-fold predictions on development loci estimate performance of the fitting procedure. Held-out predictions use one fitted map."
+    },
+    "fit_population": {
+      "roles": [
+        "fit",
+        "cal_iso",
+        "cal_conf"
+      ],
+      "n_loci": 160,
+      "n_rows": 280427,
+      "base_rate": 0.3892991758996102,
+      "rationale": "One isotonic regression per method and saturation cell uses all development loci."
+    },
+    "held_out_population": {
+      "role": "final",
+      "n_loci": 40,
+      "n_rows": 70362,
+      "base_rate": 0.3948295955203093,
+      "n_saturated": 4291
+    },
+    "model": "per-method IsotonicRegression(out_of_bounds='clip', y_min=0, y_max=1) on top_pip, stratified by method x sat_flag",
+    "saturation_definition": "top_pip == 1.0, exact float equality",
+    "refit_on_held_out": false,
+    "threshold_selection": "none",
+    "ece_binning": "ten equal-width bins on [0,1], last bin closed (the paper's binning)",
+    "bootstrap": {
+      "n_boot": 1000,
+      "seed": 0,
+      "cluster": "ld_id",
+      "n_clusters": 40
+    },
+    "split_manifest_sha256": "11d0333b4b55fb5035273a88f6823aa3ee8052be41705169de0731f893142f88"
+  },
+  "fitted_map": {
+    "rsparsepro|sat": {
+      "kind": "isotonic",
+      "n_train": 9031,
+      "base_rate": 0.98593732698483,
+      "n_breakpoints": 1,
+      "X_thresholds": [
+        1.0
+      ],
+      "y_thresholds": [
+        0.98593732698483
+      ],
+      "constant_prediction": 0.98593732698483
+    },
+    "rsparsepro|unsat": {
+      "kind": "isotonic",
+      "n_train": 86969,
+      "base_rate": 0.34106405730777634,
+      "n_breakpoints": 199
+    },
+    "susie_inf|sat": {
+      "kind": "isotonic",
+      "n_train": 8815,
+      "base_rate": 0.05331820760068066,
+      "n_breakpoints": 1,
+      "X_thresholds": [
+        1.0
+      ],
+      "y_thresholds": [
+        0.05331820760068066
+      ],
+      "constant_prediction": 0.05331820760068066
+    },
+    "susie_inf|unsat": {
+      "kind": "isotonic",
+      "n_train": 84419,
+      "base_rate": 0.4004548739027944,
+      "n_breakpoints": 212
+    },
+    "susie_rss|sat": {
+      "kind": "isotonic",
+      "n_train": 735,
+      "base_rate": 0.3659863945578231,
+      "n_breakpoints": 1,
+      "X_thresholds": [
+        1.0
+      ],
+      "y_thresholds": [
+        0.3659863945578231
+      ],
+      "constant_prediction": 0.3659863945578231
+    },
+    "susie_rss|unsat": {
+      "kind": "isotonic",
+      "n_train": 90458,
+      "base_rate": 0.39862698711004,
+      "n_breakpoints": 202
+    }
+  },
+  "fitted_map_note": "Full breakpoints of the development fit are in src/concord/artifacts/two_cell.json.",
+  "held_out_pooled": {
+    "iso_pip_by_satflag_auroc": {
+      "point": 0.8729766410058788,
+      "ci95": [
+        0.8668398348244499,
+        0.8784455869706845
+      ],
+      "se": 0.003016146047314628,
+      "n_clusters": 40,
+      "n_boot": 1000
+    },
+    "iso_pip_by_satflag_ece": {
+      "point": 0.004103320050137166,
+      "ci95": [
+        0.004043958099440449,
+        0.011872670928041881
+      ],
+      "se": 0.0019618253108120176,
+      "n_clusters": 40,
+      "n_boot": 1000
+    },
+    "raw_top_pip_auroc": {
+      "point": 0.8341761867377453,
+      "ci95": [
+        0.823004080510769,
+        0.843882746458766
+      ],
+      "se": 0.005264411478666576,
+      "n_clusters": 40,
+      "n_boot": 1000
+    },
+    "raw_top_pip_ece": {
+      "point": 0.05673047203620369,
+      "ci95": [
+        0.05024566238050338,
+        0.06686972534274924
+      ],
+      "se": 0.004309613004430854,
+      "n_clusters": 40,
+      "n_boot": 1000
+    },
+    "auroc_gain_iso_minus_raw": {
+      "point": 0.0388004542681335,
+      "ci95": [
+        0.030759132309611886,
+        0.0479172750156824
+      ],
+      "se": 0.004434756485711158,
+      "n_clusters": 40,
+      "n_boot": 1000
+    },
+    "ece_improvement_raw_minus_iso": {
+      "point": 0.052627151986066524,
+      "ci95": [
+        0.04199825153626926,
+        0.05802013255150669
+      ],
+      "se": 0.004074618228014677,
+      "n_clusters": 40,
+      "n_boot": 1000
+    }
+  },
+  "held_out_per_method": {
+    "rsparsepro": {
+      "n": 24000,
+      "n_saturated": 2270,
+      "base_rate": 0.4069583333333333,
+      "auroc_iso": 0.8829360867864321,
+      "auroc_raw": 0.8828695214100141,
+      "ece_iso": 0.009090342315892848,
+      "ece_raw": 0.016262549999999994
+    },
+    "susie_inf": {
+      "n": 23283,
+      "n_saturated": 1896,
+      "base_rate": 0.3754670789846669,
+      "auroc_iso": 0.8716166341070071,
+      "auroc_raw": 0.7572327339992784,
+      "ece_iso": 0.004164390165541691,
+      "ece_raw": 0.11879839376040927
+    },
+    "susie_rss": {
+      "n": 23079,
+      "n_saturated": 125,
+      "base_rate": 0.4017505091208458,
+      "auroc_iso": 0.8620506962024802,
+      "auroc_raw": 0.8592665400932977,
+      "ece_iso": 0.007856758729468808,
+      "ece_raw": 0.0423273309713485
+    }
+  },
+  "row_set_cross_check": {
+    "raw_pip_auroc_recomputed": 0.8341761867377453,
+    "raw_pip_auroc_sealed_artifact": 0.8341761867377453,
+    "raw_pip_ece_recomputed": 0.05673047203620369,
+    "raw_pip_ece_sealed_artifact": 0.05673047203620368,
+    "n_rows_sealed_artifact": 70362,
+    "matches": true
+  },
+  "point_estimates": {
+    "iso_auroc": 0.8729766410058788,
+    "iso_ece": 0.004103320050137166,
+    "iso_brier": 0.13637861505175589,
+    "raw_auroc": 0.8341761867377453,
+    "raw_ece": 0.05673047203620369,
+    "raw_brier": 0.16398604623916763
+  },
+  "inputs": {
+    "data/derived/trust_table.parquet": "d562cc322c0349a235a1aa7726607c2a7efb1e66677491649afd9ecc2c76cae4",
+    "config/frozen_locus_split.json": "104a05144a3c939cacee4f9afc88cd7b233dcb7cc4e139fb28ff05de2e728fbb",
+    "results/studies/M4.1_sealed_final_eval/sealed_final_results.json": "2bc67c88b5edecf2e15cfc4c9653480e065b64ac72cbbe571de09ef1157cf226"
+  },
+  "produced_by": "analysis/saturation/heldout.py"
+}

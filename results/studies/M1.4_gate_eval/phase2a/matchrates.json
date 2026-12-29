@@ -1,0 +1,150 @@
+{
+  "floor": 0.99,
+  "loci": [
+    {
+      "prefix": "chr1_150000001_153000001",
+      "p": 3000,
+      "match_rate": 1.0,
+      "eligible_maf_ge_0p01": 1352
+    },
+    {
+      "prefix": "chr2_145000001_148000001",
+      "p": 3000,
+      "match_rate": 1.0,
+      "eligible_maf_ge_0p01": 1506
+    },
+    {
+      "prefix": "chr1_117000001_120000001",
+      "p": 3000,
+      "match_rate": 1.0,
+      "eligible_maf_ge_0p01": 1502
+    },
+    {
+      "prefix": "chr7_117000001_120000001",
+      "p": 3000,
+      "match_rate": 1.0,
+      "eligible_maf_ge_0p01": 1542
+    },
+    {
+      "prefix": "chr11_133000001_136000001",
+      "p": 3000,
+      "match_rate": 1.0,
+      "eligible_maf_ge_0p01": 1853
+    },
+    {
+      "prefix": "chr21_47000001_50000001",
+      "p": 3000,
+      "match_rate": 1.0,
+      "eligible_maf_ge_0p01": 1787
+    },
+    {
+      "prefix": "chr17_15000001_18000001",
+      "p": 3000,
+      "match_rate": 1.0,
+      "eligible_maf_ge_0p01": 1349
+    },
+    {
+      "prefix": "chr21_31000001_34000001",
+      "p": 3000,
+      "match_rate": 1.0,
+      "eligible_maf_ge_0p01": 1426
+    },
+    {
+      "prefix": "chr13_54000001_57000001",
+      "p": 3000,
+      "match_rate": 1.0,
+      "eligible_maf_ge_0p01": 1797
+    },
+    {
+      "prefix": "chr4_154000001_157000001",
+      "p": 3000,
+      "match_rate": 1.0,
+      "eligible_maf_ge_0p01": 1635
+    },
+    {
+      "prefix": "chr22_37000001_40000001",
+      "p": 3000,
+      "match_rate": 1.0,
+      "eligible_maf_ge_0p01": 1632
+    },
+    {
+      "prefix": "chr5_73000001_76000001",
+      "p": 3000,
+      "match_rate": 1.0,
+      "eligible_maf_ge_0p01": 1447
+    },
+    {
+      "prefix": "chr20_14000001_17000001",
+      "p": 3000,
+      "match_rate": 1.0,
+      "eligible_maf_ge_0p01": 1524
+    },
+    {
+      "prefix": "chr10_55000001_58000001",
+      "p": 3000,
+      "match_rate": 1.0,
+      "eligible_maf_ge_0p01": 1424
+    },
+    {
+      "prefix": "chr15_57000001_60000001",
+      "p": 3000,
+      "match_rate": 1.0,
+      "eligible_maf_ge_0p01": 1481
+    },
+    {
+      "prefix": "chr10_125000001_128000001",
+      "p": 3000,
+      "match_rate": 1.0,
+      "eligible_maf_ge_0p01": 1702
+    },
+    {
+      "prefix": "chr13_112000001_115000001",
+      "p": 3000,
+      "match_rate": 1.0,
+      "eligible_maf_ge_0p01": 1621
+    },
+    {
+      "prefix": "chr16_88000001_91000001",
+      "p": 3000,
+      "match_rate": 1.0,
+      "eligible_maf_ge_0p01": 1483
+    },
+    {
+      "prefix": "chr19_48000001_51000001",
+      "p": 3000,
+      "match_rate": 1.0,
+      "eligible_maf_ge_0p01": 1842
+    },
+    {
+      "prefix": "chr19_50000001_53000001",
+      "p": 3000,
+      "match_rate": 1.0,
+      "eligible_maf_ge_0p01": 1388
+    },
+    {
+      "prefix": "chr21_28000001_31000001",
+      "p": 3000,
+      "match_rate": 1.0,
+      "eligible_maf_ge_0p01": 1778
+    },
+    {
+      "prefix": "chr5_7000001_10000001",
+      "p": 3000,
+      "match_rate": 1.0,
+      "eligible_maf_ge_0p01": 1924
+    },
+    {
+      "prefix": "chr7_146000001_149000001",
+      "p": 3000,
+      "match_rate": 1.0,
+      "eligible_maf_ge_0p01": 1565
+    },
+    {
+      "prefix": "chr7_18000001_21000001",
+      "p": 3000,
+      "match_rate": 1.0,
+      "eligible_maf_ge_0p01": 1879
+    }
+  ],
+  "min_rate": 1.0
+}

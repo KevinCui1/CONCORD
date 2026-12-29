@@ -1,0 +1,53 @@
+{
+  "schema_version": "concord-dgpv2-gate-adjudication-provenance-v2",
+  "milestone": "M2.5 multi-causal gate adjudication",
+  "adjudication_date_utc": "2026-07-20",
+  "source_release": "CONCORD v0.1.0 publication snapshot",
+  "run": {
+    "run_id": "dgpv2-prod-v1",
+    "campaign_path": "results/studies/M2.4_multicausal_production/production_campaign.frozen.json",
+    "campaign_sha256": "e15e96b5bc4ad8ff65e37387689503b7bcaed48079bca13154d2558fe4392303",
+    "image_digest": "sha256:90fcc39861b196a128622e08d3590f98303bed8d63df59b2e16fc5ce09a0dfb7",
+    "linux_lock_sha256": "54cde2fa5cdbdb15d936700214200176022b33b05089f7e671ae17d2aa7e78a8"
+  },
+  "implementation": {
+    "stage_a_map": {
+      "path": "workflow/cluster/eval_dgpv2_locus.py",
+      "sha256": "25dd82619866cf5606c64d6793babee2861b88a0d51e07b8d379f67161e9dca6",
+      "prior_recorded_sha256": "7eb399cd3074aa676a68b9da864f930d36bd9bdcaf77bb7207256e517873678e"
+    },
+    "stage_b_reduce": {
+      "path": "workflow/cluster/eval_dgpv2_reduce.py",
+      "sha256": "dd7aba56f91d2dca8eb783f9ed139dd54ab8daad22dff9b86c38c31a75c71539",
+      "prior_recorded_sha256": "c6033cc4f363a1afa15b3373203b0cf799ed79c76a8614a4d44f4647210ec285"
+    }
+  },
+  "frozen_models_scored_without_refitting": {
+    "concord_trust.joblib": "cd64b5818b5d499548f0a8409380d0535ae8d38d7445883a0893f85411408b67",
+    "concord_resolve.joblib": "900fdebba3e9d7f3a895abf1075ae8259d807ddfbb6b115c5b2d3ee04459f6c2",
+    "split_manifest_sha256": "11d0333b4b55fb5035273a88f6823aa3ee8052be41705169de0731f893142f88"
+  },
+  "verified_population": {
+    "n_loci": 200,
+    "n_cells": 7200,
+    "n_replicates": 360000,
+    "n_method_records": 1080000,
+    "artifacts_rehashed": 1447200,
+    "hash_mismatches": 0,
+    "diagnostic_bindings_verified": 360000
+  },
+  "environment": {
+    "stage_a": "workflow/cluster/locks/conda-linux-64.lock and recorded image digest",
+    "stage_b": "env/concord-selector.lock.yml"
+  },
+  "reproduction": {
+    "stage_a": "python -m workflow.cluster.eval_dgpv2_locus --help",
+    "stage_b": "python -m workflow.cluster.eval_dgpv2_reduce --eval-dir results/work/eval --out-dir results/work/multicausal --production-summary results/studies/M2.4_multicausal_production/production_summary.json",
+    "tests": "pytest tests/integration/test_eval_dgpv2.py -q"
+  },
+  "limitations": [
+    "The 1,447,200 raw Stage-A artifacts require external archival storage and are not tracked in Git.",
+    "The implementation paths refer to the public package layout. The frozen campaign identifies its historical software environment.",
+    "The arithmetic cross-check reuses the Stage-A dataframe and is not an independent raw-data read."
+  ]
+}

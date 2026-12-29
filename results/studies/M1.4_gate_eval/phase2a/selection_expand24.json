@@ -1,0 +1,316 @@
+{
+  "base_seed": 20260604,
+  "candidate_pool": 48,
+  "determinism_check": {
+    "current_is_subset_of_expanded": true,
+    "current_manifest_equals_stratified_select_at_current_size": true
+  },
+  "full_selected": [
+    {
+      "block_p": 19201,
+      "ld_density_proxy": 46147.92198323004,
+      "ld_tertile": 0,
+      "npz_size": 886086250,
+      "prefix": "chr1_150000001_153000001",
+      "snp_density_proxy": 5508.306526241572,
+      "snp_tertile": 0,
+      "window_span_bp": 544632
+    },
+    {
+      "block_p": 15780,
+      "ld_density_proxy": 37211.94562737642,
+      "ld_tertile": 0,
+      "npz_size": 587204502,
+      "prefix": "chr2_145000001_148000001",
+      "snp_density_proxy": 5268.528096182249,
+      "snp_tertile": 0,
+      "window_span_bp": 569419
+    },
+    {
+      "block_p": 18849,
+      "ld_density_proxy": 45426.96556846517,
+      "ld_tertile": 0,
+      "npz_size": 856252874,
+      "prefix": "chr1_117000001_120000001",
+      "snp_density_proxy": 6890.2158934313275,
+      "snp_tertile": 1,
+      "window_span_bp": 435400
+    },
+    {
+      "block_p": 17787,
+      "ld_density_proxy": 42197.266486759996,
+      "ld_tertile": 0,
+      "npz_size": 750562779,
+      "prefix": "chr7_117000001_120000001",
+      "snp_density_proxy": 6576.654192945881,
+      "snp_tertile": 1,
+      "window_span_bp": 456159
+    },
+    {
+      "block_p": 16053,
+      "ld_density_proxy": 38081.64100168193,
+      "ld_tertile": 0,
+      "npz_size": 611324583,
+      "prefix": "chr11_133000001_136000001",
+      "snp_density_proxy": 10552.530496813137,
+      "snp_tertile": 2,
+      "window_span_bp": 284292
+    },
+    {
+      "block_p": 9205,
+      "ld_density_proxy": 18536.99228680065,
+      "ld_tertile": 0,
+      "npz_size": 170633014,
+      "prefix": "chr21_47000001_50000001",
+      "snp_density_proxy": 8807.05503822262,
+      "snp_tertile": 2,
+      "window_span_bp": 340636
+    },
+    {
+      "block_p": 20174,
+      "ld_density_proxy": 49107.34118171904,
+      "ld_tertile": 1,
+      "npz_size": 990691501,
+      "prefix": "chr17_15000001_18000001",
+      "snp_density_proxy": 6295.947298723811,
+      "snp_tertile": 0,
+      "window_span_bp": 476497
+    },
+    {
+      "block_p": 22173,
+      "ld_density_proxy": 54045.11017904659,
+      "ld_tertile": 1,
+      "npz_size": 1198342228,
+      "prefix": "chr21_31000001_34000001",
+      "snp_density_proxy": 6566.44807690624,
+      "snp_tertile": 0,
+      "window_span_bp": 456868
+    },
+    {
+      "block_p": 19856,
+      "ld_density_proxy": 48032.067687348914,
+      "ld_tertile": 1,
+      "npz_size": 953724736,
+      "prefix": "chr13_54000001_57000001",
+      "snp_density_proxy": 7409.529643058258,
+      "snp_tertile": 1,
+      "window_span_bp": 404884
+    },
+    {
+      "block_p": 22005,
+      "ld_density_proxy": 53936.10552147239,
+      "ld_tertile": 1,
+      "npz_size": 1186864002,
+      "prefix": "chr4_154000001_157000001",
+      "snp_density_proxy": 7296.642571531419,
+      "snp_tertile": 1,
+      "window_span_bp": 411148
+    },
+    {
+      "block_p": 21692,
+      "ld_density_proxy": 53116.04817444219,
+      "ld_tertile": 1,
+      "npz_size": 1152193317,
+      "prefix": "chr22_37000001_40000001",
+      "snp_density_proxy": 8393.181379447336,
+      "snp_tertile": 2,
+      "window_span_bp": 357433
+    },
+    {
+      "block_p": 21695,
+      "ld_density_proxy": 52963.4558193132,
+      "ld_tertile": 1,
+      "npz_size": 1149042174,
+      "prefix": "chr5_73000001_76000001",
+      "snp_density_proxy": 8588.384496248307,
+      "snp_tertile": 2,
+      "window_span_bp": 349309
+    },
+    {
+      "block_p": 22148,
+      "ld_density_proxy": 54222.64330865089,
+      "ld_tertile": 2,
+      "npz_size": 1200923104,
+      "prefix": "chr20_14000001_17000001",
+      "snp_density_proxy": 6391.219316821263,
+      "snp_tertile": 0,
+      "window_span_bp": 469394
+    },
+    {
+      "block_p": 24926,
+      "ld_density_proxy": 61190.161999518576,
+      "ld_tertile": 2,
+      "npz_size": 1525225978,
+      "prefix": "chr10_55000001_58000001",
+      "snp_density_proxy": 7252.68349289237,
+      "snp_tertile": 1,
+      "window_span_bp": 413640
+    },
+    {
+      "block_p": 22406,
+      "ld_density_proxy": 55018.235561903064,
+      "ld_tertile": 2,
+      "npz_size": 1232738586,
+      "prefix": "chr15_57000001_60000001",
+      "snp_density_proxy": 8092.469956705286,
+      "snp_tertile": 1,
+      "window_span_bp": 370715
+    },
+    {
+      "block_p": 23133,
+      "ld_density_proxy": 56863.47049669304,
+      "ld_tertile": 2,
+      "npz_size": 1315422663,
+      "prefix": "chr10_125000001_128000001",
+      "snp_density_proxy": 8246.538515458136,
+      "snp_tertile": 2,
+      "window_span_bp": 363789
+    },
+    {
+      "block_p": 24065,
+      "ld_density_proxy": 59184.364429669644,
+      "ld_tertile": 2,
+      "npz_size": 1424271730,
+      "prefix": "chr13_112000001_115000001",
+      "snp_density_proxy": 9969.029548203582,
+      "snp_tertile": 2,
+      "window_span_bp": 300932
+    },
+    {
+      "block_p": 22208,
+      "ld_density_proxy": 54558.49824387608,
+      "ld_tertile": 2,
+      "npz_size": 1211635129,
+      "prefix": "chr16_88000001_91000001",
+      "snp_density_proxy": 8498.992869344982,
+      "snp_tertile": 2,
+      "window_span_bp": 352983
+    },
+    {
+      "block_p": 24603,
+      "ld_density_proxy": 60550.07629150917,
+      "ld_tertile": 2,
+      "npz_size": 1489713527,
+      "prefix": "chr19_48000001_51000001",
+      "snp_density_proxy": 8885.887433577991,
+      "snp_tertile": 2,
+      "window_span_bp": 337614
+    },
+    {
+      "block_p": 25103,
+      "ld_density_proxy": 61466.21814125802,
+      "ld_tertile": 2,
+      "npz_size": 1542986474,
+      "prefix": "chr19_50000001_53000001",
+      "snp_density_proxy": 8755.417414525238,
+      "snp_tertile": 2,
+      "window_span_bp": 342645
+    },
+    {
+      "block_p": 22452,
+      "ld_density_proxy": 55037.70256547301,
+      "ld_tertile": 2,
+      "npz_size": 1235706498,
+      "prefix": "chr21_28000001_31000001",
+      "snp_density_proxy": 8185.293210844969,
+      "snp_tertile": 2,
+      "window_span_bp": 366511
+    },
+    {
+      "block_p": 24112,
+      "ld_density_proxy": 59234.12470968812,
+      "ld_tertile": 2,
+      "npz_size": 1428253215,
+      "prefix": "chr5_7000001_10000001",
+      "snp_density_proxy": 9438.295569664058,
+      "snp_tertile": 2,
+      "window_span_bp": 317854
+    },
+    {
+      "block_p": 24602,
+      "ld_density_proxy": 60525.653361515324,
+      "ld_tertile": 2,
+      "npz_size": 1489052124,
+      "prefix": "chr7_146000001_149000001",
+      "snp_density_proxy": 9211.807080194922,
+      "snp_tertile": 2,
+      "window_span_bp": 325669
+    },
+    {
+      "block_p": 23389,
+      "ld_density_proxy": 57573.60755055796,
+      "ld_tertile": 2,
+      "npz_size": 1346589107,
+      "prefix": "chr7_18000001_21000001",
+      "snp_density_proxy": 9544.68663203006,
+      "snp_tertile": 2,
+      "window_span_bp": 314311
+    }
+  ],
+  "n_new": 6,
+  "n_prior": 18,
+  "new_loci": [
+    {
+      "block_p": 23133,
+      "ld_density_proxy": 56863.47049669304,
+      "ld_tertile": 2,
+      "npz_size": 1315422663,
+      "prefix": "chr10_125000001_128000001",
+      "snp_density_proxy": 8246.538515458136,
+      "snp_tertile": 2,
+      "window_span_bp": 363789
+    },
+    {
+      "block_p": 24065,
+      "ld_density_proxy": 59184.364429669644,
+      "ld_tertile": 2,
+      "npz_size": 1424271730,
+      "prefix": "chr13_112000001_115000001",
+      "snp_density_proxy": 9969.029548203582,
+      "snp_tertile": 2,
+      "window_span_bp": 300932
+    },
+    {
+      "block_p": 25103,
+      "ld_density_proxy": 61466.21814125802,
+      "ld_tertile": 2,
+      "npz_size": 1542986474,
+      "prefix": "chr19_50000001_53000001",
+      "snp_density_proxy": 8755.417414525238,
+      "snp_tertile": 2,
+      "window_span_bp": 342645
+    },
+    {
+      "block_p": 22452,
+      "ld_density_proxy": 55037.70256547301,
+      "ld_tertile": 2,
+      "npz_size": 1235706498,
+      "prefix": "chr21_28000001_31000001",
+      "snp_density_proxy": 8185.293210844969,
+      "snp_tertile": 2,
+      "window_span_bp": 366511
+    },
+    {
+      "block_p": 24602,
+      "ld_density_proxy": 60525.653361515324,
+      "ld_tertile": 2,
+      "npz_size": 1489052124,
+      "prefix": "chr7_146000001_149000001",
+      "snp_density_proxy": 9211.807080194922,
+      "snp_tertile": 2,
+      "window_span_bp": 325669
+    },
+    {
+      "block_p": 23389,
+      "ld_density_proxy": 57573.60755055796,
+      "ld_tertile": 2,
+      "npz_size": 1346589107,
+      "prefix": "chr7_18000001_21000001",
+      "snp_density_proxy": 9544.68663203006,
+      "snp_tertile": 2,
+      "window_span_bp": 314311
+    }
+  ],
+  "parent": "selection.json",
+  "target_total": 24
+}

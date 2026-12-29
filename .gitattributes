@@ -1,0 +1,5 @@
+LICENSES/CC-BY-4.0.txt -whitespace
+src/concord/methods/_vendor/susieinf.py -whitespace
+*.csv -text -whitespace
+*.parquet binary
+*.joblib binary

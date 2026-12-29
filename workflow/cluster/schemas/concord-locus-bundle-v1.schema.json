@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://concord.local/schemas/concord-locus-bundle-v1.schema.json",
+  "title": "CONCORD immutable locus bundle",
+  "type": "object",
+  "required": [
+    "schema_version", "index", "locus_id", "n_variants", "variant_ids_sha256",
+    "matrix_hashes", "maf_fit_policy", "matrix_files", "source_provenance", "files",
+    "bundle_sha256"
+  ],
+  "properties": {
+    "schema_version": {"const": "concord-locus-bundle-v1"},
+    "index": {"type": "integer", "minimum": 0},
+    "locus_id": {"type": "string", "minLength": 1},
+    "n_variants": {"type": "integer", "minimum": 5},
+    "variant_ids_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "matrix_hashes": {"type": "object"},
+    "maf_fit_policy": {"const": "reuse_maf_gen_all_tiers"},
+    "matrix_files": {"type": "object"},
+    "source_provenance": {"type": "object"},
+    "files": {"type": "object"},
+    "bundle_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+  }
+}

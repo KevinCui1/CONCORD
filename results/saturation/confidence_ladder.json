@@ -1,0 +1,64 @@
+{
+  "scope": {
+    "question": "Conditional on the confidence SuSiE-inf reports, how often is its top-ranked variant the planted causal variant, and how often does its reported 95% credible set contain it?",
+    "source_parquet": "data/derived/per_run_diagnostics.parquet",
+    "population": "frozen 160-locus development partition",
+    "method": "susie_inf",
+    "n_rows_all_methods": 288000,
+    "n_rows_method_completed": 93234,
+    "completion_filter": "status == 'ok'",
+    "recovery_definition": "argmax-PIP variant equals the planted causal variant, ties broken by lowest variant index"
+  },
+  "bins": [
+    {
+      "key": "lt_0.5",
+      "label": "< 0.5",
+      "top_pip_lo": 0.0,
+      "top_pip_hi": 0.5,
+      "n": 52439,
+      "recovery": 0.17689124506569537,
+      "causal_in_cs95": 0.9389195064741891,
+      "median_pip_sum": 9.97404079112411
+    },
+    {
+      "key": "0.5_0.9",
+      "label": "0.5-0.9",
+      "top_pip_lo": 0.5,
+      "top_pip_hi": 0.9,
+      "n": 13014,
+      "recovery": 0.582449669586599,
+      "causal_in_cs95": 0.9663439372982942,
+      "median_pip_sum": 9.973882911394229
+    },
+    {
+      "key": "0.9_0.99",
+      "label": "0.9-0.99",
+      "top_pip_lo": 0.9,
+      "top_pip_hi": 0.99,
+      "n": 4475,
+      "recovery": 0.823463687150838,
+      "causal_in_cs95": 0.9474860335195531,
+      "median_pip_sum": 9.974026551804377
+    },
+    {
+      "key": "0.99_1.0",
+      "label": "0.99-1.0",
+      "top_pip_lo": 0.99,
+      "top_pip_hi": 1.0,
+      "n": 14491,
+      "recovery": 0.9153957628873094,
+      "causal_in_cs95": 0.9717755848457663,
+      "median_pip_sum": 9.973961360864879
+    },
+    {
+      "key": "eq_1.0",
+      "label": "exactly 1.0",
+      "top_pip_lo": 1.0,
+      "top_pip_hi": null,
+      "n": 8815,
+      "recovery": 0.05331820760068066,
+      "causal_in_cs95": 0.16324446965399886,
+      "median_pip_sum": 2.0000329657135634
+    }
+  ]
+}

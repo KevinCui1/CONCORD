@@ -1,0 +1,301 @@
+# CONCORD gate configuration
+# ============================================================================
+# Analysis criteria used by the CONCORD evaluators. This file records gate
+# definitions, selector-utility rules, threshold rationales, and the M1
+# statistics used to resolve the recovery margin.
+#
+# configuration_status semantics:
+# - RECORDED: the value used by the released analysis.
+# - PENDING_M1: not yet finalizable, as it depends on M1 data that does not exist currently.
+#   Resolved AFTER M1 produces the single-causal cell, using ONLY the admissible-M1-statistics allowlist below.
+#
+# anchor_type semantics:
+# - definitional: threshold that is necessitated by the design of the project itself.
+# - meaningfulness_blind: thresholds are meaningfulness scientifically/practically; blind = thresholds aren't defined to corroborate CONCORD outputs.
+# - detectability: must be precise enough to measure differences/values over simulation noiseness; M1 values needed to benchmark the detectability margin.
+# - external_convention: standard fine-mapping operating point common in the field
+# - external_scale: external interpretation scale (ex: Landis-Koch for Cohen’s kappa).
+# ============================================================================
+
+meta:
+  project: CONCORD
+  step: "Phase-0 M1.0 (scaffold / preflight / gate-config setup)"
+  date_created: "2026-06-04"
+  evaluates_a_gate: false
+
+gates:
+  G1a:
+    name: "No-causal null cell"
+    milestone: M1
+    configuration_status: RECORDED
+    anchor_type: definitional
+    description: >
+      Zero causal variants. Tests false positives and PIP inflation, NOT
+      coverage (coverage is undefined with no causal variant and is NOT
+      computed). Spurious signal is defined method-aware, under each method's
+      own native confident-reporting convention. A low-confidence set object
+      that does not clear the method's own reporting threshold is NOT spurious.
+    criteria:
+      confident_false_positive_rate:
+        rule: "<= 0.05" # per method, averaged across loci
+        definition: >
+          The fraction of simulation runs in which the method reports a credible set
+          passing ITS OWN purity/coverage reporting threshold (ex: a
+          SuSiE-family CS clearing the min-r2/purity filter) OR containing any variant with PIP >= 0.5.
+      pip_inflation_fraction_ge_0_5:
+        rule: "~ 0" # fraction of variants with PIP >= 0.5; catches cases of PIP inflation (one simulation -> multiple >= 0.5 PIPs)
+      mean_pip:
+        rule: "<= 0.02" # averaged across loci, catches low-level PIP inflation
+      coverage:
+        rule: "NOT COMPUTED" # no causal variant in simulations
+    on_fail: "debug the harness (confident signal on pure noise = mis-plumbed/miscalibrated)."
+
+  G1b:
+    name: "Known-single-causal, matched-LD, well-powered cell"
+    milestone: M1
+    configuration_status: RECORDED
+    anchor_type: definitional
+    description: >
+      Exactly one causal variant w/ a strong enough effect size alongside the
+      matched (favorable) UKB-derived LD reference.
+      Metric = empirical 95% CS coverage per method averaged across loci. Lower & higher bounds defined, but the
+      hard gate is the LOWER bound only. The method producing overconfident (and thus untrustworthy) CSs is much worse than the method over-conservative CSs.
+      Essentially a coverage evaluation gate, as outlined in criteria:
+    criteria:
+      coverage_hard_floor:
+        rule: ">= 0.93" # hard floor
+        on_fail: "debug potential failure points (variant alignment, allele orientation), verify harness setup"
+      coverage_conservative_flag:
+        rule: "> 0.97 -> flag as over-conservatism / resolution loss; NOT an auto-fail"
+        not_auto_fail_unless: >
+          Carries a harness-error signature (e.g. coverage =~ 1.0 with CS containing literally all or almost all variants): debug.
+        report_alongside: "median CS size (large CS inflates coverage at the cost of resolution/precision)"
+
+  G2:
+    name: "Method-divergence"
+    milestone: M2
+    configuration_status: RECORDED
+    anchor_type: meaningfulness_blind
+    note_on_anchor: "The threshold magnitude follows the stated scientific criterion; M1 characterizes the simulation noise floor."
+    criteria:
+      per_cell_divergence:
+        rule: "delta_coverage > 0.05 OR delta_FDR > 0.10"  # FDR: false discovery rate
+        # method-pair comparisons within a cell (defined as one unique set of stress conditions); as cell is divergent if a method pair differs enough on the two metrics.
+        # if passes, this cell becomes a candidate for the breadth check
+      breadth:
+        rule: >
+          >= 3 cells significant after BH spanning >= 2 distinct stress factors, OR a monotone divergence across a stress factor's levels.
+        # way 1: Benjamini-Hochberg correction prevents lucky differences from being considered divergence
+        # way 2: method divergence is directly proportional w/ a stress factor's severity
+        replaces: "the earlier arbitrary '>= 3 cells' (kills the '3 variants of one stress factor' loophole)"
+    on_pass: "proceed to G3."
+    on_fail: >
+      Reassess the stress grid and narrow the benchmark claims if the configured
+      divergence criterion is not met.
+
+  G3:
+    name: "Selector lift (Stage-1 core, 3-method label space)"
+    milestone: M3
+    configuration_status: RECORDED
+    label_space: "Stage-1 core only: {susie_rss, susie_inf, rsparsepro, abstain}"
+    scope_note: "G3 evaluates a three-method selector only. Any eight-method claim depends on a separate G3b analysis."
+    criteria:
+      selector_lift_auroc:
+        rule: ">= 0.05 AUROC over the BEST heuristic baseline (1)-(7)"
+        anchor_type: meaningfulness_blind
+        additional_anchor: "DeLong power calculation for the expected test-locus count and label balance."
+        alt_metric_if_labels_unstable: "abstain-aware decision-quality (see label_stability downgrade)"
+      permutation_control_auroc:
+        rule: "<= 0.55"             # AUROC must collapse under within-cell label permutation
+        anchor_type: definitional
+      cross_utility_label_agreement_rate:
+        rule: ">= 0.70"             # raw agreement RATE across utilities (DISTINCT from kappa below)
+        anchor_type: meaningfulness_blind
+        distinct_from: "label_stability_kappa (external_scale downgrade rule); these are two different quantities, see note."
+    on_pass: "Proceed to G3b (expand methods) and pursue G4 in parallel."
+    on_fail: "Drop concord-pick. G4 is unaffected (depends on G2, not G3); project stops only if G4 ALSO fails."
+
+  G3b:
+    name: "Expanded-method selector validation (full 8-method + abstain label space)"
+    milestone: "after Stage-2/3 methods added"
+    configuration_status: RECORDED
+    label_space: "Full: {susie_rss, susie_inf, susie_ash, finemap_inf, carma, rsparsepro, h2d2, sbayesrc, abstain}"
+    requirement: "The ENTIRE selector pipeline is re-run on the full label space; ALL must pass there, not just on the 3-method core."
+    criteria:
+      label_stability:
+        rule: ">= 0.70"
+      permutation_leakage_control:
+        rule: "<= 0.55"
+      heuristic_baseline_lift_auroc:
+        rule: ">= 0.05 AUROC"
+      cfp_non_collapse:
+        rule: "classifier must NOT collapse to a single dominant label under comparator-favoring-placement cells"
+    on_pass: "The 'selection among eight methods' claim is licensed."
+    on_fail: "Eight-method selector claim is NOT made; report the selector only over the subset that passed, stating the restriction explicitly."
+
+  G4:
+    name: "Trust-score calibration"
+    milestone: M4
+    configuration_status: RECORDED
+    anchor_type: definitional
+    gating_dependency: "Gated behind G2 ONLY (needs benchmark true-causal labels + method PIPs + diagnostic features, NOT the selector). Pursued in parallel with / independent of G3."
+    criteria:
+      ece_improvement_over_raw_pip:
+        rule: ">= 0.02 absolute"    # on held-out fold
+      conformal_80_coverage:
+        rule: ">= 0.78"             # empirical coverage of the nominal 80% interval
+    on_pass: "Release the trust-score head."
+    on_fail: "Do not release the trust-score head. Retain only components that passed their own criteria."
+
+  G5:
+    name: "Real-data sanity"
+    milestone: M6
+    configuration_status: RECORDED
+    anchor_type: external_convention
+    framing: "Practical-consistency only; NOT a coverage/accuracy/causal-recovery measurement."
+    criteria:
+      concord_pick_vs_good_cs_agreement:
+        rule: ">= 0.60"             # on the UKBB near-in-sample arm
+      finngen_cross_cohort_jaccard:
+        rule: ">= 0.30 at PIP >= 0.5"
+    on_pass: "Record the real-data analysis as a consistency observation."
+    on_fail: "Document discordance carefully; report it as a finding."
+
+# ---------------------------------------------------------------------------
+# SELECTOR UTILITY / LABEL DEFINITION
+# Defines the concord-pick training label used by the released analysis.
+# ---------------------------------------------------------------------------
+selector_utility:
+  primary_selection_target:
+    metric: "power at PIP >= 0.9"
+    definition: "fraction of true causal variants assigned PIP >= 0.9 by that method (per locus instance, averaged over reps)"
+    not_equal_to: "95%-CS recall (CS-recall and high-PIP power are distinct and reported separately, never conflated)"
+  hard_constraints:                  # both evaluated as separate quantities on separate axes
+    fdr_constraint:
+      rule: "empirical false-discovery proportion among PIP >= 0.9 calls <= 0.05"
+      configuration_status: RECORDED
+      anchor_type: external_convention
+    coverage_constraint:
+      rule: "empirical 95%-CS coverage of the causal variant >= 0.90"
+      configuration_status: RECORDED
+      anchor_type: external_convention
+  label_rule: "the qualifying method (satisfies BOTH constraints) with the highest recovery (high-PIP power)"
+  tie_breaking:
+    within_recovery_margin: "see recovery_margin block (PENDING_M1)"
+    order:
+      - "smaller mean 95%-CS size"
+      - "lower runtime"
+      - "fixed alphabetical method order (full determinism)"
+  abstain_class:
+    rule: "if no method satisfies BOTH constraints on a locus instance, the label is a dedicated `abstain` class"
+    reporting: "first-class prediction target; rate of correctly-predicted abstain reported separately, NOT folded into argmax accuracy"
+
+  recovery_margin:
+    configuration_status: RECORDED   # resolved from the G1b power@.9 Monte Carlo SE
+    anchor_type: detectability
+    rule: "max(0.02, M1 single-causal-cell MDE for power-at-PIP>=0.9)"
+    revision_policy: >
+      M1 variance is a FLOOR, not the operating noise level. If stress-cell
+      estimator SE later exceeds the M1 floor, the margin may be revised
+      upward. The recorded release value is unchanged.
+    resolved_value: 0.03014025803536778   # = MDE; > 0.02 floor, so MDE governs (legitimate upward).
+    resolution:
+      resolved_on: "2026-06-14"
+      source_artifact: "results/studies/M1.4_gate_eval/phase2a/gate_results.json (24-locus G1b, 100 reps)"
+      admissible_statistic: "per-method Monte-Carlo SE of power-at-PIP>=0.9 (G1b single-causal cell)"
+      formula: "MDE = (z_0.975 + z_0.80) * sqrt(2) * SE"
+      z_0_975: 1.959963984540054
+      z_0_80: 0.8416212335729143
+      SE: 0.007607257743127307          # MAX over the 3 Stage-1 methods (rsparsepro); conservative
+      SE_provenance:
+        susie_rss: 0.007599641918647659
+        susie_inf: 0.0076039740107218725
+        rsparsepro: 0.007607257743127307
+      mde_value: 0.03014025803536778
+      max_with_floor: "max(0.02, 0.03014025803536778) = 0.03014025803536778"
+      note: >
+        Only the per-method VARIANCE of an estimator (admissible) is read; no
+        stress-cell mean, no cross-method difference, no selector output informs
+        this value. MDE (0.0301) exceeds the 0.02 floor, so the detectability
+        anchor governs. This is the noise floor used by the released analysis.
+
+  label_stability_check:
+    purpose: "Recompute best-method label under alternative defensible utilities; report cross-utility agreement."
+    alternative_utilities:
+      - "coverage-constrained (maximize coverage subject to an FDP ceiling)"
+      - "FDP-constrained (minimize FDP subject to a recovery floor)"
+      - "Pareto-front membership (non-dominated on recovery/FDP/CS-size frontier)"
+    # Two DISTINCT stability quantities are specified and kept separate here:
+    agreement_rate_gate:
+      rule: ">= 0.70"                # raw agreement rate; the G3 gating quantity
+      role: "GATING quantity reported alongside G3"
+      on_fail: "downgrade single-best-method framing to Pareto-front / recommend-or-abstain; drop the headline AUROC claim in favor of abstain-aware decision quality."
+    kappa_downgrade_rule:
+      rule: "kappa >= 0.61"          # Landis-Koch 'substantial agreement'
+      anchor_type: external_scale
+      role: "DOWNGRADE RULE, NOT a hard pass/fail. Below it, the selector is reported as utility-specific, not universal."
+    distinctness_note: >
+      The 0.70 agreement-RATE (gating) and the 0.61 KAPPA (downgrade scale) are
+      DIFFERENT measures serving DIFFERENT roles; neither is a restatement of the
+      other. Both are recorded verbatim and must not be conflated.
+
+# ---------------------------------------------------------------------------
+# HEURISTIC BASELINE PANEL
+# The selector's G3/G3b claim is valid only if it beats the BEST of ALL of
+# these by the G3 margin, not merely raw PIP or one weak rule.
+# ---------------------------------------------------------------------------
+heuristic_baselines:
+  panel:
+    - "1. lead-z threshold rule"
+    - "2. z-gap (lead - second |z|) rule"
+    - "3. LD-condition-number rule"
+    - "4. DENTIST/SLALOM-style suspicious-locus flag"
+    - "5. FinnGen good_cs-style credible-set filter"
+    - "6. depth-<=4 interpretable single tree on the same features"
+    - "7. always-the-single-best-fixed-method (oracle-free constant policy)"
+  trust_score_baselines:
+    panel:
+      - "raw method PIP"
+      - "FinnGen good_cs x PIP"
+      - "SLALOM-suspicious-zeroed PIP"
+
+# ---------------------------------------------------------------------------
+# THRESHOLD RATIONALE
+# The admissible-M1-statistics allowlist is EXHAUSTIVE. Everything else is
+# inadmissible for threshold-setting: no stress-cell mean effects, no
+# cross-method differences, no selector output may inform any threshold.
+# ---------------------------------------------------------------------------
+threshold_rationale:
+  anchor_separation:
+    meaningfulness_anchor: "domain reasoning or an external convention"
+    detectability_anchor: "uses the listed M1 estimator-variance statistics"
+  why_m1_statistics_are_limited: >
+    M1 contains only the null (G1a) and single-causal validity (G1b) cells -
+    no stress cells and no selector - so M1 is structurally incapable of
+    revealing whether methods diverge (G2) or whether the selector lifts (G3).
+    It can reveal only estimator variance and the null false-positive floor.
+  admissible_M1_statistics_allowlist:   # EXHAUSTIVE
+    - "per-cell Monte-Carlo variance/SE of coverage estimates"
+    - "per-cell Monte-Carlo variance/SE of FDR estimates"
+    - "per-cell Monte-Carlo variance/SE of power-at-PIP>=0.9 estimates"
+    - "the null confident-false-positive rate"
+  inadmissible_for_threshold_setting:
+    - "any stress-cell mean effect"
+    - "any cross-method difference"
+    - "any selector output"
+
+# ---------------------------------------------------------------------------
+# RELEASED ANALYSIS RECORD
+# ---------------------------------------------------------------------------
+analysis_record:
+  status: RECORDED
+  criteria_recorded_on: "2026-06-14"
+  note: >
+    This section records the criteria used in the released analysis. It is not
+    an external registration record. Material methodological changes are
+    recorded in this configuration and the study result files.
+  resolution:
+    recovery_margin_resolved: 0.03014025803536778   # see selector_utility.recovery_margin.resolution
+    m1_verdict_artifact: "results/studies/M1.4_gate_eval/phase2a/gate_results.json (24 loci, 100 reps)"
+    m1_verdict: "G1a PASS (3/3 methods); G1b PASS (3/3, all clustered LB >= 0.93 after the D3 +6-locus expansion)"
+    criteria_used_by_released_analysis: true

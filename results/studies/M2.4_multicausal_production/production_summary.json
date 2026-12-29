@@ -1,0 +1,199 @@
+{
+  "source_release": "CONCORD v0.1.0 publication snapshot",
+  "full_run_completeness": {
+    "incomplete_sampled": [],
+    "integrity_checksum_sample": "15 loci, file counts match, 180 files re-hashed, 0 mismatches",
+    "n_loci": 200,
+    "n_method_records": 1080000,
+    "n_replicates": 360000,
+    "note": "authoritative: the compute job reached 200/200 complete; each worker validated all 1800 replicates and wrote and revalidated locus.complete.json before succeeding",
+    "sampled_loci_all_complete": true,
+    "sampled_loci_recorded_replicates": 45000
+  },
+  "image_digest": "sha256:90fcc39861b196a128622e08d3590f98303bed8d63df59b2e16fc5ce09a0dfb7",
+  "run_id": "dgpv2-prod-v1",
+  "schema_version": "concord-dgp-v2-production-summary-v1",
+  "scientific_sample": {
+    "fallback": {
+      "rate_by_K": {
+        "K=2": 0.01267,
+        "K=3": 0.0,
+        "K=5": 0.0
+      },
+      "sampled_fallback_reps": 19
+    },
+    "mean_abs_per_causal_ncp_by_K": {
+      "K=2": 5.5759,
+      "K=3": 4.591,
+      "K=5": 3.6546
+    },
+    "method_status": {
+      "rsparsepro|ok": 4500,
+      "susie_inf|error": 64,
+      "susie_inf|non_converged": 57,
+      "susie_inf|ok": 4379,
+      "susie_rss|non_converged": 114,
+      "susie_rss|ok": 4386
+    },
+    "n_divergent_K_ld_cells_gt_0.05": 7,
+    "n_loci_sampled": 25,
+    "n_replicates_sampled": 4500,
+    "note": "method status / fallback / divergence estimated from a sample (small-file read latency on the archival store ~0.35s/file makes a full 1.44M-file read-back impractical); the full-population read-back is the M2.5 adjudication",
+    "reps_per_cell_sampled": 5,
+    "top_pip_recovery_and_divergence_by_K_ld": {
+      "K=2|ld=1000g_eur": {
+        "by_method": {
+          "rsparsepro": {
+            "n": 500,
+            "recovery": 0.352
+          },
+          "susie_inf": {
+            "n": 480,
+            "recovery": 0.3417
+          },
+          "susie_rss": {
+            "n": 479,
+            "recovery": 0.3841
+          }
+        },
+        "spread": 0.0424
+      },
+      "K=2|ld=1000g_mixed": {
+        "by_method": {
+          "rsparsepro": {
+            "n": 500,
+            "recovery": 0.37
+          },
+          "susie_inf": {
+            "n": 486,
+            "recovery": 0.358
+          },
+          "susie_rss": {
+            "n": 480,
+            "recovery": 0.4271
+          }
+        },
+        "spread": 0.0691
+      },
+      "K=2|ld=in_sample": {
+        "by_method": {
+          "rsparsepro": {
+            "n": 500,
+            "recovery": 0.41
+          },
+          "susie_inf": {
+            "n": 498,
+            "recovery": 0.4418
+          },
+          "susie_rss": {
+            "n": 500,
+            "recovery": 0.442
+          }
+        },
+        "spread": 0.032
+      },
+      "K=3|ld=1000g_eur": {
+        "by_method": {
+          "rsparsepro": {
+            "n": 500,
+            "recovery": 0.328
+          },
+          "susie_inf": {
+            "n": 483,
+            "recovery": 0.3251
+          },
+          "susie_rss": {
+            "n": 484,
+            "recovery": 0.4194
+          }
+        },
+        "spread": 0.0943
+      },
+      "K=3|ld=1000g_mixed": {
+        "by_method": {
+          "rsparsepro": {
+            "n": 500,
+            "recovery": 0.37
+          },
+          "susie_inf": {
+            "n": 483,
+            "recovery": 0.3313
+          },
+          "susie_rss": {
+            "n": 478,
+            "recovery": 0.4331
+          }
+        },
+        "spread": 0.1018
+      },
+      "K=3|ld=in_sample": {
+        "by_method": {
+          "rsparsepro": {
+            "n": 500,
+            "recovery": 0.368
+          },
+          "susie_inf": {
+            "n": 495,
+            "recovery": 0.4
+          },
+          "susie_rss": {
+            "n": 500,
+            "recovery": 0.428
+          }
+        },
+        "spread": 0.06
+      },
+      "K=5|ld=1000g_eur": {
+        "by_method": {
+          "rsparsepro": {
+            "n": 500,
+            "recovery": 0.24
+          },
+          "susie_inf": {
+            "n": 480,
+            "recovery": 0.2542
+          },
+          "susie_rss": {
+            "n": 487,
+            "recovery": 0.3244
+          }
+        },
+        "spread": 0.0844
+      },
+      "K=5|ld=1000g_mixed": {
+        "by_method": {
+          "rsparsepro": {
+            "n": 500,
+            "recovery": 0.254
+          },
+          "susie_inf": {
+            "n": 481,
+            "recovery": 0.2578
+          },
+          "susie_rss": {
+            "n": 478,
+            "recovery": 0.3285
+          }
+        },
+        "spread": 0.0745
+      },
+      "K=5|ld=in_sample": {
+        "by_method": {
+          "rsparsepro": {
+            "n": 500,
+            "recovery": 0.262
+          },
+          "susie_inf": {
+            "n": 493,
+            "recovery": 0.2982
+          },
+          "susie_rss": {
+            "n": 500,
+            "recovery": 0.32
+          }
+        },
+        "spread": 0.058
+      }
+    }
+  }
+}

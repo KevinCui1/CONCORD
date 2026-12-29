@@ -1,0 +1,28 @@
+{
+  "recorded": "2026-07-28",
+  "package": "susieR",
+  "version": "0.16.5",
+  "repository": "https://stephenslab.r-universe.dev",
+  "remote_url": "https://github.com/stephenslab/susier",
+  "remote_ref": "HEAD",
+  "remote_sha": "b10d47decb4b59409104cf11aa38e99da1cf110d",
+  "date_publication": "2026-06-12 20:47:12 UTC",
+  "packaged": "2026-06-12 22:02:55 UTC",
+  "built": "R 4.6.0; aarch64-apple-darwin25.4.0; 2026-06-13 01:57:59 UTC; unix",
+  "description_sha256": "f2f052e55922478d16c98181dc4dc5126d04c6d0a339eab34fd18d839d9859a1",
+  "r_version": "R version 4.6.0 (2026-04-24)",
+  "used_by": [
+    "src/concord/methods/r/susie_rss.R",
+    "src/concord/methods/susie_rss.py"
+  ],
+  "campaign_version_evidence": {
+    "claim": "the M2.0 stress campaign ran under susieR 0.16.5",
+    "basis": "timestamp ordering, not an embedded version field",
+    "susier_built_utc": "2026-06-13T01:57:59Z",
+    "campaign_artifacts": "results/studies/M2.0_stress_benchmark/results/**/*.methods.parquet",
+    "n_artifacts": 120000,
+    "n_artifacts_predating_susier_build": 0,
+    "campaign_write_window_local": "2026-06-15 .. 2026-06-17"
+  },
+  "verify": "Rscript -e 'cat(as.character(packageVersion(\"susieR\")))'"
+}

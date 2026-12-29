@@ -1,0 +1,70 @@
+{
+  "schema_version": "concord-claim-evidence-v1",
+  "claims": [
+    {
+      "id": "saturation-by-method",
+      "statement": "Among SuSiE-inf runs at exactly 1.0, 5.33% recovered the planted variant and 16.32% contained it in a 95% credible set.",
+      "evidence": "results/saturation/confidence_ladder.json"
+    },
+    {
+      "id": "pair-block-attribution",
+      "statement": "Ordinary successes versus exact-one failures contribute 0.0467 of the 0.0716 trust gain over raw PIP.",
+      "evidence": "results/saturation/saturation_restricted.json"
+    },
+    {
+      "id": "two-cell-development",
+      "statement": "Out-of-fold two-cell correction raised development AUROC from 0.8332 to 0.8772. Trust exceeded the logistic comparator by 0.0185.",
+      "evidence": "results/saturation/saturation_flag_baselines.json"
+    },
+    {
+      "id": "two-cell-heldout",
+      "statement": "The development fit applied to 40 held-out loci reached AUROC 0.8730 and ECE 0.0041.",
+      "evidence": "results/saturation/heldout_two_cell_recalibration.json"
+    },
+    {
+      "id": "realdata-saturation",
+      "statement": "185 of 690 returned SuSiE-inf runs had maximum PIP exactly one. The converged subset had 182 of 685.",
+      "evidence": "results/saturation/summary.json"
+    },
+    {
+      "id": "g2-single-causal-divergence",
+      "statement": "At least one method pair met the recorded divergence criterion in 8 of 12 single-causal stress cells.",
+      "evidence": "results/studies/M2.0_stress_benchmark/g2_results.json"
+    },
+    {
+      "id": "g3-selector-negative-result",
+      "statement": "The evaluated per-locus selector did not clear its recorded discrimination and stability criteria.",
+      "evidence": "results/studies/M3.0_diagnostics_selector/g3_results.json"
+    },
+    {
+      "id": "negative-target-audits",
+      "statement": "Post-run arbitration and the per-method guard sensitivity did not clear their decisive comparisons.",
+      "evidence": "results/studies/M3.1_target_audit/target_audit_results.json"
+    },
+    {
+      "id": "trust-development-calibration",
+      "statement": "The development procedure reduced trust ECE from 0.0595 to 0.00415 and had empirical 80% label-set coverage 0.809.",
+      "evidence": "results/studies/M4.0_trust_score/g4_results.json"
+    },
+    {
+      "id": "trust-exact-artifact-evaluation",
+      "statement": "The exact trust artifact applied without refitting to 40 evaluation loci had ECE 0.00637 and AUROC 0.901.",
+      "evidence": "results/studies/M4.1_sealed_final_eval/sealed_final_results.json"
+    },
+    {
+      "id": "resolve-exact-artifact-evaluation",
+      "statement": "The exact resolve artifact applied without refitting to 40 evaluation loci had ECE 0.0113 and AUROC 0.865.",
+      "evidence": "results/studies/M4.1_sealed_final_eval/sealed_final_results.json"
+    },
+    {
+      "id": "multicausal-scope-boundary",
+      "statement": "K=1 calibration and empirical label-set coverage did not transfer to the evaluated DGP-v2 multi-causal population.",
+      "evidence": "results/studies/M2.5_multicausal_gate_adjudication/gate_results.json"
+    },
+    {
+      "id": "pan-ukbb-descriptive-consistency",
+      "statement": "The Pan-UKBB analysis is a descriptive consistency observation without causal ground truth.",
+      "evidence": "results/studies/M5.0_real_data/g5_results.json"
+    }
+  ]
+}

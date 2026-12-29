@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://concord.local/schemas/concord-locus-completion-v1.schema.json",
+  "title": "CONCORD locus completion marker",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version", "status", "run_id", "campaign_sha256", "bundle_sha256", "index",
+    "locus_id", "n_cells", "n_replicates", "methods", "cell_hashes", "artifacts"
+  ],
+  "properties": {
+    "schema_version": {"const": "concord-locus-completion-v1"},
+    "status": {"const": "complete"},
+    "run_id": {"type": "string"},
+    "campaign_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "bundle_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "index": {"type": "integer", "minimum": 0},
+    "locus_id": {"type": "string"},
+    "n_cells": {"const": 36},
+    "n_replicates": {"type": "integer", "minimum": 36},
+    "methods": {"const": ["susie_rss", "susie_inf", "rsparsepro"]},
+    "cell_hashes": {"type": "array", "minItems": 36, "maxItems": 36},
+    "artifacts": {"type": "object"}
+  }
+}

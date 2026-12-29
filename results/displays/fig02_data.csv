@@ -1,0 +1,13 @@
+campaign,K,ld_tier,ld_tier_plain,tau2_levels_summed,n_significant,n_tests_in_square,complete_case_n_significant,differs_under_complete_case
+single-causal,1,in_sample,matched,0;0.5;2;5,0,24,0,False
+single-causal,1,1000g_eur,European,0;0.5;2;5,18,24,19,True
+single-causal,1,1000g_mixed,mixed-ancestry,0;0.5;2;5,20,24,20,False
+"multi-causal, all_200_loci",2,in_sample,matched,0;0.5;2;5,8,24,8,False
+"multi-causal, all_200_loci",2,1000g_eur,European,0;0.5;2;5,16,24,16,False
+"multi-causal, all_200_loci",2,1000g_mixed,mixed-ancestry,0;0.5;2;5,16,24,16,False
+"multi-causal, all_200_loci",3,in_sample,matched,0;0.5;2;5,12,24,12,False
+"multi-causal, all_200_loci",3,1000g_eur,European,0;0.5;2;5,20,24,20,False
+"multi-causal, all_200_loci",3,1000g_mixed,mixed-ancestry,0;0.5;2;5,20,24,20,False
+"multi-causal, all_200_loci",5,in_sample,matched,0;0.5;2;5,15,24,14,True
+"multi-causal, all_200_loci",5,1000g_eur,European,0;0.5;2;5,20,24,20,False
+"multi-causal, all_200_loci",5,1000g_mixed,mixed-ancestry,0;0.5;2;5,20,24,20,False

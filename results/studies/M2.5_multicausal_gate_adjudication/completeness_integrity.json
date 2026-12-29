@@ -1,0 +1,28 @@
+{
+  "counts_match": true,
+  "expected": {
+    "cells_per_locus": 36,
+    "method_results": 1080000,
+    "n_cells": 7200,
+    "n_loci": 200,
+    "n_replicates": 360000,
+    "reps_per_cell": 50
+  },
+  "integrity": {
+    "diag_binding_ok": 360000,
+    "n_mismatch": 0,
+    "n_recorded_artifacts": 1447200,
+    "n_rehashed": 1447200,
+    "rehash_covers_all_recorded": true
+  },
+  "loci_complete_and_clean": 200,
+  "loci_with_findings": [],
+  "n_loci_shards": 200,
+  "observed": {
+    "n_method_rows": 1080000,
+    "n_rep_level_rows": 360000,
+    "n_replicates": 360000
+  },
+  "schema_version": "concord-dgpv2-completeness-integrity-v1",
+  "verdict": "PASS"
+}

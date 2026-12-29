@@ -1,0 +1,549 @@
+{
+  "label": "G1b (in-sample matched anchor)",
+  "smoke": false,
+  "frozen_z": 8.0,
+  "frozen_beta": 0.02529822128134703,
+  "base_seed": 20260604,
+  "reps": 100,
+  "n_loci_manifest": 24,
+  "n_loci_evaluated": 24,
+  "thresholds_verbatim": {
+    "confident_fp_max": 0.05,
+    "mean_pip_max": 0.02,
+    "coverage_hard_floor": 0.93,
+    "coverage_conservative_flag": 0.97
+  },
+  "strata_table_ref": "phase2a/strata_occupancy.json",
+  "deviation_record_ref": "G1b operating-point change (expected causal z 5 -> 8)",
+  "reaggregation_bit_identical": true,
+  "G1a": {
+    "susie_rss": {
+      "confident_fp_rate": 0.00375,
+      "frac_pip_ge_0_5": 9.722222222222222e-07,
+      "mean_pip": 0.001139328969775372,
+      "n_loci": 24,
+      "nonok": [
+        0,
+        2400
+      ],
+      "clustered_ci_confident_fp": {
+        "point": 0.00375,
+        "lo": 0.00125,
+        "hi": 0.006666666666666667,
+        "n_loci": 24,
+        "n_boot": 1000,
+        "alpha": 0.05
+      },
+      "wilson_ci_confident_fp": {
+        "point": 0.00375,
+        "lo": 0.0019741580158455455,
+        "hi": 0.007111906599833963,
+        "k": 9,
+        "n": 2400
+      },
+      "mc_se_confident_fp": 0.0012476540486048206,
+      "pass_confident_fp": true,
+      "pass_mean_pip": true,
+      "pass_frac_pip_ge_0_5": true,
+      "frac_pip_approx_zero_bar": 0.001,
+      "PASS": true
+    },
+    "susie_inf": {
+      "confident_fp_rate": 0.008358671751528894,
+      "frac_pip_ge_0_5": 2.5084461393985203e-06,
+      "mean_pip": 0.003327760671707876,
+      "n_loci": 24,
+      "nonok": [
+        8,
+        2400
+      ],
+      "clustered_ci_confident_fp": {
+        "point": 0.008358671751528894,
+        "lo": 0.005038136466707896,
+        "hi": 0.012117003367003368,
+        "n_loci": 24,
+        "n_boot": 1000,
+        "alpha": 0.05
+      },
+      "wilson_ci_confident_fp": {
+        "point": 0.008361204013377926,
+        "lo": 0.005419136695011343,
+        "hi": 0.01287984492553137,
+        "k": 20,
+        "n": 2392
+      },
+      "mc_se_confident_fp": 0.0018615099283226413,
+      "pass_confident_fp": true,
+      "pass_mean_pip": true,
+      "pass_frac_pip_ge_0_5": true,
+      "frac_pip_approx_zero_bar": 0.001,
+      "PASS": true
+    },
+    "rsparsepro": {
+      "confident_fp_rate": 0.01625,
+      "frac_pip_ge_0_5": 4.861111111111111e-06,
+      "mean_pip": 0.0003333818055555556,
+      "n_loci": 24,
+      "nonok": [
+        0,
+        2400
+      ],
+      "clustered_ci_confident_fp": {
+        "point": 0.01625,
+        "lo": 0.010833333333333334,
+        "hi": 0.02291666666666667,
+        "n_loci": 24,
+        "n_boot": 1000,
+        "alpha": 0.05
+      },
+      "wilson_ci_confident_fp": {
+        "point": 0.01625,
+        "lo": 0.01190994179017241,
+        "hi": 0.02213617157574187,
+        "k": 39,
+        "n": 2400
+      },
+      "mc_se_confident_fp": 0.0025808539849566593,
+      "pass_confident_fp": true,
+      "pass_mean_pip": true,
+      "pass_frac_pip_ge_0_5": true,
+      "frac_pip_approx_zero_bar": 0.001,
+      "PASS": true
+    }
+  },
+  "G1b": {
+    "susie_rss": {
+      "coverage": 0.9604166666666666,
+      "per_locus_coverage": [
+        0.97,
+        0.92,
+        0.95,
+        0.96,
+        0.95,
+        0.98,
+        0.97,
+        0.96,
+        0.95,
+        0.98,
+        0.96,
+        0.96,
+        0.98,
+        0.93,
+        0.93,
+        0.95,
+        0.97,
+        0.98,
+        0.93,
+        0.98,
+        0.97,
+        0.97,
+        0.96,
+        0.99
+      ],
+      "emission_rate": 0.9979166666666668,
+      "conditional_coverage": 0.9624242424242425,
+      "per_locus_conditional_coverage": [
+        0.97,
+        0.92,
+        0.95,
+        0.96,
+        0.95,
+        0.98989898989899,
+        0.97,
+        0.96,
+        0.9595959595959596,
+        0.98,
+        0.96,
+        0.96,
+        0.98,
+        0.9393939393939394,
+        0.93,
+        0.9595959595959596,
+        0.97,
+        0.98,
+        0.93,
+        0.98,
+        0.97,
+        0.97,
+        0.9696969696969697,
+        0.99
+      ],
+      "median_cs_size": 13.0,
+      "mean_max_cs_frac": 0.01032875,
+      "n_loci": 24,
+      "nonok": [
+        0,
+        2400
+      ],
+      "clustered_ci_coverage": {
+        "point": 0.9604166666666666,
+        "lo": 0.9533333333333333,
+        "hi": 0.9674999999999999,
+        "n_loci": 24,
+        "n_boot": 1000,
+        "alpha": 0.05
+      },
+      "wilson_ci_coverage": {
+        "point": 0.9604166666666667,
+        "lo": 0.9518518741119919,
+        "hi": 0.9675099215216556,
+        "k": 2305,
+        "n": 2400
+      },
+      "mc_se_coverage": 0.003979975557690631,
+      "power_at_pip_ge_0_9": 0.16625,
+      "mc_se_power_at_pip_ge_0_9": 0.007599641918647659,
+      "over_conservative_flag": false,
+      "harness_error_signature": false,
+      "decision": "PASS",
+      "conditional_coverage_ge_floor": true,
+      "abstention_gap_uncond_minus_cond": -0.00200757575757593
+    },
+    "susie_inf": {
+      "coverage": 0.9469101731601732,
+      "per_locus_coverage": [
+        0.95,
+        0.93,
+        0.9191919191919192,
+        0.94,
+        0.9292929292929293,
+        0.9494949494949495,
+        0.98,
+        0.96,
+        0.95,
+        0.97,
+        0.9494949494949495,
+        0.86,
+        0.97,
+        0.91,
+        0.91,
+        0.9285714285714286,
+        0.97,
+        0.96,
+        0.92,
+        0.9797979797979798,
+        0.96,
+        0.97,
+        0.97,
+        0.99
+      ],
+      "emission_rate": 0.9807572321858036,
+      "conditional_coverage": 0.9655169350544334,
+      "per_locus_conditional_coverage": [
+        0.9693877551020408,
+        0.93,
+        0.9479166666666666,
+        0.9591836734693877,
+        0.9484536082474226,
+        0.9894736842105263,
+        0.98,
+        0.9795918367346939,
+        0.9595959595959596,
+        0.9797979797979798,
+        0.9591836734693877,
+        0.9772727272727273,
+        0.9797979797979798,
+        0.9479166666666666,
+        0.9285714285714286,
+        0.9680851063829787,
+        0.97,
+        0.9795918367346939,
+        0.9292929292929293,
+        0.9797979797979798,
+        0.9696969696969697,
+        0.97,
+        0.9797979797979798,
+        0.99
+      ],
+      "median_cs_size": 12.75,
+      "mean_max_cs_frac": 0.009903067351519733,
+      "n_loci": 24,
+      "nonok": [
+        7,
+        2400
+      ],
+      "clustered_ci_coverage": {
+        "point": 0.9469101731601732,
+        "lo": 0.9347263257575759,
+        "hi": 0.9582409511784512,
+        "n_loci": 24,
+        "n_boot": 1000,
+        "alpha": 0.05
+      },
+      "wilson_ci_coverage": {
+        "point": 0.9469285415796072,
+        "lo": 0.9372090510233437,
+        "hi": 0.9552154320930495,
+        "k": 2266,
+        "n": 2393
+      },
+      "mc_se_coverage": 0.004583409877330653,
+      "power_at_pip_ge_0_9": 0.16588066034494606,
+      "mc_se_power_at_pip_ge_0_9": 0.0076039740107218725,
+      "over_conservative_flag": false,
+      "harness_error_signature": false,
+      "decision": "PASS",
+      "conditional_coverage_ge_floor": true,
+      "abstention_gap_uncond_minus_cond": -0.018606761894260138
+    },
+    "rsparsepro": {
+      "coverage": 0.9604166666666666,
+      "per_locus_coverage": [
+        0.97,
+        0.92,
+        0.94,
+        0.96,
+        0.95,
+        0.99,
+        0.97,
+        0.96,
+        0.96,
+        0.98,
+        0.96,
+        0.96,
+        0.98,
+        0.94,
+        0.91,
+        0.95,
+        0.97,
+        0.98,
+        0.93,
+        0.98,
+        0.96,
+        0.97,
+        0.97,
+        0.99
+      ],
+      "emission_rate": 0.9995833333333334,
+      "conditional_coverage": 0.9608164983164983,
+      "per_locus_conditional_coverage": [
+        0.97,
+        0.92,
+        0.94,
+        0.96,
+        0.95,
+        0.99,
+        0.97,
+        0.96,
+        0.96,
+        0.98,
+        0.96,
+        0.96,
+        0.98,
+        0.94,
+        0.91,
+        0.9595959595959596,
+        0.97,
+        0.98,
+        0.93,
+        0.98,
+        0.96,
+        0.97,
+        0.97,
+        0.99
+      ],
+      "median_cs_size": 12.5,
+      "mean_max_cs_frac": 0.010154027777777777,
+      "n_loci": 24,
+      "nonok": [
+        0,
+        2400
+      ],
+      "clustered_ci_coverage": {
+        "point": 0.9604166666666666,
+        "lo": 0.9525,
+        "hi": 0.9679166666666666,
+        "n_loci": 24,
+        "n_boot": 1000,
+        "alpha": 0.05
+      },
+      "wilson_ci_coverage": {
+        "point": 0.9604166666666667,
+        "lo": 0.9518518741119919,
+        "hi": 0.9675099215216556,
+        "k": 2305,
+        "n": 2400
+      },
+      "mc_se_coverage": 0.003979975557690631,
+      "power_at_pip_ge_0_9": 0.16666666666666666,
+      "mc_se_power_at_pip_ge_0_9": 0.007607257743127307,
+      "over_conservative_flag": false,
+      "harness_error_signature": false,
+      "decision": "PASS",
+      "conditional_coverage_ge_floor": true,
+      "abstention_gap_uncond_minus_cond": -0.0003998316498317056
+    }
+  },
+  "run_summary": {
+    "status": "complete",
+    "parallel": true,
+    "n_shards": 3,
+    "command": "sharded run_grid.py --shard I/3 x3 + combine_shard_summaries.py",
+    "git_commit": "not-retained-in-public-provenance",
+    "timestamp_utc": "2026-06-13T13:22:03Z",
+    "hostname": "redacted",
+    "platform": "macOS-26.5.1-arm64-arm-64bit",
+    "python": "3.11.15",
+    "frozen_z": 8.0,
+    "frozen_beta": 0.02529822128134703,
+    "base_seed": 20260604,
+    "manifest_sha256": "191db15944b432161a7ee59e4ba8e4b878ca2dad4c9a112f714d4261d6b6ae9c",
+    "gate_config_sha256": "d608975c95d344be2579d8c3ad9a89c2da26a2f4de8a39d19295f5e8469d4492",
+    "n_loci": 24,
+    "reps": 100,
+    "cells": [
+      "G1a",
+      "G1b"
+    ],
+    "methods": [
+      "susie_rss",
+      "susie_inf",
+      "rsparsepro"
+    ],
+    "results_dir": "results/studies/M1.4_gate_eval/phase2b/results",
+    "nonok_pooled": {
+      "G1a/susie_rss": [
+        0,
+        2400
+      ],
+      "G1a/susie_inf": [
+        8,
+        2400
+      ],
+      "G1a/rsparsepro": [
+        0,
+        2400
+      ],
+      "G1b/susie_rss": [
+        0,
+        2400
+      ],
+      "G1b/susie_inf": [
+        7,
+        2400
+      ],
+      "G1b/rsparsepro": [
+        0,
+        2400
+      ]
+    },
+    "nonok_per_cell_max": {
+      "fraction": 0.02,
+      "cell": "chr1_150000001_153000001/G1a/susie_inf",
+      "counts": [
+        2,
+        100
+      ]
+    },
+    "reps_skipped_already_valid": 1360,
+    "reps_recomputed": 3440,
+    "partial_reps_cleaned": 0,
+    "runtime_min_per_locus": [
+      {
+        "prefix": "chr1_150000001_153000001",
+        "minutes": 0.03
+      },
+      {
+        "prefix": "chr7_117000001_120000001",
+        "minutes": 0.01
+      },
+      {
+        "prefix": "chr17_15000001_18000001",
+        "minutes": 42.62
+      },
+      {
+        "prefix": "chr4_154000001_157000001",
+        "minutes": 45.15
+      },
+      {
+        "prefix": "chr20_14000001_17000001",
+        "minutes": 63.92
+      },
+      {
+        "prefix": "chr10_125000001_128000001",
+        "minutes": 64.79
+      },
+      {
+        "prefix": "chr19_48000001_51000001",
+        "minutes": 66.18
+      },
+      {
+        "prefix": "chr5_7000001_10000001",
+        "minutes": 63.83
+      },
+      {
+        "prefix": "chr2_145000001_148000001",
+        "minutes": 0.02
+      },
+      {
+        "prefix": "chr11_133000001_136000001",
+        "minutes": 0.02
+      },
+      {
+        "prefix": "chr21_31000001_34000001",
+        "minutes": 42.66
+      },
+      {
+        "prefix": "chr22_37000001_40000001",
+        "minutes": 60.7
+      },
+      {
+        "prefix": "chr10_55000001_58000001",
+        "minutes": 64.29
+      },
+      {
+        "prefix": "chr13_112000001_115000001",
+        "minutes": 62.86
+      },
+      {
+        "prefix": "chr19_50000001_53000001",
+        "minutes": 64.71
+      },
+      {
+        "prefix": "chr7_146000001_149000001",
+        "minutes": 60.74
+      },
+      {
+        "prefix": "chr1_117000001_120000001",
+        "minutes": 0.01
+      },
+      {
+        "prefix": "chr21_47000001_50000001",
+        "minutes": 17.65
+      },
+      {
+        "prefix": "chr13_54000001_57000001",
+        "minutes": 45.58
+      },
+      {
+        "prefix": "chr5_73000001_76000001",
+        "minutes": 61.66
+      },
+      {
+        "prefix": "chr15_57000001_60000001",
+        "minutes": 65.26
+      },
+      {
+        "prefix": "chr16_88000001_91000001",
+        "minutes": 62.1
+      },
+      {
+        "prefix": "chr21_28000001_31000001",
+        "minutes": 62.05
+      },
+      {
+        "prefix": "chr7_18000001_21000001",
+        "minutes": 53.17
+      }
+    ],
+    "wallclock_min_max_shard": 370.0,
+    "compute_min_sum_shards": 1077.8,
+    "peak_ram_gb": 7.84,
+    "shard_summaries": [
+      "run_summary.shard0of3.json",
+      "run_summary.shard1of3.json",
+      "run_summary.shard2of3.json"
+    ]
+  },
+  "D3_expansion_plan": "on CONDITIONAL_PASS: +6-locus increments from the same 3x3 seeded scheme up to 40 loci, re-pool until clustered LB >= 0.93; NOT run automatically in this invocation"
+}

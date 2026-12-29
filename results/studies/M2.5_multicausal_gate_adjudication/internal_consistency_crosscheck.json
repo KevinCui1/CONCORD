@@ -1,0 +1,80 @@
+{
+  "agreement_with_main": {
+    "ncp_by_K_matches_dgp_law": {
+      "K=2": true,
+      "K=3": true,
+      "K=5": true
+    },
+    "notes": [
+      "Agreement here means two aggregation expressions over the same shard columns return the same value; it is arithmetic reproducibility, not independence from the raw artifacts."
+    ]
+  },
+  "check_kind": "internal_consistency_reaggregation",
+  "is_independent_of_stage_a_dataframe": false,
+  "production_sample_comparison": {
+    "fallback_concentrated_at_K2": true,
+    "full_fallback_rate_by_K": {
+      "K=2": 0.01024,
+      "K=3": 3e-05,
+      "K=5": 5e-05
+    },
+    "full_ncp_by_K": {
+      "K=2": 5.5888,
+      "K=3": 4.6132,
+      "K=5": 3.6434
+    },
+    "ncp_ordering_matches": true,
+    "note": "production_summary is a 25-locus x 5-rep SAMPLE; full-population values differ but should be close in sign/ordering. NCP-by-K ordering and fallback concentration at K=2 are the stable qualitative checks.",
+    "sample_fallback_rate_by_K": {
+      "K=2": 0.01267,
+      "K=3": 0.0,
+      "K=5": 0.0
+    },
+    "sample_ncp_by_K": {
+      "K=2": 5.5759,
+      "K=3": 4.591,
+      "K=5": 3.6546
+    }
+  },
+  "raw_artifact_authority": "completeness_integrity.json (Stage-A re-hash ledger; 1,447,200 artifacts, 0 mismatch)",
+  "reaggregated_fallback_rate_by_K": {
+    "K=2": 0.01024,
+    "K=3": 3e-05,
+    "K=5": 5e-05
+  },
+  "reaggregated_ncp_by_K": {
+    "K=2": 5.5888,
+    "K=3": 4.6132,
+    "K=5": 3.6434
+  },
+  "reaggregated_recovery_by_K_ld_method": {
+    "K=2|ld=1000g_eur|rsparsepro": 0.3813,
+    "K=2|ld=1000g_eur|susie_inf": 0.3638,
+    "K=2|ld=1000g_eur|susie_rss": 0.4371,
+    "K=2|ld=1000g_mixed|rsparsepro": 0.3778,
+    "K=2|ld=1000g_mixed|susie_inf": 0.3467,
+    "K=2|ld=1000g_mixed|susie_rss": 0.4277,
+    "K=2|ld=in_sample|rsparsepro": 0.4072,
+    "K=2|ld=in_sample|susie_inf": 0.4333,
+    "K=2|ld=in_sample|susie_rss": 0.4416,
+    "K=3|ld=1000g_eur|rsparsepro": 0.3263,
+    "K=3|ld=1000g_eur|susie_inf": 0.2976,
+    "K=3|ld=1000g_eur|susie_rss": 0.3909,
+    "K=3|ld=1000g_mixed|rsparsepro": 0.3298,
+    "K=3|ld=1000g_mixed|susie_inf": 0.2908,
+    "K=3|ld=1000g_mixed|susie_rss": 0.389,
+    "K=3|ld=in_sample|rsparsepro": 0.3502,
+    "K=3|ld=in_sample|susie_inf": 0.3792,
+    "K=3|ld=in_sample|susie_rss": 0.3982,
+    "K=5|ld=1000g_eur|rsparsepro": 0.2446,
+    "K=5|ld=1000g_eur|susie_inf": 0.2276,
+    "K=5|ld=1000g_eur|susie_rss": 0.31,
+    "K=5|ld=1000g_mixed|rsparsepro": 0.2415,
+    "K=5|ld=1000g_mixed|susie_inf": 0.224,
+    "K=5|ld=1000g_mixed|susie_rss": 0.3082,
+    "K=5|ld=in_sample|rsparsepro": 0.256,
+    "K=5|ld=in_sample|susie_inf": 0.3123,
+    "K=5|ld=in_sample|susie_rss": 0.318
+  },
+  "schema_version": "concord-dgpv2-internal-consistency-v1"
+}

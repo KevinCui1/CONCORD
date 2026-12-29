@@ -1,0 +1,13 @@
+# CONCORD M2 out-of-sample LD toolchain.
+# Genotype-extraction / region-query tools used by data/build_oos_ld.py to construct the 1000G-EUR
+# and 1000G-mixed (EUR+SAS) out-of-sample LD references for the M2 stress grid.
+# Kept SEPARATE from concord-harness so the bioconda genotype stack cannot perturb the harness env.
+# Create with:  mamba env create -f env/oos-tools.yml
+# Export lock:  mamba env export -n oos-tools > env/oos-tools.lock.yml
+name: oos-tools
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - bcftools
+  - htslib        # provides tabix / bgzip

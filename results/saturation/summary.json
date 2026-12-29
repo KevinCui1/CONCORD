@@ -1,0 +1,429 @@
+{
+  "development": {
+    "by_method": [
+      {
+        "method": "rsparsepro",
+        "exact_one": false,
+        "n": 86969,
+        "recovery": 0.34106405730777634,
+        "containment": 0.9668272602881487,
+        "median_mass": 1.0
+      },
+      {
+        "method": "rsparsepro",
+        "exact_one": true,
+        "n": 9031,
+        "recovery": 0.98593732698483,
+        "containment": 0.9943527848521758,
+        "median_mass": 1.0
+      },
+      {
+        "method": "susie_inf",
+        "exact_one": false,
+        "n": 84419,
+        "recovery": 0.4004548739027944,
+        "containment": 0.9492412845449484,
+        "median_mass": 9.974004961423933
+      },
+      {
+        "method": "susie_inf",
+        "exact_one": true,
+        "n": 8815,
+        "recovery": 0.05331820760068066,
+        "containment": 0.16324446965399886,
+        "median_mass": 2.0000329657135634
+      },
+      {
+        "method": "susie_rss",
+        "exact_one": false,
+        "n": 90458,
+        "recovery": 0.39862698711004,
+        "containment": 0.9632868292467223,
+        "median_mass": 1.9999014534706228
+      },
+      {
+        "method": "susie_rss",
+        "exact_one": true,
+        "n": 735,
+        "recovery": 0.3659863945578231,
+        "containment": 0.7183673469387755,
+        "median_mass": 9.953580056295307
+      }
+    ],
+    "by_tier": [
+      {
+        "method": "rsparsepro",
+        "ld_tier": "1000g_eur",
+        "exact_one": false,
+        "n": 28982,
+        "recovery": 0.3421088951763163,
+        "containment": 0.9676005796701401,
+        "median_mass": 1.0
+      },
+      {
+        "method": "rsparsepro",
+        "ld_tier": "1000g_eur",
+        "exact_one": true,
+        "n": 3018,
+        "recovery": 0.9847581179589132,
+        "containment": 0.9953611663353215,
+        "median_mass": 1.0
+      },
+      {
+        "method": "rsparsepro",
+        "ld_tier": "1000g_mixed",
+        "exact_one": false,
+        "n": 29017,
+        "recovery": 0.3345969604025227,
+        "containment": 0.9642623289795637,
+        "median_mass": 1.0
+      },
+      {
+        "method": "rsparsepro",
+        "ld_tier": "1000g_mixed",
+        "exact_one": true,
+        "n": 2983,
+        "recovery": 0.9728461280590011,
+        "containment": 0.9875963794837412,
+        "median_mass": 1.0
+      },
+      {
+        "method": "rsparsepro",
+        "ld_tier": "in_sample",
+        "exact_one": false,
+        "n": 28970,
+        "recovery": 0.3464963755609251,
+        "containment": 0.968622713151536,
+        "median_mass": 0.9999999999999999
+      },
+      {
+        "method": "rsparsepro",
+        "ld_tier": "in_sample",
+        "exact_one": true,
+        "n": 3030,
+        "recovery": 1.0,
+        "containment": 1.0,
+        "median_mass": 1.0
+      },
+      {
+        "method": "susie_inf",
+        "ld_tier": "1000g_eur",
+        "exact_one": false,
+        "n": 26751,
+        "recovery": 0.40062053754999816,
+        "containment": 0.9572726253224179,
+        "median_mass": 9.973649672637432
+      },
+      {
+        "method": "susie_inf",
+        "ld_tier": "1000g_eur",
+        "exact_one": true,
+        "n": 3984,
+        "recovery": 0.054969879518072286,
+        "containment": 0.18473895582329317,
+        "median_mass": 2.0000130501065088
+      },
+      {
+        "method": "susie_inf",
+        "ld_tier": "1000g_mixed",
+        "exact_one": false,
+        "n": 25802,
+        "recovery": 0.3998914812805209,
+        "containment": 0.9254708937291682,
+        "median_mass": 9.97361893947388
+      },
+      {
+        "method": "susie_inf",
+        "ld_tier": "1000g_mixed",
+        "exact_one": true,
+        "n": 4766,
+        "recovery": 0.039026437263953,
+        "containment": 0.13386487620646245,
+        "median_mass": 2.0000375806640394
+      },
+      {
+        "method": "susie_inf",
+        "ld_tier": "in_sample",
+        "exact_one": false,
+        "n": 31866,
+        "recovery": 0.4007719826774619,
+        "containment": 0.9617460616330885,
+        "median_mass": 9.974464018163925
+      },
+      {
+        "method": "susie_inf",
+        "ld_tier": "in_sample",
+        "exact_one": true,
+        "n": 65,
+        "recovery": 1.0,
+        "containment": 1.0,
+        "median_mass": 9.974645140107862
+      },
+      {
+        "method": "susie_rss",
+        "ld_tier": "1000g_eur",
+        "exact_one": false,
+        "n": 29336,
+        "recovery": 0.39835014998636487,
+        "containment": 0.9670711753476957,
+        "median_mass": 3.9962069525333295
+      },
+      {
+        "method": "susie_rss",
+        "ld_tier": "1000g_eur",
+        "exact_one": true,
+        "n": 298,
+        "recovery": 0.43288590604026844,
+        "containment": 0.7684563758389261,
+        "median_mass": 9.950591225528633
+      },
+      {
+        "method": "susie_rss",
+        "ld_tier": "1000g_mixed",
+        "exact_one": false,
+        "n": 29154,
+        "recovery": 0.391026960279893,
+        "containment": 0.9494752006585717,
+        "median_mass": 9.9537994717239
+      },
+      {
+        "method": "susie_rss",
+        "ld_tier": "1000g_mixed",
+        "exact_one": true,
+        "n": 405,
+        "recovery": 0.26666666666666666,
+        "containment": 0.6592592592592592,
+        "median_mass": 9.955984502734562
+      },
+      {
+        "method": "susie_rss",
+        "ld_tier": "in_sample",
+        "exact_one": false,
+        "n": 31968,
+        "recovery": 0.40581206206206205,
+        "containment": 0.9724099099099099,
+        "median_mass": 1.0000000000000018
+      },
+      {
+        "method": "susie_rss",
+        "ld_tier": "in_sample",
+        "exact_one": true,
+        "n": 32,
+        "recovery": 1.0,
+        "containment": 1.0,
+        "median_mass": 1.4999452256959471
+      }
+    ],
+    "susie_inf_saturated": {
+      "median_ties": 2.0,
+      "unique_max_fraction": 0.16426545660805444,
+      "causal_among_maxima": 0.07328417470221214,
+      "median_causal_rank": 689.0,
+      "out_of_sample_fraction": 0.9926262053318208
+    },
+    "susie_inf_stress": [
+      {
+        "ld_tier": "1000g_eur",
+        "tau2_factor": 0.0,
+        "fraction": 0.13305559171982814,
+        "containment": 0.8535346960031246
+      },
+      {
+        "ld_tier": "1000g_eur",
+        "tau2_factor": 0.5,
+        "fraction": 0.12589506574664758,
+        "containment": 0.8588725426376774
+      },
+      {
+        "ld_tier": "1000g_eur",
+        "tau2_factor": 2.0,
+        "fraction": 0.1303611002476861,
+        "containment": 0.8599921783339851
+      },
+      {
+        "ld_tier": "1000g_eur",
+        "tau2_factor": 5.0,
+        "fraction": 0.12918722409763697,
+        "containment": 0.8561412620098676
+      },
+      {
+        "ld_tier": "1000g_mixed",
+        "tau2_factor": 0.0,
+        "fraction": 0.15330281229561804,
+        "containment": 0.8028776978417266
+      },
+      {
+        "ld_tier": "1000g_mixed",
+        "tau2_factor": 0.5,
+        "fraction": 0.1531331592689295,
+        "containment": 0.802088772845953
+      },
+      {
+        "ld_tier": "1000g_mixed",
+        "tau2_factor": 2.0,
+        "fraction": 0.16330010493179434,
+        "containment": 0.7944648478488983
+      },
+      {
+        "ld_tier": "1000g_mixed",
+        "tau2_factor": 5.0,
+        "fraction": 0.15394685168215735,
+        "containment": 0.8087446000785443
+      },
+      {
+        "ld_tier": "in_sample",
+        "tau2_factor": 0.0,
+        "fraction": 0.002504382669671926,
+        "containment": 0.9673178061607813
+      },
+      {
+        "ld_tier": "in_sample",
+        "tau2_factor": 0.5,
+        "fraction": 0.0017541661445934094,
+        "containment": 0.9596541786743515
+      },
+      {
+        "ld_tier": "in_sample",
+        "tau2_factor": 2.0,
+        "fraction": 0.0020047613081067535,
+        "containment": 0.960656559328405
+      },
+      {
+        "ld_tier": "in_sample",
+        "tau2_factor": 5.0,
+        "fraction": 0.0018789928598271326,
+        "containment": 0.9596642866090442
+      }
+    ]
+  },
+  "pan_ukbb": {
+    "trait_locus_units": 354,
+    "loci": 142,
+    "returned": {
+      "rows": 2106,
+      "by_method": [
+        {
+          "method": "rsparsepro",
+          "n": 708,
+          "n_exact_one": 62
+        },
+        {
+          "method": "susie_inf",
+          "n": 690,
+          "n_exact_one": 185
+        },
+        {
+          "method": "susie_rss",
+          "n": 708,
+          "n_exact_one": 69
+        }
+      ],
+      "by_tier": [
+        {
+          "method": "rsparsepro",
+          "ld_tier": "1000g_eur",
+          "n": 354,
+          "n_exact_one": 33
+        },
+        {
+          "method": "rsparsepro",
+          "ld_tier": "ukbb_highoverlap",
+          "n": 354,
+          "n_exact_one": 29
+        },
+        {
+          "method": "susie_inf",
+          "ld_tier": "1000g_eur",
+          "n": 336,
+          "n_exact_one": 172
+        },
+        {
+          "method": "susie_inf",
+          "ld_tier": "ukbb_highoverlap",
+          "n": 354,
+          "n_exact_one": 13
+        },
+        {
+          "method": "susie_rss",
+          "ld_tier": "1000g_eur",
+          "n": 354,
+          "n_exact_one": 57
+        },
+        {
+          "method": "susie_rss",
+          "ld_tier": "ukbb_highoverlap",
+          "n": 354,
+          "n_exact_one": 12
+        }
+      ],
+      "high_pip_calls": 353,
+      "retention_auroc_average_ranks": {
+        "trust_score": 0.5691919191919191,
+        "resolvability": 0.6213203463203463
+      }
+    },
+    "converged_only": {
+      "rows": 2056,
+      "by_method": [
+        {
+          "method": "rsparsepro",
+          "n": 708,
+          "n_exact_one": 62
+        },
+        {
+          "method": "susie_inf",
+          "n": 685,
+          "n_exact_one": 182
+        },
+        {
+          "method": "susie_rss",
+          "n": 663,
+          "n_exact_one": 24
+        }
+      ],
+      "by_tier": [
+        {
+          "method": "rsparsepro",
+          "ld_tier": "1000g_eur",
+          "n": 354,
+          "n_exact_one": 33
+        },
+        {
+          "method": "rsparsepro",
+          "ld_tier": "ukbb_highoverlap",
+          "n": 354,
+          "n_exact_one": 29
+        },
+        {
+          "method": "susie_inf",
+          "ld_tier": "1000g_eur",
+          "n": 332,
+          "n_exact_one": 169
+        },
+        {
+          "method": "susie_inf",
+          "ld_tier": "ukbb_highoverlap",
+          "n": 353,
+          "n_exact_one": 13
+        },
+        {
+          "method": "susie_rss",
+          "ld_tier": "1000g_eur",
+          "n": 310,
+          "n_exact_one": 13
+        },
+        {
+          "method": "susie_rss",
+          "ld_tier": "ukbb_highoverlap",
+          "n": 353,
+          "n_exact_one": 11
+        }
+      ],
+      "high_pip_calls": 352,
+      "retention_auroc_average_ranks": {
+        "trust_score": 0.5697430329352153,
+        "resolvability": 0.6223669923995657
+      }
+    }
+  }
+}

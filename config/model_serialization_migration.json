@@ -1,0 +1,21 @@
+{
+  "schema_version": "concord-model-namespace-migration-v1",
+  "reason": "replace former top-level research-package pickle names with concord.* names",
+  "scientific_change": false,
+  "artifacts": [
+    {
+      "artifact": "concord_trust.joblib",
+      "legacy_evaluated_sha256": "cd64b5818b5d499548f0a8409380d0535ae8d38d7445883a0893f85411408b67",
+      "release_sha256": "15e98c0d4ec9da4d2c5e6cea75222055e03fef0899178245542255e6ed2e7ea7",
+      "release_byte_size": 156257,
+      "verification": "bit-identical predict_proba on deterministic probe; no fit invoked"
+    },
+    {
+      "artifact": "concord_resolve.joblib",
+      "legacy_evaluated_sha256": "900fdebba3e9d7f3a895abf1075ae8259d807ddfbb6b115c5b2d3ee04459f6c2",
+      "release_sha256": "cd26f2dc397d9733abf271f4ce1eea8171280f33626ac0cbc9df26b4e50771cb",
+      "release_byte_size": 156030,
+      "verification": "bit-identical predict_proba on deterministic probe; no fit invoked"
+    }
+  ]
+}

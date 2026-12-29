@@ -1,0 +1,68 @@
+{
+  "reps_per_locus": 20,
+  "probe_loci": [
+    "chr5_73000001_76000001",
+    "chr4_154000001_157000001",
+    "chr10_55000001_58000001"
+  ],
+  "zs": [
+    6.0,
+    8.0,
+    11.0,
+    14.0
+  ],
+  "emit_target": 0.9,
+  "selection_criterion": "smallest z with susie_inf CS-emission >= 0.90 (coverage-blind, well-powered)",
+  "table": {
+    "6.0": {
+      "susie_inf": {
+        "emit": 0.8833333333333333,
+        "uncond_cov": 0.8833333333333333,
+        "cond_cov": 1.0
+      },
+      "rsparsepro": {
+        "emit": 0.9833333333333333,
+        "uncond_cov": 0.9833333333333333,
+        "cond_cov": 1.0
+      }
+    },
+    "8.0": {
+      "susie_inf": {
+        "emit": 1.0,
+        "uncond_cov": 0.9666666666666667,
+        "cond_cov": 0.9666666666666667
+      },
+      "rsparsepro": {
+        "emit": 1.0,
+        "uncond_cov": 0.9666666666666667,
+        "cond_cov": 0.9666666666666667
+      }
+    },
+    "11.0": {
+      "susie_inf": {
+        "emit": 1.0,
+        "uncond_cov": 0.9833333333333333,
+        "cond_cov": 0.9833333333333333
+      },
+      "rsparsepro": {
+        "emit": 1.0,
+        "uncond_cov": 0.9833333333333333,
+        "cond_cov": 0.9833333333333333
+      }
+    },
+    "14.0": {
+      "susie_inf": {
+        "emit": 1.0,
+        "uncond_cov": 1.0,
+        "cond_cov": 1.0
+      },
+      "rsparsepro": {
+        "emit": 1.0,
+        "uncond_cov": 1.0,
+        "cond_cov": 1.0
+      }
+    }
+  },
+  "chosen_z_proxy": 8.0,
+  "chosen_beta_proxy": 0.02529822128134703
+}

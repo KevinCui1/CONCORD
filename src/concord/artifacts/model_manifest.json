@@ -1,0 +1,145 @@
+{
+  "package_artifacts": "concord-trust + concord-resolve",
+  "trained_utc": "2026-07-18T19:54:37.799955+00:00",
+  "allowlist_version": "m3.v1",
+  "training_table": {
+    "path": "data/derived/trust_table.parquet",
+    "sha256": "d562cc322c0349a235a1aa7726607c2a7efb1e66677491649afd9ecc2c76cae4",
+    "n_rows": 280427,
+    "n_instances_resolve": 96000,
+    "methods": [
+      "rsparsepro",
+      "susie_inf",
+      "susie_rss"
+    ],
+    "scope": "160 frozen outcome-blind development loci only",
+    "n_loci": 160
+  },
+  "frozen_split": {
+    "path": "config/frozen_locus_split.json",
+    "manifest_sha256": "11d0333b4b55fb5035273a88f6823aa3ee8052be41705169de0731f893142f88",
+    "counts": {
+      "fit": 120,
+      "cal_iso": 20,
+      "cal_conf": 20,
+      "final": 40
+    },
+    "status_at_split_creation": "SEALED_NOT_EVALUATED",
+    "evaluation_event": "results/studies/M4.1_sealed_final_eval/sealed_final_results.json"
+  },
+  "concord_trust": {
+    "n_design_columns": 33,
+    "feature_names": [
+      "af_mismatch_ks",
+      "af_mismatch_max",
+      "af_mismatch_median",
+      "frac_dentist_outliers",
+      "frac_maf_lt_0_01",
+      "lambda_gc_local",
+      "ld_4th_moment",
+      "ld_condition_number",
+      "ld_purity_mean_top50",
+      "ld_purity_p90_top50",
+      "ldsc_intercept",
+      "ldscore_lead",
+      "ldscore_mean",
+      "lead_neglog10p",
+      "lead_z",
+      "locus_span_bp",
+      "n_dentist_outliers",
+      "n_eff",
+      "n_gws",
+      "n_het",
+      "n_variants",
+      "r_dentist_s_max",
+      "resid_var_scale",
+      "second_z",
+      "snp_density_per_mb",
+      "tau2_inf_slope",
+      "z_abs_kurt",
+      "z_abs_skew",
+      "z_gap"
+    ],
+    "design_columns": [
+      "af_mismatch_ks",
+      "af_mismatch_max",
+      "af_mismatch_median",
+      "frac_dentist_outliers",
+      "frac_maf_lt_0_01",
+      "lambda_gc_local",
+      "ld_4th_moment",
+      "ld_condition_number",
+      "ld_purity_mean_top50",
+      "ld_purity_p90_top50",
+      "ldsc_intercept",
+      "ldscore_lead",
+      "ldscore_mean",
+      "lead_neglog10p",
+      "lead_z",
+      "locus_span_bp",
+      "n_dentist_outliers",
+      "n_eff",
+      "n_gws",
+      "n_het",
+      "n_variants",
+      "r_dentist_s_max",
+      "resid_var_scale",
+      "second_z",
+      "snp_density_per_mb",
+      "tau2_inf_slope",
+      "z_abs_kurt",
+      "z_abs_skew",
+      "z_gap",
+      "top_pip",
+      "method__rsparsepro",
+      "method__susie_inf",
+      "method__susie_rss"
+    ],
+    "positive_rate": 0.3892991758996102,
+    "split_sizes": {
+      "fit": 210003,
+      "cal_iso": 35124,
+      "cal_conf": 35300
+    },
+    "metrics_status": "procedure-level OOF and exact-artifact final evaluation are separate"
+  },
+  "concord_resolve": {
+    "n_features": 17,
+    "feature_names": [
+      "frac_dentist_outliers",
+      "frac_maf_lt_0_01",
+      "lambda_gc_local",
+      "ld_condition_number",
+      "lead_neglog10p",
+      "lead_z",
+      "locus_span_bp",
+      "n_dentist_outliers",
+      "n_gws",
+      "n_variants",
+      "r_dentist_s_max",
+      "resid_var_scale",
+      "second_z",
+      "snp_density_per_mb",
+      "z_abs_kurt",
+      "z_abs_skew",
+      "z_gap"
+    ],
+    "positive_rate": 0.4098125,
+    "split_sizes": {
+      "fit": 72000,
+      "cal_iso": 12000,
+      "cal_conf": 12000
+    },
+    "metrics_status": "procedure-level OOF and exact-artifact final evaluation are separate"
+  },
+  "artifact_sha256": {
+    "concord_trust.joblib": "15e98c0d4ec9da4d2c5e6cea75222055e03fef0899178245542255e6ed2e7ea7",
+    "concord_resolve.joblib": "cd26f2dc397d9733abf271f4ce1eea8171280f33626ac0cbc9df26b4e50771cb"
+  },
+  "serialization_migration": {
+    "record": "config/model_serialization_migration.json",
+    "scientific_change": false,
+    "evaluated_artifacts": "results/evaluated_artifacts/"
+  },
+  "two_cell_sha256": "a97aab6e1a0a3c26593be1e89e6c426f9a5f0a9680337ca6d11104a2439aba87"
+}

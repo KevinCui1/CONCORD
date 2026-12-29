@@ -1,0 +1,245 @@
+{
+  "audit": "M3.1_target_viability",
+  "seed": 20260619,
+  "analysis_thresholds": {
+    "delta": 0.03,
+    "control_auroc_max": 0.55,
+    "selected_ece_max": 0.05,
+    "n_boot": 1000,
+    "n_splits": 5
+  },
+  "data": {
+    "n_rows": 350789,
+    "methods": [
+      "rsparsepro",
+      "susie_inf",
+      "susie_rss"
+    ],
+    "base_rate": 0.39040847917123966
+  },
+  "bh_regime_contrasts": {
+    "pvals": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "reject": [
+      true,
+      true,
+      true
+    ],
+    "q": 0.05
+  },
+  "verdicts": {
+    "arm_a_arbitration": "FAIL",
+    "arm_b_difficulty": "PASS",
+    "arm_c_guard": "PASS"
+  },
+  "central_targets": [
+    "arm_b_difficulty",
+    "arm_c_guard"
+  ],
+  "interpretation": "A pre-run predictor exceeded the regime baseline. Arbitration did not.",
+  "arm_a_arbitration": {
+    "unit": "instance (cell_hash, rep)",
+    "n_instances": 120000,
+    "n_loci": 200,
+    "methods": [
+      "rsparsepro",
+      "susie_inf",
+      "susie_rss"
+    ],
+    "precision": {
+      "argmax_trust": 0.3981166666666667,
+      "B0_oracle": 0.41094166666666665,
+      "B1_best_fixed": 0.402775,
+      "B2_argmax_raw_pip": 0.368175,
+      "B4_regime_fixed": 0.402775,
+      "B5_random": 0.38585833333333336,
+      "base_rate": 0.39040847917123966
+    },
+    "contrast_vs_B4_regime": {
+      "point": -0.00465833333333332,
+      "ci95": [
+        -0.005208333333333315,
+        -0.004016458333333335
+      ],
+      "boot_p": 0.0,
+      "passes_delta": false,
+      "ci_excludes_0": false
+    },
+    "contrast_vs_weak": {
+      "point": -0.00465833333333332,
+      "ci95": [
+        -0.005208333333333315,
+        -0.004016458333333335
+      ],
+      "boot_p": 0.0,
+      "passes_delta": false,
+      "ci_excludes_0": false,
+      "weak_baseline": "B1_best_fixed"
+    },
+    "selected_output_ece": 0.009183285617262454,
+    "selected_ece_ok": true,
+    "risk_coverage": [
+      {
+        "tau": 0.0012944983818770227,
+        "coverage": 1.0,
+        "precision_on_covered": 0.3981166666666667
+      },
+      {
+        "tau": 0.06583198707592891,
+        "coverage": 0.9038416666666667,
+        "precision_on_covered": 0.4368851476567614
+      },
+      {
+        "tau": 0.09428086070215176,
+        "coverage": 0.805325,
+        "precision_on_covered": 0.4818654994360455
+      },
+      {
+        "tau": 0.1346704871060172,
+        "coverage": 0.7028083333333334,
+        "precision_on_covered": 0.538470659378446
+      },
+      {
+        "tau": 0.18739635157545606,
+        "coverage": 0.6021583333333334,
+        "precision_on_covered": 0.6038970924037144
+      },
+      {
+        "tau": 0.28933189655172414,
+        "coverage": 0.5023083333333334,
+        "precision_on_covered": 0.682714800006636
+      },
+      {
+        "tau": 0.3797338792221085,
+        "coverage": 0.4019083333333333,
+        "precision_on_covered": 0.776462294470132
+      },
+      {
+        "tau": 0.5322690217391303,
+        "coverage": 0.30785833333333334,
+        "precision_on_covered": 0.8764853964215142
+      },
+      {
+        "tau": 0.8696120689655172,
+        "coverage": 0.202425,
+        "precision_on_covered": 0.9841093409081553
+      },
+      {
+        "tau": 1.0,
+        "coverage": 0.12148333333333333,
+        "precision_on_covered": 0.999931403484703
+      }
+    ],
+    "decision_curve": [
+      {
+        "pt": 0.3,
+        "net_benefit": 0.27554047619047617
+      },
+      {
+        "pt": 0.5,
+        "net_benefit": 0.23312500000000003
+      },
+      {
+        "pt": 0.7,
+        "net_benefit": 0.20342222222222223
+      },
+      {
+        "pt": 0.9,
+        "net_benefit": 0.1699
+      }
+    ],
+    "control_global_shuffle": {
+      "trust_auroc_perm": 0.49805293095502573,
+      "perm_contrast_vs_B4": -0.002633333333333321,
+      "collapsed": true
+    }
+  },
+  "arm_b_difficulty": {
+    "unit": "instance (cell_hash, rep)",
+    "n_instances": 120000,
+    "n_loci": 200,
+    "base_rate_resolvable": 0.41094166666666665,
+    "features": [
+      "frac_dentist_outliers",
+      "frac_maf_lt_0_01",
+      "lambda_gc_local",
+      "ld_condition_number",
+      "lead_neglog10p",
+      "lead_z",
+      "locus_span_bp",
+      "n_dentist_outliers",
+      "n_gws",
+      "n_variants",
+      "r_dentist_s_max",
+      "resid_var_scale",
+      "second_z",
+      "snp_density_per_mb",
+      "z_abs_kurt",
+      "z_abs_skew",
+      "z_gap"
+    ],
+    "auroc_model": 0.8683563695155737,
+    "auroc_tree_depth4": 0.8563120784896631,
+    "auroc_regime_base_rate": 0.5039173351559425,
+    "ece_model": 0.003717738063899302,
+    "contrast_vs_regime": {
+      "point": 0.3644390343596312,
+      "ci95": [
+        0.3591984967971904,
+        0.36957285918976884
+      ],
+      "boot_p": 0.0,
+      "passes_delta": true,
+      "ci_excludes_0": true
+    },
+    "control_global_shuffle": {
+      "auroc_perm": 0.49446659899326506,
+      "collapsed": true
+    }
+  },
+  "arm_c_guard": {
+    "unit": "row (method, instance)",
+    "n_rows": 350789,
+    "n_loci": 200,
+    "base_rate_reliable": 0.39040847917123966,
+    "n_inputs": 32,
+    "top_pip_excluded": true,
+    "auroc_model": 0.8851171934586926,
+    "auroc_regime_base_rate": 0.5238851530186338,
+    "ece_model": 0.00412651717026615,
+    "per_method": {
+      "rsparsepro": {
+        "n": 120000,
+        "base_rate": 0.402775,
+        "auroc_model": 0.8769110145997734
+      },
+      "susie_inf": {
+        "n": 116517,
+        "base_rate": 0.3691993443016899,
+        "auroc_model": 0.8926883984870518
+      },
+      "susie_rss": {
+        "n": 114272,
+        "base_rate": 0.3990478857462896,
+        "auroc_model": 0.8853617669003225
+      }
+    },
+    "contrast_vs_regime": {
+      "point": 0.36123204044005874,
+      "ci95": [
+        0.35640858743644693,
+        0.36579986653823743
+      ],
+      "boot_p": 0.0,
+      "passes_delta": true,
+      "ci_excludes_0": true
+    },
+    "control_global_shuffle": {
+      "auroc_perm": 0.49840735070139064,
+      "collapsed": true
+    }
+  }
+}

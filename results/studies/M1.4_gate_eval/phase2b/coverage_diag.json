@@ -1,0 +1,50 @@
+{
+  "reps": 30,
+  "z": 5.0,
+  "probe_loci": [
+    "chr5_73000001_76000001",
+    "chr4_154000001_157000001",
+    "chr10_55000001_58000001"
+  ],
+  "per_method": {
+    "susie_rss": {
+      "coverage_pooled": 0.6222222222222222,
+      "per_locus_coverage": [
+        0.5,
+        0.7333333333333333,
+        0.6333333333333333
+      ],
+      "cs_emit_rate_pooled": 0.6555555555555554,
+      "zero_cs_rate_pooled": 0.3444444444444445,
+      "median_covering_cs_size": 54.5,
+      "median_max_cs_size": 28.5,
+      "mean_causal_pip": 0.127690691568723
+    },
+    "susie_inf": {
+      "coverage_pooled": 0.5555555555555555,
+      "per_locus_coverage": [
+        0.43333333333333335,
+        0.7,
+        0.5333333333333333
+      ],
+      "cs_emit_rate_pooled": 0.6111111111111112,
+      "zero_cs_rate_pooled": 0.3888888888888889,
+      "median_covering_cs_size": 48.5,
+      "median_max_cs_size": 14.0,
+      "mean_causal_pip": 0.12014838578903576
+    },
+    "rsparsepro": {
+      "coverage_pooled": 0.7888888888888889,
+      "per_locus_coverage": [
+        0.7333333333333333,
+        0.8333333333333334,
+        0.8
+      ],
+      "cs_emit_rate_pooled": 0.8444444444444444,
+      "zero_cs_rate_pooled": 0.15555555555555553,
+      "median_covering_cs_size": 49.0,
+      "median_max_cs_size": 40.0,
+      "mean_causal_pip": 0.13006777777777778
+    }
+  }
+}

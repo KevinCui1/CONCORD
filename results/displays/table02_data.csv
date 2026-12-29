@@ -1,0 +1,8 @@
+row_id,block,block_plain,n_positive_runs,n_negative_runs,pair_weight,auroc_raw_pip,auroc_trust,contribution
+c_pos_c_neg,C_pos x C_neg,neither run saturated,99527,162319,0.86408930474572,0.8647293251673532,0.8917164741324494,0.02331930678631909
+s_pos_s_neg,S_pos x S_neg,both runs saturated,9643,8938,0.004609999462942236,0.5,0.9970861292097447,0.002291566788692958
+s_pos_c_neg,S_pos x C_neg,a saturated success against an ordinary failure,9643,162319,0.08372012786141428,1.0,0.9911924153137261,-0.0007373721160850811
+c_pos_s_neg,C_pos x S_neg,an ordinary success against a saturated failure,99527,8938,0.047580567929923455,0.0,0.9822022161242457,0.046733739265221036
+total,,"pooled difference, all four blocks",,,,,,0.07160724072414815
+attributable_to_saturated,,fraction of that difference attributable to the saturated stratum,,,,,,0.6743442904586707
+reconstruction_error,,largest absolute error in reconstructing either pooled AUROC from its four blocks,,,,,,1.1102230246251565e-16

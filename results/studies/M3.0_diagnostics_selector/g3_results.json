@@ -1,0 +1,204 @@
+{
+  "verdict": "FAIL",
+  "thresholds_verbatim": {
+    "lift_auroc_min": 0.05,
+    "permutation_auroc_max": 0.55,
+    "agreement_rate_min": 0.7,
+    "kappa_downgrade_min": 0.61
+  },
+  "label_space": [
+    "abstain",
+    "rsparsepro",
+    "susie_inf",
+    "susie_rss"
+  ],
+  "n_instances": 2400,
+  "n_loci": 200,
+  "label_distribution": {
+    "abstain": 989,
+    "rsparsepro": 988,
+    "susie_inf": 136,
+    "susie_rss": 287
+  },
+  "cv": {
+    "scheme": "chromosome-disjoint GroupKFold",
+    "n_splits": 5
+  },
+  "auroc_macro_ovr": {
+    "concord_pick": 0.6949882208973825,
+    "lead_z_rule": 0.5064821554145542,
+    "z_gap_rule": 0.4959633413659431,
+    "ld_condition_rule": 0.4985064272603068,
+    "dentist_slalom_flag": 0.6008116186563818,
+    "finngen_good_cs": 0.5198658015323113,
+    "shallow_tree_depth4": 0.6850323585167781,
+    "always_best_fixed": 0.49432242069535076
+  },
+  "auroc_per_class": {
+    "concord_pick": {
+      "abstain": 0.7275,
+      "rsparsepro": 0.6522,
+      "susie_inf": 0.8385,
+      "susie_rss": 0.5617
+    },
+    "lead_z_rule": {
+      "abstain": 0.5168,
+      "rsparsepro": 0.5091,
+      "susie_inf": 0.5,
+      "susie_rss": 0.5
+    },
+    "z_gap_rule": {
+      "abstain": 0.4869,
+      "rsparsepro": 0.497,
+      "susie_inf": 0.5,
+      "susie_rss": 0.5
+    },
+    "ld_condition_rule": {
+      "abstain": 0.4964,
+      "rsparsepro": 0.4976,
+      "susie_inf": 0.5,
+      "susie_rss": 0.5
+    },
+    "dentist_slalom_flag": {
+      "abstain": 0.7366,
+      "rsparsepro": 0.6666,
+      "susie_inf": 0.5,
+      "susie_rss": 0.5
+    },
+    "finngen_good_cs": {
+      "abstain": 0.547,
+      "rsparsepro": 0.5325,
+      "susie_inf": 0.5,
+      "susie_rss": 0.5
+    },
+    "shallow_tree_depth4": {
+      "abstain": 0.7291,
+      "rsparsepro": 0.6465,
+      "susie_inf": 0.8091,
+      "susie_rss": 0.5555
+    },
+    "always_best_fixed": {
+      "abstain": 0.4909,
+      "rsparsepro": 0.4864,
+      "susie_inf": 0.5,
+      "susie_rss": 0.5
+    }
+  },
+  "best_baseline": "shallow_tree_depth4",
+  "selector_lift": {
+    "point": 0.009955862380604419,
+    "ci95": [
+      -0.0045240883231053765,
+      0.026077111577584692
+    ],
+    "boot_p": 0.194,
+    "passes_0_05": false,
+    "ci_excludes_0": false
+  },
+  "permutation_control": {
+    "within_cell_auroc": 0.6733714848906539,
+    "passes_le_0_55": false,
+    "interpretation": "Within-cell shuffling preserves cell-specific base rates, so AUROC can exceed 0.5.",
+    "concord_pick_auroc": 0.6949882208973825,
+    "cell_base_rate_auroc": 0.7167703808927415,
+    "per_locus_skill_beyond_cell": 0.021616736006728643
+  },
+  "implementation_leak_check": {
+    "global_shuffle_auroc": 0.5137914003512329,
+    "expect_approx_0_5": true,
+    "checks_passed": true,
+    "folds_ld_block_disjoint": true,
+    "folds_chromosome_disjoint": true
+  },
+  "label_stability": {
+    "cross_utility_agreement_rate": 0.4708333333333333,
+    "passes_ge_0_70": false,
+    "kappa_vs_coverage_constrained": 0.8194246890436371,
+    "kappa_vs_fdp_constrained": 0.3786779288547306,
+    "kappa_min": 0.3786779288547306,
+    "kappa_downgrade_ge_0_61": false,
+    "pareto_consistency_nonabstain": 0.9900779588944011
+  },
+  "decision_quality_secondary": {
+    "best_baseline_by_utility": "dentist_slalom_flag",
+    "concord_pick_minus_best_lift": -0.0031327013537854817,
+    "downgrade_path_rescues_selector": false,
+    "per_policy": {
+      "concord_pick": {
+        "mean_utility": 0.04390855954676334,
+        "oracle_utility": 0.11484975422085995,
+        "mean_regret": 0.07094119467409662,
+        "balanced_accuracy": 0.35101142920944145
+      },
+      "lead_z_rule": {
+        "mean_utility": 0.015494714112108555,
+        "oracle_utility": 0.11484975422085995,
+        "mean_regret": 0.0993550401087514,
+        "balanced_accuracy": 0.25569037755390267
+      },
+      "z_gap_rule": {
+        "mean_utility": 0.014534730559631056,
+        "oracle_utility": 0.11484975422085995,
+        "mean_regret": 0.1003150236612289,
+        "balanced_accuracy": 0.24380354957160344
+      },
+      "ld_condition_rule": {
+        "mean_utility": 0.018432224971099233,
+        "oracle_utility": 0.11484975422085995,
+        "mean_regret": 0.09641752924976073,
+        "balanced_accuracy": 0.2503814735368405
+      },
+      "dentist_slalom_flag": {
+        "mean_utility": 0.047041260900548824,
+        "oracle_utility": 0.11484975422085995,
+        "mean_regret": 0.06780849332031112,
+        "balanced_accuracy": 0.3426834859568615
+      },
+      "finngen_good_cs": {
+        "mean_utility": 0.0310845870580767,
+        "oracle_utility": 0.11484975422085995,
+        "mean_regret": 0.08376516716278326,
+        "balanced_accuracy": 0.266817328672073
+      },
+      "shallow_tree_depth4": {
+        "mean_utility": 0.04457079770567249,
+        "oracle_utility": 0.11484975422085995,
+        "mean_regret": 0.07027895651518745,
+        "balanced_accuracy": 0.35042524805583664
+      },
+      "always_best_fixed": {
+        "mean_utility": 0.01179594165473616,
+        "oracle_utility": 0.11484975422085995,
+        "mean_regret": 0.1030538125661238,
+        "balanced_accuracy": 0.2433212708211378
+      }
+    }
+  },
+  "cfp_non_collapse": {
+    "ok": true,
+    "max_label_share": 0.5375,
+    "predicted_labels": [
+      "abstain",
+      "rsparsepro",
+      "susie_inf",
+      "susie_rss"
+    ]
+  },
+  "losro_auroc": {
+    "ld_tier=1000g_eur": 0.5810993550340507,
+    "ld_tier=1000g_mixed": 0.5610320729547922,
+    "ld_tier=in_sample": 0.4805685429870179,
+    "tau2_factor=0.0": 0.6906531738689295,
+    "tau2_factor=0.5": 0.7195081163972896,
+    "tau2_factor=2.0": 0.6844558320522847,
+    "tau2_factor=5.0": 0.686439228810628
+  },
+  "gate_decision": {
+    "lift_ge_0_05": false,
+    "permutation_le_0_55": false,
+    "label_agreement_ge_0_70": false,
+    "implementation_leakage_checks_passed": true,
+    "summary": "FAIL (AUROC gain 0.010, label agreement 0.47)."
+  },
+  "notes": "G3 evaluates a three-method (+abstain) selector only; any eight-method claim depends on a separate G3b analysis. Primary metric = macro-OvR AUROC under the recorded gate_config; decision quality is secondary unless the label-stability trigger fires."
+}

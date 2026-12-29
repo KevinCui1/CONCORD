@@ -1,0 +1,29 @@
+CONCORD v0.2.0
+Copyright 2026 Kevin Cui
+
+CONCORD's original code is distributed under GPL-3.0-only. The complete text is
+in LICENSE. Derived data and trained model artifacts
+are released under CC-BY-4.0; see LICENSES/CC-BY-4.0.txt.
+
+Third-party material
+--------------------
+
+SuSiE-inf (FinucaneLab/fine-mapping-inf) is redistributed byte-for-byte from
+revision dc4eef5f5f9eaaaa3d7fd25acfa9a3f0acfff60b under GPL-3.0. Its license is
+in LICENSE.
+
+The PolyFun LD reader is a documented extraction from PolyFun revision
+8b17b4ec87fde11f8d216c049c08d1420cd25de6, Copyright 2019 Omer Weissbrod,
+under the MIT License. Its license is in LICENSES/third-party/PolyFun-MIT.txt.
+
+RSparsePro is not redistributed. The evaluated upstream revision
+85f1a6ee1990bde3719f8358685e5c5f5efd7420 uses CC BY-NC-ND 4.0. Its license is
+retained in LICENSES/third-party/RSparsePro-CC-BY-NC-ND-4.0.txt to document the
+external optional backend and the historical analysis environment.
+
+Figure 1 uses Phosphor Regular icons from https://github.com/phosphor-icons/core
+under the MIT License. Copyright (c) 2023 Phosphor Icons.
+See LICENSES/third-party/Phosphor-MIT.txt.
+
+The R package susieR is an external runtime dependency and is not redistributed.
+External datasets retain the terms stated in data provenance manifests.

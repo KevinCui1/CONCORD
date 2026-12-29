@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://concord.local/schemas/dgp-v2-campaign-v1.schema.json",
+  "title": "CONCORD DGP-v2 campaign manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version", "state", "run_id", "run_type", "purpose", "run_namespace",
+    "dgp_version", "effect_model", "vg_target", "norm_cap", "base_seed", "K_grid",
+    "placement", "stress_cells", "n_samples", "n_reps", "methods", "bundles",
+    "expected", "code_provenance", "linux_lock_sha256", "image_digest", "campaign_sha256"
+  ],
+  "properties": {
+    "schema_version": {"const": "dgp-v2-campaign-v1"},
+    "state": {"enum": ["draft_local", "frozen"]},
+    "run_id": {"type": "string", "minLength": 1, "pattern": "^[^/]+$"},
+    "run_type": {"type": "string", "minLength": 1},
+    "purpose": {"type": "string", "minLength": 1},
+    "run_namespace": {"type": "string", "minLength": 1},
+    "dgp_version": {"const": "v2"},
+    "effect_model": {"const": "constant_total_variance_random_sign"},
+    "vg_target": {"type": "number", "exclusiveMinimum": 0},
+    "norm_cap": {"type": "number", "exclusiveMinimum": 0},
+    "base_seed": {"type": "integer", "minimum": 0},
+    "K_grid": {"const": [2, 3, 5]},
+    "placement": {"const": "neutral"},
+    "stress_cells": {
+      "type": "array", "minItems": 12, "maxItems": 12,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["ld_tier", "tau2_factor"],
+        "properties": {
+          "ld_tier": {"enum": ["in_sample", "1000g_eur", "1000g_mixed"]},
+          "tau2_factor": {"enum": [0.0, 0.5, 2.0, 5.0]}
+        }
+      }
+    },
+    "n_samples": {"type": "integer", "minimum": 1},
+    "n_reps": {"type": "integer", "minimum": 1},
+    "methods": {"const": ["susie_rss", "susie_inf", "rsparsepro"]},
+    "bundles": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/bundleRef"}},
+    "expected": {
+      "type": "object", "additionalProperties": false,
+      "required": ["n_loci", "cells_per_locus", "n_cells", "n_replicates", "method_results"],
+      "properties": {
+        "n_loci": {"type": "integer", "minimum": 1},
+        "cells_per_locus": {"const": 36},
+        "n_cells": {"type": "integer", "minimum": 36},
+        "n_replicates": {"type": "integer", "minimum": 36},
+        "method_results": {"type": "integer", "minimum": 108}
+      }
+    },
+    "code_provenance": {
+      "type": "object", "required": ["source_release", "dirty"],
+      "properties": {"source_release": {"type": "string", "minLength": 1}, "dirty": {"type": "boolean"}}
+    },
+    "linux_lock_sha256": {"type": ["string", "null"], "pattern": "^[0-9a-f]{64}$"},
+    "image_digest": {"type": ["string", "null"], "pattern": "^sha256:[0-9a-f]{64}$"},
+    "campaign_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+  },
+  "$defs": {
+    "bundleRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["index", "locus_id", "bundle_sha256", "relative_path", "role"],
+      "properties": {
+        "index": {"type": "integer", "minimum": 0},
+        "locus_id": {"type": "string", "minLength": 1},
+        "bundle_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "relative_path": {"type": "string", "minLength": 1},
+        "role": {"type": "string", "minLength": 1},
+        "n_variants": {"type": "integer", "minimum": 5}
+      }
+    }
+  }
+}

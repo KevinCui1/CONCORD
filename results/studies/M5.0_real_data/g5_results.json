@@ -1,0 +1,63 @@
+{
+  "data_source": "Pan-UKBB EUR (s3://pan-ukb-us-east-1)",
+  "framing": "limited consistency only; not coverage, accuracy, or causal recovery",
+  "artifact_evaluation": {
+    "kind": "exact_shipped_artifacts_on_unlabelled_real_data",
+    "artifact_sha256": {
+      "concord_trust.joblib": "cd64b5818b5d499548f0a8409380d0535ae8d38d7445883a0893f85411408b67",
+      "concord_resolve.joblib": "900fdebba3e9d7f3a895abf1075ae8259d807ddfbb6b115c5b2d3ee04459f6c2"
+    },
+    "simulation_training_scope": "160 frozen outcome-blind development loci only",
+    "frozen_split_manifest_sha256": "11d0333b4b55fb5035273a88f6823aa3ee8052be41705169de0731f893142f88",
+    "sealed_final_loci_used": false
+  },
+  "n_method_rows": 2106,
+  "traits": [
+    "bmi",
+    "creatinine_egfr",
+    "dbp",
+    "height",
+    "ldl",
+    "mcv",
+    "platelet",
+    "rbc",
+    "sbp",
+    "urate"
+  ],
+  "n_loci_total": 354,
+  "cross_method_topvariant_full_agreement_frac": 0.3700564971751412,
+  "cross_method_topvariant_full_disagreement_frac": 0.1850282485875706,
+  "cs_size_sum_median_by_method": {
+    "rsparsepro": 14.0,
+    "susie_inf": 2.0,
+    "susie_rss": 13.5
+  },
+  "ld_mismatch_top_variant_stable_frac": 0.5402298850574713,
+  "rfr": {
+    "n_ukbb_with_probe": 1062,
+    "n_confident_full_p90": 353,
+    "n_confident_trait_loci": 147,
+    "trust_auroc_predicts_retention": 0.5735209235209235,
+    "resolvability_auroc_predicts_retention": 0.6236652236652237,
+    "mean_trust_retained": 0.6450805235073863,
+    "mean_trust_dropped": 0.5252638545091516,
+    "retention_rate": 0.1274787535410765
+  },
+  "trust_score_summary": {
+    "mean": 0.37083630907128895,
+    "min": 0.004750593824228029,
+    "max": 1.0
+  },
+  "resolvability_summary": {
+    "mean": 0.4709093489693356,
+    "min": 0.0401854714064915,
+    "max": 1.0
+  },
+  "G5": {
+    "framing": "real-data consistency observation for concord-trust and concord-resolve",
+    "criterion_a_heads_track_rfr_stability": true,
+    "criterion_b_cross_method_agreement_nondegenerate": true,
+    "verdict": "PASS",
+    "note": "A failure indicates discordance that must be reported. The FinnGen cross-cohort comparison is follow-on work and was not run."
+  }
+}

@@ -1,0 +1,33 @@
+name: oos-tools
+channels:
+  - bioconda
+  - conda-forge
+dependencies:
+  - _openmp_mutex=4.5=7_kmp_llvm
+  - bcftools=1.23.1=h0ba0a6f_0
+  - bzip2=1.0.8=hd037594_9
+  - c-ares=1.34.6=hc919400_0
+  - ca-certificates=2026.5.20=hbd8a1cb_0
+  - gsl=2.7=h6e638da_0
+  - htslib=1.23.1=h44a9eb5_0
+  - krb5=1.22.2=h385eeb1_0
+  - libblas=3.11.0=8_h51639a9_openblas
+  - libcblas=3.11.0=8_hb0561ab_openblas
+  - libcurl=8.20.0=hd5a2499_0
+  - libcxx=22.1.7=h55c6f16_0
+  - libdeflate=1.25=hc11a715_0
+  - libedit=3.1.20250104=pl5321hafb1f1b_0
+  - libev=4.33=h93a5062_2
+  - libgcc=15.2.0=hcbb3090_19
+  - libgfortran=15.2.0=h07b0088_19
+  - libgfortran5=15.2.0=hdae7583_19
+  - liblzma=5.8.3=h8088a28_0
+  - libnghttp2=1.68.1=h8f3e76b_0
+  - libopenblas=0.3.33=openmp_he657e61_0
+  - libssh2=1.11.1=h1590b86_0
+  - libzlib=1.3.2=h8088a28_2
+  - llvm-openmp=22.1.7=hc7d1edf_0
+  - ncurses=6.6=h1d4f5a5_0
+  - openssl=3.6.3=hd24854e_0
+  - perl=5.32.1=7_h4614cfb_perl5
+  - zstd=1.5.7=hbf9d68e_6

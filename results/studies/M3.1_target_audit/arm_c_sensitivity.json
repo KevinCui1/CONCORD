@@ -1,0 +1,116 @@
+{
+  "audit": "M3.1_arm_c_difficulty_aware_sensitivity",
+  "supersedes": null,
+  "augments": "results/studies/M3.1_target_audit/target_audit_results.json (read-only; Arm C PASS refined)",
+  "seed": 20260619,
+  "analysis_thresholds": {
+    "delta": 0.03,
+    "control_auroc_max": 0.55,
+    "n_boot": 1000,
+    "n_splits": 5,
+    "note": "DELTA matches the margin used by the original target audit."
+  },
+  "data": {
+    "n_rows": 350789,
+    "n_loci": 200,
+    "methods": [
+      "rsparsepro",
+      "susie_inf",
+      "susie_rss"
+    ],
+    "base_rate_reliable": 0.39040847917123966
+  },
+  "guard_design": {
+    "n_inputs": 32,
+    "n_allowlist_features": 29,
+    "n_method_onehot": 3,
+    "top_pip_excluded": true
+  },
+  "reconstruction_cross_check": {
+    "guard_auroc_recomputed": 0.8851171934586926,
+    "guard_auroc_audited": 0.8851171934586926,
+    "difficulty_auroc_recomputed": 0.8683563695155737,
+    "difficulty_auroc_audited": 0.8683563695155737,
+    "guard_matches": true,
+    "difficulty_matches": true
+  },
+  "scores": {
+    "auroc_guard": 0.8851171934586926,
+    "auroc_difficulty_method_agnostic": 0.8757549247116784,
+    "auroc_difficulty_plus_method": 0.876307553848503
+  },
+  "primary_contrast_guard_vs_difficulty": {
+    "point": 0.00936226874701418,
+    "ci95": [
+      0.00863422980273347,
+      0.01017701369422877
+    ],
+    "boot_p": 0.0,
+    "passes_delta": false,
+    "ci_excludes_0": true
+  },
+  "severe_contrast_guard_vs_difficulty_plus_method": {
+    "point": 0.008809639610189546,
+    "ci95": [
+      0.008122768578486348,
+      0.00961118643722686
+    ],
+    "boot_p": 0.0,
+    "passes_delta": false,
+    "ci_excludes_0": true
+  },
+  "per_method": {
+    "rsparsepro": {
+      "n": 120000,
+      "guard_auroc": 0.8769110145997734,
+      "difficulty_auroc": 0.8719077037341192,
+      "contrast_guard_minus_difficulty": {
+        "point": 0.005003310865654198,
+        "ci95": [
+          0.004249630581979929,
+          0.00585414051555034
+        ],
+        "boot_p": 0.0,
+        "passes_delta": false,
+        "ci_excludes_0": true
+      }
+    },
+    "susie_inf": {
+      "n": 116517,
+      "guard_auroc": 0.8926883984870518,
+      "difficulty_auroc": 0.8790636463710775,
+      "contrast_guard_minus_difficulty": {
+        "point": 0.013624752115974359,
+        "ci95": [
+          0.012587396307172122,
+          0.014849050768739746
+        ],
+        "boot_p": 0.0,
+        "passes_delta": false,
+        "ci_excludes_0": true
+      }
+    },
+    "susie_rss": {
+      "n": 114272,
+      "guard_auroc": 0.8853617669003225,
+      "difficulty_auroc": 0.8777725099723985,
+      "contrast_guard_minus_difficulty": {
+        "point": 0.007589256927924004,
+        "ci95": [
+          0.006812754721791703,
+          0.008492058753533219
+        ],
+        "boot_p": 0.0,
+        "passes_delta": false,
+        "ci_excludes_0": true
+      }
+    }
+  },
+  "control_global_shuffle": {
+    "guard_auroc_perm": 0.49840735070139064,
+    "collapsed": true
+  },
+  "primary_verdict": "COLLAPSES_TO_DIFFICULTY",
+  "guard_claim_licensed": false,
+  "interpretation": "The method-specific guard missed the margin against locus difficulty."
+}

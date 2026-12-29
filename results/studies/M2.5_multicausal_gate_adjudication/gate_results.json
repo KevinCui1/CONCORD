@@ -1,0 +1,68 @@
+{
+  "gates": {
+    "ArmB_resolve_multicausal": {
+      "auroc": 0.6801811652372782,
+      "calibration_conformal_transfers": false,
+      "comparator": "prespecified_z_gap",
+      "conformal_80": 0.6502916666666667,
+      "discrimination_lift_point_only_not_robust": false,
+      "discrimination_lift_transfers": true,
+      "interpretation": "the resolve head's DISCRIMINATION lift over the prespecified z_gap comparator persists under multi-causal (locus-clustered 95% CI lower bound clears the locked \u03940.03), but its calibration/conformal coverage does NOT transfer",
+      "kind": "frozen_artifact_generalization_no_refit",
+      "lift_ci_95_locus_clustered": [
+        0.031066665063046478,
+        0.044461987077402364
+      ],
+      "lift_over_prespecified": 0.0376149943841142,
+      "population": "sealed_final_40_loci_allK"
+    },
+    "G2_multicausal": {
+      "complete_case_status": "PASS",
+      "kind": "multicausal_analogue",
+      "n_divergent_cells": 36,
+      "status": "PASS"
+    },
+    "G4_trust_multicausal": {
+      "auroc": 0.7003053229015787,
+      "calibration_transfers_to_multicausal": false,
+      "cluster_bootstrap": {
+        "auroc_trust_ci95": [
+          0.6892622617730033,
+          0.7111295430949486
+        ],
+        "conformal_80_coverage_ci95": [
+          0.6907147021648746,
+          0.717251560163648
+        ],
+        "ece_improvement_over_raw_pip_ci95": [
+          0.002217888615370867,
+          0.02903567887581621
+        ],
+        "n_boot": 1000,
+        "n_loci": 40
+      },
+      "conformal_80": 0.7043453523931441,
+      "ece_improvement": 0.015279711711554303,
+      "interpretation": "the K=1-calibrated trust head does NOT retain its calibration/conformal coverage under the multi-causal distribution shift; reported as an honest scope boundary, not a passed gate",
+      "kind": "frozen_artifact_generalization_no_refit",
+      "population": "sealed_final_40_loci_allK",
+      "status_vs_recorded_K1_thresholds": "FAIL"
+    },
+    "completeness_integrity": {
+      "kind": "authoritative_full_population",
+      "status": "PASS"
+    },
+    "dgp_v2_law": {
+      "kind": "new_confirmatory",
+      "status": "PASS"
+    }
+  },
+  "not_applicable": {
+    "G1a_null": "no K=0 cell in the production grid; harness null-guard already validated (K=1)",
+    "G1b_single_causal": "definitionally K=1; not a multi-causal gate",
+    "G3_selector": "concord-pick failed G3 and was dropped; not resurrected",
+    "G5_realdata": "real-data arm, orthogonal to simulation multi-causal",
+    "sealed_M4_1_one_shot": "K=1 final-locus exact-artifact one-shot; not repeated or refit against"
+  },
+  "schema_version": "concord-dgpv2-gate-results-v1"
+}

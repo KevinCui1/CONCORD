@@ -1,0 +1,1606 @@
+{
+  "base_seed": 20260604,
+  "n_target_window": 3000,
+  "loci": [
+    {
+      "prefix": "chr1_8000001_11000001",
+      "chrom": 1,
+      "bp_start": 9288539,
+      "bp_end": 9662369,
+      "realized_p": 3000,
+      "block_p": 20725
+    },
+    {
+      "prefix": "chr1_9000001_12000001",
+      "chrom": 1,
+      "bp_start": 10316025,
+      "bp_end": 10775715,
+      "realized_p": 3000,
+      "block_p": 21937
+    },
+    {
+      "prefix": "chr1_15000001_18000001",
+      "chrom": 1,
+      "bp_start": 16282912,
+      "bp_end": 16633202,
+      "realized_p": 3000,
+      "block_p": 23892
+    },
+    {
+      "prefix": "chr1_31000001_34000001",
+      "chrom": 1,
+      "bp_start": 32010875,
+      "bp_end": 32529245,
+      "realized_p": 3000,
+      "block_p": 19184
+    },
+    {
+      "prefix": "chr1_40000001_43000001",
+      "chrom": 1,
+      "bp_start": 41229180,
+      "bp_end": 41698256,
+      "realized_p": 3000,
+      "block_p": 19361
+    },
+    {
+      "prefix": "chr1_44000001_47000001",
+      "chrom": 1,
+      "bp_start": 45204362,
+      "bp_end": 45708115,
+      "realized_p": 3000,
+      "block_p": 17629
+    },
+    {
+      "prefix": "chr1_54000001_57000001",
+      "chrom": 1,
+      "bp_start": 55309528,
+      "bp_end": 55703573,
+      "realized_p": 3000,
+      "block_p": 21977
+    },
+    {
+      "prefix": "chr1_62000001_65000001",
+      "chrom": 1,
+      "bp_start": 63280565,
+      "bp_end": 63679592,
+      "realized_p": 3000,
+      "block_p": 21210
+    },
+    {
+      "prefix": "chr1_79000001_82000001",
+      "chrom": 1,
+      "bp_start": 80357819,
+      "bp_end": 80742129,
+      "realized_p": 3000,
+      "block_p": 24158
+    },
+    {
+      "prefix": "chr1_81000001_84000001",
+      "chrom": 1,
+      "bp_start": 82162910,
+      "bp_end": 82607642,
+      "realized_p": 3000,
+      "block_p": 21783
+    },
+    {
+      "prefix": "chr1_82000001_85000001",
+      "chrom": 1,
+      "bp_start": 83229390,
+      "bp_end": 83700583,
+      "realized_p": 3000,
+      "block_p": 20178
+    },
+    {
+      "prefix": "chr1_87000001_90000001",
+      "chrom": 1,
+      "bp_start": 88226394,
+      "bp_end": 88747694,
+      "realized_p": 3000,
+      "block_p": 19253
+    },
+    {
+      "prefix": "chr1_93000001_96000001",
+      "chrom": 1,
+      "bp_start": 94320191,
+      "bp_end": 94772419,
+      "realized_p": 3000,
+      "block_p": 18963
+    },
+    {
+      "prefix": "chr1_162000001_165000001",
+      "chrom": 1,
+      "bp_start": 163270747,
+      "bp_end": 163673738,
+      "realized_p": 3000,
+      "block_p": 21624
+    },
+    {
+      "prefix": "chr1_163000001_166000001",
+      "chrom": 1,
+      "bp_start": 164311814,
+      "bp_end": 164760468,
+      "realized_p": 3000,
+      "block_p": 22120
+    },
+    {
+      "prefix": "chr1_167000001_170000001",
+      "chrom": 1,
+      "bp_start": 168363080,
+      "bp_end": 168734730,
+      "realized_p": 3000,
+      "block_p": 22279
+    },
+    {
+      "prefix": "chr1_187000001_190000001",
+      "chrom": 1,
+      "bp_start": 188440919,
+      "bp_end": 188765474,
+      "realized_p": 3000,
+      "block_p": 24698
+    },
+    {
+      "prefix": "chr1_195000001_198000001",
+      "chrom": 1,
+      "bp_start": 196160876,
+      "bp_end": 196666044,
+      "realized_p": 3000,
+      "block_p": 19781
+    },
+    {
+      "prefix": "chr1_210000001_213000001",
+      "chrom": 1,
+      "bp_start": 211273028,
+      "bp_end": 211699591,
+      "realized_p": 3000,
+      "block_p": 21507
+    },
+    {
+      "prefix": "chr1_215000001_218000001",
+      "chrom": 1,
+      "bp_start": 216306127,
+      "bp_end": 216777163,
+      "realized_p": 3000,
+      "block_p": 21133
+    },
+    {
+      "prefix": "chr2_45000001_48000001",
+      "chrom": 2,
+      "bp_start": 46347989,
+      "bp_end": 46726872,
+      "realized_p": 3000,
+      "block_p": 23756
+    },
+    {
+      "prefix": "chr2_56000001_59000001",
+      "chrom": 2,
+      "bp_start": 57186473,
+      "bp_end": 57513131,
+      "realized_p": 3000,
+      "block_p": 22556
+    },
+    {
+      "prefix": "chr2_78000001_81000001",
+      "chrom": 2,
+      "bp_start": 79309717,
+      "bp_end": 79706964,
+      "realized_p": 3000,
+      "block_p": 22222
+    },
+    {
+      "prefix": "chr2_86000001_89000001",
+      "chrom": 2,
+      "bp_start": 86997389,
+      "bp_end": 87778122,
+      "realized_p": 3000,
+      "block_p": 15871
+    },
+    {
+      "prefix": "chr2_87000001_90000001",
+      "chrom": 2,
+      "bp_start": 88449649,
+      "bp_end": 88854890,
+      "realized_p": 3000,
+      "block_p": 14572
+    },
+    {
+      "prefix": "chr2_96000001_99000001",
+      "chrom": 2,
+      "bp_start": 97354017,
+      "bp_end": 97916367,
+      "realized_p": 3000,
+      "block_p": 12967
+    },
+    {
+      "prefix": "chr2_109000001_112000001",
+      "chrom": 2,
+      "bp_start": 109820279,
+      "bp_end": 110325040,
+      "realized_p": 3000,
+      "block_p": 14927
+    },
+    {
+      "prefix": "chr2_111000001_114000001",
+      "chrom": 2,
+      "bp_start": 112492858,
+      "bp_end": 112945188,
+      "realized_p": 3000,
+      "block_p": 15978
+    },
+    {
+      "prefix": "chr2_112000001_115000001",
+      "chrom": 2,
+      "bp_start": 113389273,
+      "bp_end": 113838608,
+      "realized_p": 3000,
+      "block_p": 18886
+    },
+    {
+      "prefix": "chr2_118000001_121000001",
+      "chrom": 2,
+      "bp_start": 119209936,
+      "bp_end": 119650580,
+      "realized_p": 3000,
+      "block_p": 20893
+    },
+    {
+      "prefix": "chr2_147000001_150000001",
+      "chrom": 2,
+      "bp_start": 148336131,
+      "bp_end": 148863751,
+      "realized_p": 3000,
+      "block_p": 15937
+    },
+    {
+      "prefix": "chr2_154000001_157000001",
+      "chrom": 2,
+      "bp_start": 155266341,
+      "bp_end": 155709791,
+      "realized_p": 3000,
+      "block_p": 19545
+    },
+    {
+      "prefix": "chr2_164000001_167000001",
+      "chrom": 2,
+      "bp_start": 165272190,
+      "bp_end": 165783455,
+      "realized_p": 3000,
+      "block_p": 18000
+    },
+    {
+      "prefix": "chr2_172000001_175000001",
+      "chrom": 2,
+      "bp_start": 173336637,
+      "bp_end": 173723997,
+      "realized_p": 3000,
+      "block_p": 21052
+    },
+    {
+      "prefix": "chr2_212000001_215000001",
+      "chrom": 2,
+      "bp_start": 213195197,
+      "bp_end": 213573374,
+      "realized_p": 3000,
+      "block_p": 23130
+    },
+    {
+      "prefix": "chr2_219000001_222000001",
+      "chrom": 2,
+      "bp_start": 220401663,
+      "bp_end": 220807947,
+      "realized_p": 3000,
+      "block_p": 19888
+    },
+    {
+      "prefix": "chr2_231000001_234000001",
+      "chrom": 2,
+      "bp_start": 232287909,
+      "bp_end": 232695802,
+      "realized_p": 3000,
+      "block_p": 22394
+    },
+    {
+      "prefix": "chr2_240000001_243000001",
+      "chrom": 2,
+      "bp_start": 241304614,
+      "bp_end": 241640603,
+      "realized_p": 3000,
+      "block_p": 26573
+    },
+    {
+      "prefix": "chr3_2000001_5000001",
+      "chrom": 3,
+      "bp_start": 3285954,
+      "bp_end": 3600020,
+      "realized_p": 3000,
+      "block_p": 27469
+    },
+    {
+      "prefix": "chr3_91000001_94000001",
+      "chrom": 3,
+      "bp_start": 93505006,
+      "bp_end": 93999964,
+      "realized_p": 2382,
+      "block_p": 2382
+    },
+    {
+      "prefix": "chr3_103000001_106000001",
+      "chrom": 3,
+      "bp_start": 104265023,
+      "bp_end": 104645266,
+      "realized_p": 3000,
+      "block_p": 23113
+    },
+    {
+      "prefix": "chr3_114000001_117000001",
+      "chrom": 3,
+      "bp_start": 115433578,
+      "bp_end": 115914271,
+      "realized_p": 3000,
+      "block_p": 18489
+    },
+    {
+      "prefix": "chr3_118000001_121000001",
+      "chrom": 3,
+      "bp_start": 119218714,
+      "bp_end": 119652228,
+      "realized_p": 3000,
+      "block_p": 20558
+    },
+    {
+      "prefix": "chr3_134000001_137000001",
+      "chrom": 3,
+      "bp_start": 135083887,
+      "bp_end": 135650151,
+      "realized_p": 3000,
+      "block_p": 17056
+    },
+    {
+      "prefix": "chr3_136000001_139000001",
+      "chrom": 3,
+      "bp_start": 137282314,
+      "bp_end": 137764207,
+      "realized_p": 3000,
+      "block_p": 16813
+    },
+    {
+      "prefix": "chr3_142000001_145000001",
+      "chrom": 3,
+      "bp_start": 143412550,
+      "bp_end": 143777966,
+      "realized_p": 3000,
+      "block_p": 20728
+    },
+    {
+      "prefix": "chr3_144000001_147000001",
+      "chrom": 3,
+      "bp_start": 145271530,
+      "bp_end": 145620355,
+      "realized_p": 3000,
+      "block_p": 23031
+    },
+    {
+      "prefix": "chr3_149000001_152000001",
+      "chrom": 3,
+      "bp_start": 150257526,
+      "bp_end": 150726612,
+      "realized_p": 3000,
+      "block_p": 20346
+    },
+    {
+      "prefix": "chr3_156000001_159000001",
+      "chrom": 3,
+      "bp_start": 157276794,
+      "bp_end": 157720197,
+      "realized_p": 3000,
+      "block_p": 19502
+    },
+    {
+      "prefix": "chr3_158000001_161000001",
+      "chrom": 3,
+      "bp_start": 159218035,
+      "bp_end": 159721373,
+      "realized_p": 3000,
+      "block_p": 19102
+    },
+    {
+      "prefix": "chr3_181000001_184000001",
+      "chrom": 3,
+      "bp_start": 182421066,
+      "bp_end": 182907993,
+      "realized_p": 3000,
+      "block_p": 18656
+    },
+    {
+      "prefix": "chr3_188000001_191000001",
+      "chrom": 3,
+      "bp_start": 189460059,
+      "bp_end": 189824832,
+      "realized_p": 3000,
+      "block_p": 23373
+    },
+    {
+      "prefix": "chr3_193000001_196000001",
+      "chrom": 3,
+      "bp_start": 194468603,
+      "bp_end": 194767107,
+      "realized_p": 3000,
+      "block_p": 26461
+    },
+    {
+      "prefix": "chr4_2000001_5000001",
+      "chrom": 4,
+      "bp_start": 3597723,
+      "bp_end": 3850567,
+      "realized_p": 3000,
+      "block_p": 27432
+    },
+    {
+      "prefix": "chr4_5000001_8000001",
+      "chrom": 4,
+      "bp_start": 6361814,
+      "bp_end": 6688235,
+      "realized_p": 3000,
+      "block_p": 29871
+    },
+    {
+      "prefix": "chr4_14000001_17000001",
+      "chrom": 4,
+      "bp_start": 15149829,
+      "bp_end": 15639964,
+      "realized_p": 3000,
+      "block_p": 22085
+    },
+    {
+      "prefix": "chr4_32000001_35000001",
+      "chrom": 4,
+      "bp_start": 33138423,
+      "bp_end": 33588438,
+      "realized_p": 3000,
+      "block_p": 23022
+    },
+    {
+      "prefix": "chr4_42000001_45000001",
+      "chrom": 4,
+      "bp_start": 43265707,
+      "bp_end": 43663291,
+      "realized_p": 3000,
+      "block_p": 22870
+    },
+    {
+      "prefix": "chr4_44000001_47000001",
+      "chrom": 4,
+      "bp_start": 45164668,
+      "bp_end": 45587050,
+      "realized_p": 3000,
+      "block_p": 20567
+    },
+    {
+      "prefix": "chr4_62000001_65000001",
+      "chrom": 4,
+      "bp_start": 63484129,
+      "bp_end": 63811468,
+      "realized_p": 3000,
+      "block_p": 23406
+    },
+    {
+      "prefix": "chr4_81000001_84000001",
+      "chrom": 4,
+      "bp_start": 82320915,
+      "bp_end": 82741395,
+      "realized_p": 3000,
+      "block_p": 21079
+    },
+    {
+      "prefix": "chr4_88000001_91000001",
+      "chrom": 4,
+      "bp_start": 89201330,
+      "bp_end": 89738342,
+      "realized_p": 3000,
+      "block_p": 20833
+    },
+    {
+      "prefix": "chr4_92000001_95000001",
+      "chrom": 4,
+      "bp_start": 93183397,
+      "bp_end": 93651863,
+      "realized_p": 3000,
+      "block_p": 20058
+    },
+    {
+      "prefix": "chr4_128000001_131000001",
+      "chrom": 4,
+      "bp_start": 129457141,
+      "bp_end": 129868139,
+      "realized_p": 3000,
+      "block_p": 19535
+    },
+    {
+      "prefix": "chr4_140000001_143000001",
+      "chrom": 4,
+      "bp_start": 141320130,
+      "bp_end": 141813872,
+      "realized_p": 3000,
+      "block_p": 19322
+    },
+    {
+      "prefix": "chr4_142000001_145000001",
+      "chrom": 4,
+      "bp_start": 143291015,
+      "bp_end": 143776764,
+      "realized_p": 3000,
+      "block_p": 20591
+    },
+    {
+      "prefix": "chr4_153000001_156000001",
+      "chrom": 4,
+      "bp_start": 154342696,
+      "bp_end": 154747277,
+      "realized_p": 3000,
+      "block_p": 20557
+    },
+    {
+      "prefix": "chr4_173000001_176000001",
+      "chrom": 4,
+      "bp_start": 174416719,
+      "bp_end": 174843875,
+      "realized_p": 3000,
+      "block_p": 20530
+    },
+    {
+      "prefix": "chr5_6000001_9000001",
+      "chrom": 5,
+      "bp_start": 7365548,
+      "bp_end": 7803155,
+      "realized_p": 3000,
+      "block_p": 24610
+    },
+    {
+      "prefix": "chr5_13000001_16000001",
+      "chrom": 5,
+      "bp_start": 14116551,
+      "bp_end": 14574155,
+      "realized_p": 3000,
+      "block_p": 20858
+    },
+    {
+      "prefix": "chr5_18000001_21000001",
+      "chrom": 5,
+      "bp_start": 19286676,
+      "bp_end": 19625432,
+      "realized_p": 3000,
+      "block_p": 23220
+    },
+    {
+      "prefix": "chr5_21000001_24000001",
+      "chrom": 5,
+      "bp_start": 22347497,
+      "bp_end": 22814156,
+      "realized_p": 3000,
+      "block_p": 21169
+    },
+    {
+      "prefix": "chr5_44000001_47000001",
+      "chrom": 5,
+      "bp_start": 45162098,
+      "bp_end": 45776390,
+      "realized_p": 3000,
+      "block_p": 16862
+    },
+    {
+      "prefix": "chr5_78000001_81000001",
+      "chrom": 5,
+      "bp_start": 79284917,
+      "bp_end": 79655782,
+      "realized_p": 3000,
+      "block_p": 20308
+    },
+    {
+      "prefix": "chr5_87000001_90000001",
+      "chrom": 5,
+      "bp_start": 88290753,
+      "bp_end": 88915073,
+      "realized_p": 3000,
+      "block_p": 15625
+    },
+    {
+      "prefix": "chr5_101000001_104000001",
+      "chrom": 5,
+      "bp_start": 102208339,
+      "bp_end": 102715151,
+      "realized_p": 3000,
+      "block_p": 21500
+    },
+    {
+      "prefix": "chr5_128000001_131000001",
+      "chrom": 5,
+      "bp_start": 129059643,
+      "bp_end": 129552289,
+      "realized_p": 3000,
+      "block_p": 19518
+    },
+    {
+      "prefix": "chr5_133000001_136000001",
+      "chrom": 5,
+      "bp_start": 134348146,
+      "bp_end": 134828111,
+      "realized_p": 3000,
+      "block_p": 18786
+    },
+    {
+      "prefix": "chr5_144000001_147000001",
+      "chrom": 5,
+      "bp_start": 145253201,
+      "bp_end": 145712444,
+      "realized_p": 3000,
+      "block_p": 20113
+    },
+    {
+      "prefix": "chr5_167000001_170000001",
+      "chrom": 5,
+      "bp_start": 168346364,
+      "bp_end": 168717395,
+      "realized_p": 3000,
+      "block_p": 21543
+    },
+    {
+      "prefix": "chr5_169000001_172000001",
+      "chrom": 5,
+      "bp_start": 170237384,
+      "bp_end": 170751512,
+      "realized_p": 3000,
+      "block_p": 21324
+    },
+    {
+      "prefix": "chr5_171000001_174000001",
+      "chrom": 5,
+      "bp_start": 172322274,
+      "bp_end": 172765347,
+      "realized_p": 3000,
+      "block_p": 22532
+    },
+    {
+      "prefix": "chr5_175000001_178000001",
+      "chrom": 5,
+      "bp_start": 176347040,
+      "bp_end": 176838312,
+      "realized_p": 3000,
+      "block_p": 19523
+    },
+    {
+      "prefix": "chr6_17000001_20000001",
+      "chrom": 6,
+      "bp_start": 18360399,
+      "bp_end": 18702014,
+      "realized_p": 3000,
+      "block_p": 23070
+    },
+    {
+      "prefix": "chr6_75000001_78000001",
+      "chrom": 6,
+      "bp_start": 76377150,
+      "bp_end": 76851867,
+      "realized_p": 3000,
+      "block_p": 21480
+    },
+    {
+      "prefix": "chr6_82000001_85000001",
+      "chrom": 6,
+      "bp_start": 83154853,
+      "bp_end": 83585704,
+      "realized_p": 3000,
+      "block_p": 19134
+    },
+    {
+      "prefix": "chr6_113000001_116000001",
+      "chrom": 6,
+      "bp_start": 114321536,
+      "bp_end": 114878480,
+      "realized_p": 3000,
+      "block_p": 20079
+    },
+    {
+      "prefix": "chr6_116000001_119000001",
+      "chrom": 6,
+      "bp_start": 117291321,
+      "bp_end": 117729835,
+      "realized_p": 3000,
+      "block_p": 19395
+    },
+    {
+      "prefix": "chr7_27000001_30000001",
+      "chrom": 7,
+      "bp_start": 28361889,
+      "bp_end": 28768860,
+      "realized_p": 3000,
+      "block_p": 21273
+    },
+    {
+      "prefix": "chr7_30000001_33000001",
+      "chrom": 7,
+      "bp_start": 31438736,
+      "bp_end": 31855674,
+      "realized_p": 3000,
+      "block_p": 21436
+    },
+    {
+      "prefix": "chr7_67000001_70000001",
+      "chrom": 7,
+      "bp_start": 68021335,
+      "bp_end": 68368684,
+      "realized_p": 3000,
+      "block_p": 22177
+    },
+    {
+      "prefix": "chr7_71000001_74000001",
+      "chrom": 7,
+      "bp_start": 72006634,
+      "bp_end": 72731060,
+      "realized_p": 3000,
+      "block_p": 18358
+    },
+    {
+      "prefix": "chr7_101000001_104000001",
+      "chrom": 7,
+      "bp_start": 102370268,
+      "bp_end": 102851163,
+      "realized_p": 3000,
+      "block_p": 20420
+    },
+    {
+      "prefix": "chr7_102000001_105000001",
+      "chrom": 7,
+      "bp_start": 103397404,
+      "bp_end": 103806487,
+      "realized_p": 3000,
+      "block_p": 19580
+    },
+    {
+      "prefix": "chr7_105000001_108000001",
+      "chrom": 7,
+      "bp_start": 106214678,
+      "bp_end": 106655989,
+      "realized_p": 3000,
+      "block_p": 20403
+    },
+    {
+      "prefix": "chr7_114000001_117000001",
+      "chrom": 7,
+      "bp_start": 115228219,
+      "bp_end": 115736422,
+      "realized_p": 3000,
+      "block_p": 16829
+    },
+    {
+      "prefix": "chr7_126000001_129000001",
+      "chrom": 7,
+      "bp_start": 127249619,
+      "bp_end": 127844739,
+      "realized_p": 3000,
+      "block_p": 19139
+    },
+    {
+      "prefix": "chr7_134000001_137000001",
+      "chrom": 7,
+      "bp_start": 135265077,
+      "bp_end": 135659648,
+      "realized_p": 3000,
+      "block_p": 21087
+    },
+    {
+      "prefix": "chr8_1000001_4000001",
+      "chrom": 8,
+      "bp_start": 2632137,
+      "bp_end": 2882846,
+      "realized_p": 3000,
+      "block_p": 45297
+    },
+    {
+      "prefix": "chr8_2000001_5000001",
+      "chrom": 8,
+      "bp_start": 3527200,
+      "bp_end": 3668412,
+      "realized_p": 3000,
+      "block_p": 48783
+    },
+    {
+      "prefix": "chr8_32000001_35000001",
+      "chrom": 8,
+      "bp_start": 33262575,
+      "bp_end": 33710646,
+      "realized_p": 3000,
+      "block_p": 21160
+    },
+    {
+      "prefix": "chr8_41000001_44000001",
+      "chrom": 8,
+      "bp_start": 42281154,
+      "bp_end": 42724044,
+      "realized_p": 3000,
+      "block_p": 20792
+    },
+    {
+      "prefix": "chr8_50000001_53000001",
+      "chrom": 8,
+      "bp_start": 51390508,
+      "bp_end": 51745154,
+      "realized_p": 3000,
+      "block_p": 23382
+    },
+    {
+      "prefix": "chr8_59000001_62000001",
+      "chrom": 8,
+      "bp_start": 60217274,
+      "bp_end": 60708920,
+      "realized_p": 3000,
+      "block_p": 19859
+    },
+    {
+      "prefix": "chr8_62000001_65000001",
+      "chrom": 8,
+      "bp_start": 63199885,
+      "bp_end": 63641947,
+      "realized_p": 3000,
+      "block_p": 19999
+    },
+    {
+      "prefix": "chr8_82000001_85000001",
+      "chrom": 8,
+      "bp_start": 83415462,
+      "bp_end": 83797038,
+      "realized_p": 3000,
+      "block_p": 23220
+    },
+    {
+      "prefix": "chr8_110000001_113000001",
+      "chrom": 8,
+      "bp_start": 111246711,
+      "bp_end": 111806291,
+      "realized_p": 3000,
+      "block_p": 18243
+    },
+    {
+      "prefix": "chr8_116000001_119000001",
+      "chrom": 8,
+      "bp_start": 117299673,
+      "bp_end": 117833052,
+      "realized_p": 3000,
+      "block_p": 18613
+    },
+    {
+      "prefix": "chr8_133000001_136000001",
+      "chrom": 8,
+      "bp_start": 134395869,
+      "bp_end": 134754679,
+      "realized_p": 3000,
+      "block_p": 23026
+    },
+    {
+      "prefix": "chr8_141000001_144000001",
+      "chrom": 8,
+      "bp_start": 142438913,
+      "bp_end": 142834962,
+      "realized_p": 3000,
+      "block_p": 23519
+    },
+    {
+      "prefix": "chr9_4000001_7000001",
+      "chrom": 9,
+      "bp_start": 5190161,
+      "bp_end": 5569750,
+      "realized_p": 3000,
+      "block_p": 25720
+    },
+    {
+      "prefix": "chr9_13000001_16000001",
+      "chrom": 9,
+      "bp_start": 14398212,
+      "bp_end": 14757559,
+      "realized_p": 3000,
+      "block_p": 24655
+    },
+    {
+      "prefix": "chr9_16000001_19000001",
+      "chrom": 9,
+      "bp_start": 17312399,
+      "bp_end": 17657144,
+      "realized_p": 3000,
+      "block_p": 26283
+    },
+    {
+      "prefix": "chr9_20000001_23000001",
+      "chrom": 9,
+      "bp_start": 21324554,
+      "bp_end": 21712185,
+      "realized_p": 3000,
+      "block_p": 22593
+    },
+    {
+      "prefix": "chr9_22000001_25000001",
+      "chrom": 9,
+      "bp_start": 23266190,
+      "bp_end": 23638736,
+      "realized_p": 3000,
+      "block_p": 23669
+    },
+    {
+      "prefix": "chr9_36000001_39000001",
+      "chrom": 9,
+      "bp_start": 37280606,
+      "bp_end": 37696596,
+      "realized_p": 3000,
+      "block_p": 20155
+    },
+    {
+      "prefix": "chr9_39000001_42000001",
+      "chrom": 9,
+      "bp_start": 39087057,
+      "bp_end": 41218310,
+      "realized_p": 3000,
+      "block_p": 4269
+    },
+    {
+      "prefix": "chr10_46000001_49000001",
+      "chrom": 10,
+      "bp_start": 47091575,
+      "bp_end": 47739153,
+      "realized_p": 3000,
+      "block_p": 9520
+    },
+    {
+      "prefix": "chr10_97000001_100000001",
+      "chrom": 10,
+      "bp_start": 98246335,
+      "bp_end": 98715698,
+      "realized_p": 3000,
+      "block_p": 19904
+    },
+    {
+      "prefix": "chr10_124000001_127000001",
+      "chrom": 10,
+      "bp_start": 125344952,
+      "bp_end": 125689632,
+      "realized_p": 3000,
+      "block_p": 22622
+    },
+    {
+      "prefix": "chr10_126000001_129000001",
+      "chrom": 10,
+      "bp_start": 127223118,
+      "bp_end": 127679188,
+      "realized_p": 3000,
+      "block_p": 21769
+    },
+    {
+      "prefix": "chr11_13000001_16000001",
+      "chrom": 11,
+      "bp_start": 14052814,
+      "bp_end": 14636316,
+      "realized_p": 3000,
+      "block_p": 18615
+    },
+    {
+      "prefix": "chr11_14000001_17000001",
+      "chrom": 11,
+      "bp_start": 15301123,
+      "bp_end": 15817470,
+      "realized_p": 3000,
+      "block_p": 16708
+    },
+    {
+      "prefix": "chr11_21000001_24000001",
+      "chrom": 11,
+      "bp_start": 22320299,
+      "bp_end": 22714037,
+      "realized_p": 3000,
+      "block_p": 25236
+    },
+    {
+      "prefix": "chr11_27000001_30000001",
+      "chrom": 11,
+      "bp_start": 28427966,
+      "bp_end": 28935174,
+      "realized_p": 3000,
+      "block_p": 18083
+    },
+    {
+      "prefix": "chr11_60000001_63000001",
+      "chrom": 11,
+      "bp_start": 61268117,
+      "bp_end": 61771846,
+      "realized_p": 3000,
+      "block_p": 19805
+    },
+    {
+      "prefix": "chr11_70000001_73000001",
+      "chrom": 11,
+      "bp_start": 71269788,
+      "bp_end": 71503539,
+      "realized_p": 3000,
+      "block_p": 21951
+    },
+    {
+      "prefix": "chr11_71000001_74000001",
+      "chrom": 11,
+      "bp_start": 72014453,
+      "bp_end": 72494063,
+      "realized_p": 3000,
+      "block_p": 21552
+    },
+    {
+      "prefix": "chr11_74000001_77000001",
+      "chrom": 11,
+      "bp_start": 75283915,
+      "bp_end": 75826685,
+      "realized_p": 3000,
+      "block_p": 19568
+    },
+    {
+      "prefix": "chr11_75000001_78000001",
+      "chrom": 11,
+      "bp_start": 76334403,
+      "bp_end": 76740251,
+      "realized_p": 3000,
+      "block_p": 19421
+    },
+    {
+      "prefix": "chr11_86000001_89000001",
+      "chrom": 11,
+      "bp_start": 87304857,
+      "bp_end": 87659130,
+      "realized_p": 3000,
+      "block_p": 24151
+    },
+    {
+      "prefix": "chr11_89000001_92000001",
+      "chrom": 11,
+      "bp_start": 90461626,
+      "bp_end": 90868440,
+      "realized_p": 3000,
+      "block_p": 21034
+    },
+    {
+      "prefix": "chr11_105000001_108000001",
+      "chrom": 11,
+      "bp_start": 106440007,
+      "bp_end": 106900238,
+      "realized_p": 3000,
+      "block_p": 19945
+    },
+    {
+      "prefix": "chr11_111000001_114000001",
+      "chrom": 11,
+      "bp_start": 112337705,
+      "bp_end": 112766238,
+      "realized_p": 3000,
+      "block_p": 18913
+    },
+    {
+      "prefix": "chr11_121000001_124000001",
+      "chrom": 11,
+      "bp_start": 122441160,
+      "bp_end": 122846693,
+      "realized_p": 3000,
+      "block_p": 21091
+    },
+    {
+      "prefix": "chr12_58000001_61000001",
+      "chrom": 12,
+      "bp_start": 59284551,
+      "bp_end": 59772220,
+      "realized_p": 3000,
+      "block_p": 19927
+    },
+    {
+      "prefix": "chr12_68000001_71000001",
+      "chrom": 12,
+      "bp_start": 69371558,
+      "bp_end": 69757409,
+      "realized_p": 3000,
+      "block_p": 21256
+    },
+    {
+      "prefix": "chr12_79000001_82000001",
+      "chrom": 12,
+      "bp_start": 80372480,
+      "bp_end": 80853424,
+      "realized_p": 3000,
+      "block_p": 17769
+    },
+    {
+      "prefix": "chr12_82000001_85000001",
+      "chrom": 12,
+      "bp_start": 83402609,
+      "bp_end": 83793028,
+      "realized_p": 3000,
+      "block_p": 21367
+    },
+    {
+      "prefix": "chr12_100000001_103000001",
+      "chrom": 12,
+      "bp_start": 101324824,
+      "bp_end": 101760635,
+      "realized_p": 3000,
+      "block_p": 19301
+    },
+    {
+      "prefix": "chr12_109000001_112000001",
+      "chrom": 12,
+      "bp_start": 110138834,
+      "bp_end": 110654389,
+      "realized_p": 3000,
+      "block_p": 17889
+    },
+    {
+      "prefix": "chr12_125000001_128000001",
+      "chrom": 12,
+      "bp_start": 126369405,
+      "bp_end": 126753977,
+      "realized_p": 3000,
+      "block_p": 25284
+    },
+    {
+      "prefix": "chr12_126000001_129000001",
+      "chrom": 12,
+      "bp_start": 127378874,
+      "bp_end": 127726192,
+      "realized_p": 3000,
+      "block_p": 26163
+    },
+    {
+      "prefix": "chr13_20000001_23000001",
+      "chrom": 13,
+      "bp_start": 21334169,
+      "bp_end": 21705375,
+      "realized_p": 3000,
+      "block_p": 23931
+    },
+    {
+      "prefix": "chr13_22000001_25000001",
+      "chrom": 13,
+      "bp_start": 23432133,
+      "bp_end": 23696527,
+      "realized_p": 3000,
+      "block_p": 26232
+    },
+    {
+      "prefix": "chr13_38000001_41000001",
+      "chrom": 13,
+      "bp_start": 39260922,
+      "bp_end": 39681615,
+      "realized_p": 3000,
+      "block_p": 22168
+    },
+    {
+      "prefix": "chr13_54000001_57000001",
+      "chrom": 13,
+      "bp_start": 55290181,
+      "bp_end": 55733291,
+      "realized_p": 3000,
+      "block_p": 19856
+    },
+    {
+      "prefix": "chr13_55000001_58000001",
+      "chrom": 13,
+      "bp_start": 56147254,
+      "bp_end": 56609497,
+      "realized_p": 3000,
+      "block_p": 19014
+    },
+    {
+      "prefix": "chr13_77000001_80000001",
+      "chrom": 13,
+      "bp_start": 78379263,
+      "bp_end": 78778874,
+      "realized_p": 3000,
+      "block_p": 20143
+    },
+    {
+      "prefix": "chr13_78000001_81000001",
+      "chrom": 13,
+      "bp_start": 79227075,
+      "bp_end": 79667935,
+      "realized_p": 3000,
+      "block_p": 19725
+    },
+    {
+      "prefix": "chr13_96000001_99000001",
+      "chrom": 13,
+      "bp_start": 97322202,
+      "bp_end": 97819643,
+      "realized_p": 3000,
+      "block_p": 19279
+    },
+    {
+      "prefix": "chr14_29000001_32000001",
+      "chrom": 14,
+      "bp_start": 30305171,
+      "bp_end": 30776800,
+      "realized_p": 3000,
+      "block_p": 18643
+    },
+    {
+      "prefix": "chr14_58000001_61000001",
+      "chrom": 14,
+      "bp_start": 59243520,
+      "bp_end": 59623224,
+      "realized_p": 3000,
+      "block_p": 19323
+    },
+    {
+      "prefix": "chr14_59000001_62000001",
+      "chrom": 14,
+      "bp_start": 60099668,
+      "bp_end": 60663420,
+      "realized_p": 3000,
+      "block_p": 18887
+    },
+    {
+      "prefix": "chr14_93000001_96000001",
+      "chrom": 14,
+      "bp_start": 94396777,
+      "bp_end": 94812686,
+      "realized_p": 3000,
+      "block_p": 23187
+    },
+    {
+      "prefix": "chr14_97000001_100000001",
+      "chrom": 14,
+      "bp_start": 98390882,
+      "bp_end": 98731078,
+      "realized_p": 3000,
+      "block_p": 23109
+    },
+    {
+      "prefix": "chr15_24000001_27000001",
+      "chrom": 15,
+      "bp_start": 25046951,
+      "bp_end": 25415825,
+      "realized_p": 3000,
+      "block_p": 28772
+    },
+    {
+      "prefix": "chr15_28000001_31000001",
+      "chrom": 15,
+      "bp_start": 29278227,
+      "bp_end": 29649331,
+      "realized_p": 3000,
+      "block_p": 16357
+    },
+    {
+      "prefix": "chr15_57000001_60000001",
+      "chrom": 15,
+      "bp_start": 58311207,
+      "bp_end": 58669097,
+      "realized_p": 3000,
+      "block_p": 22406
+    },
+    {
+      "prefix": "chr15_59000001_62000001",
+      "chrom": 15,
+      "bp_start": 60281445,
+      "bp_end": 60663115,
+      "realized_p": 3000,
+      "block_p": 21542
+    },
+    {
+      "prefix": "chr15_76000001_79000001",
+      "chrom": 15,
+      "bp_start": 77417854,
+      "bp_end": 77957311,
+      "realized_p": 3000,
+      "block_p": 19300
+    },
+    {
+      "prefix": "chr15_87000001_90000001",
+      "chrom": 15,
+      "bp_start": 88186383,
+      "bp_end": 88633050,
+      "realized_p": 3000,
+      "block_p": 23762
+    },
+    {
+      "prefix": "chr15_90000001_93000001",
+      "chrom": 15,
+      "bp_start": 91349740,
+      "bp_end": 91704167,
+      "realized_p": 3000,
+      "block_p": 23648
+    },
+    {
+      "prefix": "chr15_91000001_94000001",
+      "chrom": 15,
+      "bp_start": 92426113,
+      "bp_end": 92783389,
+      "realized_p": 3000,
+      "block_p": 25310
+    },
+    {
+      "prefix": "chr15_99000001_102000001",
+      "chrom": 15,
+      "bp_start": 100495172,
+      "bp_end": 100758385,
+      "realized_p": 3000,
+      "block_p": 26995
+    },
+    {
+      "prefix": "chr16_5000001_8000001",
+      "chrom": 16,
+      "bp_start": 6568792,
+      "bp_end": 6758340,
+      "realized_p": 3000,
+      "block_p": 39398
+    },
+    {
+      "prefix": "chr16_25000001_28000001",
+      "chrom": 16,
+      "bp_start": 26300916,
+      "bp_end": 26644134,
+      "realized_p": 3000,
+      "block_p": 22749
+    },
+    {
+      "prefix": "chr16_28000001_31000001",
+      "chrom": 16,
+      "bp_start": 29150945,
+      "bp_end": 29687110,
+      "realized_p": 3000,
+      "block_p": 14224
+    },
+    {
+      "prefix": "chr16_66000001_69000001",
+      "chrom": 16,
+      "bp_start": 67210439,
+      "bp_end": 67848847,
+      "realized_p": 3000,
+      "block_p": 16960
+    },
+    {
+      "prefix": "chr16_69000001_72000001",
+      "chrom": 16,
+      "bp_start": 70267997,
+      "bp_end": 70693394,
+      "realized_p": 3000,
+      "block_p": 18962
+    },
+    {
+      "prefix": "chr16_73000001_76000001",
+      "chrom": 16,
+      "bp_start": 74328030,
+      "bp_end": 74740249,
+      "realized_p": 3000,
+      "block_p": 23759
+    },
+    {
+      "prefix": "chr16_75000001_78000001",
+      "chrom": 16,
+      "bp_start": 76449793,
+      "bp_end": 76809533,
+      "realized_p": 3000,
+      "block_p": 27183
+    },
+    {
+      "prefix": "chr16_80000001_83000001",
+      "chrom": 16,
+      "bp_start": 81372899,
+      "bp_end": 81686315,
+      "realized_p": 3000,
+      "block_p": 32648
+    },
+    {
+      "prefix": "chr17_14000001_17000001",
+      "chrom": 17,
+      "bp_start": 15090438,
+      "bp_end": 15496343,
+      "realized_p": 3000,
+      "block_p": 23008
+    },
+    {
+      "prefix": "chr17_15000001_18000001",
+      "chrom": 17,
+      "bp_start": 16208719,
+      "bp_end": 16714796,
+      "realized_p": 3000,
+      "block_p": 20174
+    },
+    {
+      "prefix": "chr17_22000001_25000001",
+      "chrom": 17,
+      "bp_start": 22000027,
+      "bp_end": 22263000,
+      "realized_p": 2434,
+      "block_p": 2434
+    },
+    {
+      "prefix": "chr17_34000001_37000001",
+      "chrom": 17,
+      "bp_start": 35243454,
+      "bp_end": 35783565,
+      "realized_p": 3000,
+      "block_p": 17495
+    },
+    {
+      "prefix": "chr17_72000001_75000001",
+      "chrom": 17,
+      "bp_start": 73290985,
+      "bp_end": 73683461,
+      "realized_p": 3000,
+      "block_p": 23694
+    },
+    {
+      "prefix": "chr17_73000001_76000001",
+      "chrom": 17,
+      "bp_start": 74450019,
+      "bp_end": 74807190,
+      "realized_p": 3000,
+      "block_p": 24349
+    },
+    {
+      "prefix": "chr18_10000001_13000001",
+      "chrom": 18,
+      "bp_start": 11308673,
+      "bp_end": 11653547,
+      "realized_p": 3000,
+      "block_p": 24657
+    },
+    {
+      "prefix": "chr18_15000001_18000001",
+      "chrom": 18,
+      "bp_start": 15030348,
+      "bp_end": 15399463,
+      "realized_p": 3000,
+      "block_p": 3320
+    },
+    {
+      "prefix": "chr18_32000001_35000001",
+      "chrom": 18,
+      "bp_start": 33297159,
+      "bp_end": 33704271,
+      "realized_p": 3000,
+      "block_p": 18610
+    },
+    {
+      "prefix": "chr18_40000001_43000001",
+      "chrom": 18,
+      "bp_start": 41197217,
+      "bp_end": 41622841,
+      "realized_p": 3000,
+      "block_p": 19120
+    },
+    {
+      "prefix": "chr19_5000001_8000001",
+      "chrom": 19,
+      "bp_start": 6350435,
+      "bp_end": 6678030,
+      "realized_p": 3000,
+      "block_p": 25928
+    },
+    {
+      "prefix": "chr19_11000001_14000001",
+      "chrom": 19,
+      "bp_start": 12253978,
+      "bp_end": 12676637,
+      "realized_p": 3000,
+      "block_p": 21363
+    },
+    {
+      "prefix": "chr19_25000001_28000001",
+      "chrom": 19,
+      "bp_start": 27738519,
+      "bp_end": 27983154,
+      "realized_p": 3000,
+      "block_p": 3369
+    },
+    {
+      "prefix": "chr19_33000001_36000001",
+      "chrom": 19,
+      "bp_start": 34250523,
+      "bp_end": 34653849,
+      "realized_p": 3000,
+      "block_p": 23096
+    },
+    {
+      "prefix": "chr19_45000001_48000001",
+      "chrom": 19,
+      "bp_start": 46261762,
+      "bp_end": 46665921,
+      "realized_p": 3000,
+      "block_p": 21487
+    },
+    {
+      "prefix": "chr19_48000001_51000001",
+      "chrom": 19,
+      "bp_start": 49317098,
+      "bp_end": 49650873,
+      "realized_p": 3000,
+      "block_p": 24603
+    },
+    {
+      "prefix": "chr20_3000001_6000001",
+      "chrom": 20,
+      "bp_start": 4365285,
+      "bp_end": 4744291,
+      "realized_p": 3000,
+      "block_p": 23825
+    },
+    {
+      "prefix": "chr20_7000001_10000001",
+      "chrom": 20,
+      "bp_start": 8200504,
+      "bp_end": 8661351,
+      "realized_p": 3000,
+      "block_p": 21078
+    },
+    {
+      "prefix": "chr20_9000001_12000001",
+      "chrom": 20,
+      "bp_start": 10341371,
+      "bp_end": 10784504,
+      "realized_p": 3000,
+      "block_p": 20751
+    },
+    {
+      "prefix": "chr20_18000001_21000001",
+      "chrom": 20,
+      "bp_start": 19178976,
+      "bp_end": 19585352,
+      "realized_p": 3000,
+      "block_p": 21167
+    },
+    {
+      "prefix": "chr20_30000001_33000001",
+      "chrom": 20,
+      "bp_start": 31278375,
+      "bp_end": 31689368,
+      "realized_p": 3000,
+      "block_p": 17251
+    },
+    {
+      "prefix": "chr20_43000001_46000001",
+      "chrom": 20,
+      "bp_start": 44336370,
+      "bp_end": 44722414,
+      "realized_p": 3000,
+      "block_p": 20427
+    },
+    {
+      "prefix": "chr20_50000001_53000001",
+      "chrom": 20,
+      "bp_start": 51291408,
+      "bp_end": 51732549,
+      "realized_p": 3000,
+      "block_p": 22280
+    },
+    {
+      "prefix": "chr21_19000001_22000001",
+      "chrom": 21,
+      "bp_start": 20364211,
+      "bp_end": 20706386,
+      "realized_p": 3000,
+      "block_p": 25209
+    },
+    {
+      "prefix": "chr21_28000001_31000001",
+      "chrom": 21,
+      "bp_start": 29216558,
+      "bp_end": 29552934,
+      "realized_p": 3000,
+      "block_p": 22452
+    },
+    {
+      "prefix": "chr22_34000001_37000001",
+      "chrom": 22,
+      "bp_start": 35228980,
+      "bp_end": 35594672,
+      "realized_p": 3000,
+      "block_p": 24194
+    },
+    {
+      "prefix": "chr22_49000001_52000001",
+      "chrom": 22,
+      "bp_start": 49770635,
+      "bp_end": 50062894,
+      "realized_p": 3000,
+      "block_p": 23250
+    }
+  ]
+}

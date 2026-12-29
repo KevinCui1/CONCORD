@@ -1,0 +1,25 @@
+{
+  "schema_version": "concord-evaluation-events-v1",
+  "split_manifest": "config/frozen_locus_split.json",
+  "split_manifest_sha256": "104a05144a3c939cacee4f9afc88cd7b233dcb7cc4e139fb28ff05de2e728fbb",
+  "events": [
+    {
+      "event_id": "M4.1-exact-artifact-evaluation",
+      "sequence": 1,
+      "population_role": "final",
+      "action": "evaluated_without_refitting",
+      "n_loci": 40,
+      "result_path": "results/studies/M4.1_sealed_final_eval/sealed_final_results.json",
+      "result_sha256": "2bc67c88b5edecf2e15cfc4c9653480e065b64ac72cbbe571de09ef1157cf226"
+    },
+    {
+      "event_id": "two-cell-heldout-evaluation",
+      "sequence": 2,
+      "population_role": "final",
+      "action": "evaluated_without_refitting",
+      "n_loci": 40,
+      "result_path": "results/saturation/heldout_two_cell_recalibration.json",
+      "result_sha256": "267ca3844f47f1219b62e8273516e037379211e765ef6dd63b9141860b837320"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "status": "done",
+  "rule": "lower-median window-span locus within each of 3 LD-density tertiles (tertiles by realized mean_abs_offdiag_R)",
+  "probe_loci": [
+    {
+      "prefix": "chr5_73000001_76000001",
+      "density_tertile": 0,
+      "mean_abs_offdiag_R": 0.050083480123744764,
+      "window_span_bp": 349309
+    },
+    {
+      "prefix": "chr4_154000001_157000001",
+      "density_tertile": 1,
+      "mean_abs_offdiag_R": 0.06811158159742327,
+      "window_span_bp": 411148
+    },
+    {
+      "prefix": "chr10_55000001_58000001",
+      "density_tertile": 2,
+      "mean_abs_offdiag_R": 0.08101218426308093,
+      "window_span_bp": 413640
+    }
+  ],
+  "primary_z": 5.0,
+  "reps": 50,
+  "N": 100000,
+  "band": [
+    0.35,
+    0.9
+  ],
+  "susie_family": [
+    "susie_rss",
+    "susie_inf"
+  ],
+  "probe_constraint": "coverage was not consulted during the initial beta probe; only power-at-PIP>=0.9 was computed. No cross-method difference was computed.",
+  "base_seed": 20260604,
+  "z_power_tables": {
+    "5.0": {
+      "pooled": {
+        "susie_rss": 0.08,
+        "susie_inf": 0.08,
+        "rsparsepro": 0.08666666666666667
+      },
+      "per_locus": {
+        "chr5_73000001_76000001": {
+          "power": {
+            "susie_rss": 0.06,
+            "susie_inf": 0.06,
+            "rsparsepro": 0.06
+          },
+          "match_rate": 1.0
+        },
+        "chr4_154000001_157000001": {
+          "power": {
+            "susie_rss": 0.12,
+            "susie_inf": 0.12,
+            "rsparsepro": 0.12
+          },
+          "match_rate": 1.0
+        },
+        "chr10_55000001_58000001": {
+          "power": {
+            "susie_rss": 0.06,
+            "susie_inf": 0.06,
+            "rsparsepro": 0.08
+          },
+          "match_rate": 1.0
+        }
+      }
+    },
+    "5.5": {
+      "pooled": {
+        "susie_rss": 0.05333333333333334,
+        "susie_inf": 0.05333333333333334,
+        "rsparsepro": 0.06666666666666667
+      },
+      "per_locus": {
+        "chr5_73000001_76000001": {
+          "power": {
+            "susie_rss": 0.1,
+            "susie_inf": 0.1,
+            "rsparsepro": 0.12
+          },
+          "match_rate": 1.0
+        },
+        "chr4_154000001_157000001": {
+          "power": {
+            "susie_rss": 0.02,
+            "susie_inf": 0.04,
+            "rsparsepro": 0.04
+          },
+          "match_rate": 1.0
+        },
+        "chr10_55000001_58000001": {
+          "power": {
+            "susie_rss": 0.04,
+            "susie_inf": 0.02,
+            "rsparsepro": 0.04
+          },
+          "match_rate": 1.0
+        }
+      }
+    }
+  },
+  "frozen_z": 8.0,
+  "frozen_beta": 0.02529822128134703,
+  "elapsed_s": 7317.1,
+  "resolution": {
+    "methodological_change_ref": "G1b operating-point change (expected causal z 5 -> 8)",
+    "ladder": [
+      6.0,
+      8.0,
+      11.0,
+      14.0
+    ],
+    "selection_criterion": "smallest z with SuSiE-family CS-emission >= 0.90 (effect_scan.json)",
+    "chosen_z": 8.0,
+    "frozen_beta": 0.02529822128134703,
+    "scan_row_at_chosen_z": {
+      "susie_inf": {
+        "emit": 1.0,
+        "uncond_cov": 0.9666666666666667,
+        "cond_cov": 0.9666666666666667
+      },
+      "rsparsepro": {
+        "emit": 1.0,
+        "uncond_cov": 0.9666666666666667,
+        "cond_cov": 0.9666666666666667
+      }
+    },
+    "diagnostic_status": "A coverage diagnostic was run before the final z selection. CS emission directly affects the unconditional coverage metric, so the final z=8 choice is post-diagnostic. At z=8, emission is approximately 1 and unconditional and conditional coverage coincide (~0.967, unsaturated).",
+    "sequence_disclosed": "Initial z=5.0 operating point (power-at-PIP>=0.9 band [0.35,0.90]) -> band not attained because of LD-limited PIP resolution -> coverage diagnostic (conditional coverage 0.91-0.95 with 16-39% zero-CS replicates) -> effect-scan ladder {6,8,11,14} using CS emission >= 0.90 -> final z=8.",
+    "interpretation_scope": "G1b at z=8 evaluates harness calibration at a strong signal (chi2=64) on the matched-LD anchor and ~3k-SNP sub-block windows. Calibration at moderate power and abstention behavior are separate M2 observables."
+  }
+}

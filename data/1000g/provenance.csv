@@ -1,0 +1,4 @@
+artifact,url,size_bytes,sha256,n_samples,downloaded_utc
+integrated_call_samples_v3.20130502.ALL.panel,http://ftp.1000genomes.ebi.ac.uk/vol1/ftp/release/20130502/integrated_call_samples_v3.20130502.ALL.panel,55156,b4023dc6ee2d62ee89c8d4d347db4d348e65518d66d346574cdae7a4bbd76858,2504,2026-06-15T15:28:12+00:00
+samples.eur.txt,(derived from panel),4024,e9773545636380bb9962eeffab8dfbafd05e132a547a61dfde2b90a44a2e67d3,503,2026-06-15T15:28:12+00:00
+samples.mixed.txt,(derived from panel),7936,e168fc91dcf96e334b08780b17c8e68bbe52ffaa73815773b4c5d41f46f46683,992,2026-06-15T15:28:12+00:00

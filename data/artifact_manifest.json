@@ -1,0 +1,468 @@
+{
+  "schema_version": "concord-artifact-manifest-v1",
+  "artifacts": [
+    {
+      "id": "frozen-locus-split-v1",
+      "path": "config/frozen_locus_split.json",
+      "role": "analysis configuration",
+      "media_type": "application/json",
+      "byte_size": 19774,
+      "sha256": "104a05144a3c939cacee4f9afc88cd7b233dcb7cc4e139fb28ff05de2e728fbb",
+      "license": "CC-BY-4.0",
+      "source_version": "concord-frozen-locus-split-v1",
+      "generator_command": "python -m concord.audit.frozen_split --manifest results/studies/M2.0_stress_benchmark/manifest.json --out results/work/frozen_locus_split.json",
+      "configuration_sha256": "ea1a4495b5139326114d8d17469d01bdd75269ad526394bef425930f862423ea",
+      "environment": "env/concord-selector.lock.yml",
+      "related_claims": [
+        "split-roles",
+        "development-final-separation"
+      ]
+    },
+    {
+      "id": "features-v1",
+      "path": "data/derived/features.parquet",
+      "role": "derived diagnostic feature table",
+      "media_type": "application/vnd.apache.parquet",
+      "byte_size": 401778,
+      "sha256": "2eee9cff6dc62135817dc3cc805c5ae2a98d1d91b1fc8071469b55230d45834f",
+      "license": "CC-BY-4.0",
+      "source_version": "M3.0 feature allowlist m3.v1",
+      "generator_command": "python -m concord.features.build_table --out data/derived/features.parquet",
+      "configuration_sha256": "ea1a4495b5139326114d8d17469d01bdd75269ad526394bef425930f862423ea",
+      "environment": "env/concord-selector.lock.yml",
+      "related_claims": [
+        "g3-selector-negative-result",
+        "leakage-control"
+      ]
+    },
+    {
+      "id": "labels-v1",
+      "path": "data/derived/labels.parquet",
+      "role": "derived benchmark label table",
+      "media_type": "application/vnd.apache.parquet",
+      "byte_size": 219358,
+      "sha256": "622b95a1191a2dd7c9cc8b4f5e7b8cfbf01483b82c15d39043b166868d292b37",
+      "license": "CC-BY-4.0",
+      "source_version": "M3.0 labels v1",
+      "generator_command": "python -m concord.selector.labels --out data/derived/labels.parquet",
+      "configuration_sha256": "ea1a4495b5139326114d8d17469d01bdd75269ad526394bef425930f862423ea",
+      "environment": "env/concord-selector.lock.yml",
+      "related_claims": [
+        "g3-selector-negative-result"
+      ]
+    },
+    {
+      "id": "trust-table-v1",
+      "path": "data/derived/trust_table.parquet",
+      "role": "model training and evaluation table",
+      "media_type": "application/vnd.apache.parquet",
+      "byte_size": 14821210,
+      "sha256": "d562cc322c0349a235a1aa7726607c2a7efb1e66677491649afd9ecc2c76cae4",
+      "license": "CC-BY-4.0",
+      "source_version": "M4.0 trust table v1",
+      "generator_command": "python -m concord.trust.build_trust_table --out data/derived/trust_table.parquet",
+      "configuration_sha256": "ea1a4495b5139326114d8d17469d01bdd75269ad526394bef425930f862423ea",
+      "environment": "env/concord-selector.lock.yml",
+      "related_claims": [
+        "trust-development-calibration",
+        "resolve-development-calibration",
+        "negative-target-audits"
+      ]
+    },
+    {
+      "id": "realdata-method-rows-v1",
+      "path": "results/realdata/realdata_method_rows.parquet",
+      "role": "real-data method output table",
+      "media_type": "application/vnd.apache.parquet",
+      "byte_size": 135426,
+      "sha256": "667f72b389fc045656176db07fc601620b4b14f114f6a4b68bab689c02459424",
+      "license": "CC-BY-4.0",
+      "source_version": "Pan-UKBB EUR analysis v1",
+      "generator_command": "python -m analysis.realdata.run_realdata --workers 5",
+      "configuration_sha256": "ea1a4495b5139326114d8d17469d01bdd75269ad526394bef425930f862423ea",
+      "environment": "env/concord-selector.lock.yml",
+      "related_claims": [
+        "pan-ukbb-descriptive-consistency"
+      ],
+      "provenance_note": "Historical real-data run. New outputs go to results/work/."
+    },
+    {
+      "id": "realdata-predictions-v1",
+      "path": "results/realdata/realdata_predictions.parquet",
+      "role": "real-data calibrated score table",
+      "media_type": "application/vnd.apache.parquet",
+      "byte_size": 142682,
+      "sha256": "6d6148afba619b3b870bcbe9166cdd9a5b72862a440f8377673e4d3b62114994",
+      "license": "CC-BY-4.0",
+      "source_version": "Pan-UKBB EUR analysis v1",
+      "generator_command": "python -m analysis.realdata.evaluate_g5",
+      "configuration_sha256": "104a05144a3c939cacee4f9afc88cd7b233dcb7cc4e139fb28ff05de2e728fbb",
+      "environment": "env/concord-selector.lock.yml",
+      "related_claims": [
+        "pan-ukbb-descriptive-consistency"
+      ],
+      "provenance_note": "Historical real-data run. New outputs go to results/work/."
+    },
+    {
+      "id": "realdata-locus-log-v1",
+      "path": "results/realdata/realdata_locus_log.parquet",
+      "role": "real-data processing audit table",
+      "media_type": "application/vnd.apache.parquet",
+      "byte_size": 19871,
+      "sha256": "e80a63204bdee7f0ecd4d4b5976100bd11de72f1aeaca88d7cb8087068d249d8",
+      "license": "CC-BY-4.0",
+      "source_version": "Pan-UKBB EUR analysis v1",
+      "generator_command": "python -m analysis.realdata.run_realdata --workers 5",
+      "configuration_sha256": "ea1a4495b5139326114d8d17469d01bdd75269ad526394bef425930f862423ea",
+      "environment": "env/concord-selector.lock.yml",
+      "related_claims": [
+        "pan-ukbb-analysis-denominators"
+      ],
+      "provenance_note": "Historical real-data run. New outputs go to results/work/."
+    },
+    {
+      "id": "concord-trust-model-v1",
+      "path": "src/concord/artifacts/concord_trust.joblib",
+      "role": "release-runtime serialization of trained model",
+      "media_type": "application/octet-stream",
+      "byte_size": 156257,
+      "sha256": "15e98c0d4ec9da4d2c5e6cea75222055e03fef0899178245542255e6ed2e7ea7",
+      "license": "CC-BY-4.0",
+      "source_version": "CONCORD model artifact v0.1.0",
+      "generator_command": "python -m workflow.migrate_model_namespace --legacy-dir results/evaluated_artifacts --output-dir results/work/migration --record results/work/migration.json",
+      "configuration_sha256": "104a05144a3c939cacee4f9afc88cd7b233dcb7cc4e139fb28ff05de2e728fbb",
+      "environment": "env/concord-selector.lock.yml",
+      "related_claims": [
+        "trust-exact-artifact-evaluation"
+      ]
+    },
+    {
+      "id": "concord-resolve-model-v1",
+      "path": "src/concord/artifacts/concord_resolve.joblib",
+      "role": "release-runtime serialization of trained model",
+      "media_type": "application/octet-stream",
+      "byte_size": 156030,
+      "sha256": "cd26f2dc397d9733abf271f4ce1eea8171280f33626ac0cbc9df26b4e50771cb",
+      "license": "CC-BY-4.0",
+      "source_version": "CONCORD model artifact v0.1.0",
+      "generator_command": "python -m workflow.migrate_model_namespace --legacy-dir results/evaluated_artifacts --output-dir results/work/migration --record results/work/migration.json",
+      "configuration_sha256": "104a05144a3c939cacee4f9afc88cd7b233dcb7cc4e139fb28ff05de2e728fbb",
+      "environment": "env/concord-selector.lock.yml",
+      "related_claims": [
+        "resolve-exact-artifact-evaluation"
+      ]
+    },
+    {
+      "id": "concord-trust-evaluated-serialization-v1",
+      "path": "results/evaluated_artifacts/concord_trust.joblib",
+      "role": "immutable model bytes used for recorded evaluations",
+      "media_type": "application/octet-stream",
+      "byte_size": 369151,
+      "sha256": "cd64b5818b5d499548f0a8409380d0535ae8d38d7445883a0893f85411408b67",
+      "license": "CC-BY-4.0",
+      "source_version": "CONCORD evaluated model artifact v1",
+      "configuration_sha256": "104a05144a3c939cacee4f9afc88cd7b233dcb7cc4e139fb28ff05de2e728fbb",
+      "environment": "env/concord-selector.lock.yml",
+      "related_claims": [
+        "trust-exact-artifact-evaluation"
+      ],
+      "provenance_note": "Original evaluated serialization retained byte for byte. Training in the public package produces new objects under the concord namespace."
+    },
+    {
+      "id": "concord-resolve-evaluated-serialization-v1",
+      "path": "results/evaluated_artifacts/concord_resolve.joblib",
+      "role": "immutable model bytes used for recorded evaluations",
+      "media_type": "application/octet-stream",
+      "byte_size": 363704,
+      "sha256": "900fdebba3e9d7f3a895abf1075ae8259d807ddfbb6b115c5b2d3ee04459f6c2",
+      "license": "CC-BY-4.0",
+      "source_version": "CONCORD evaluated model artifact v1",
+      "configuration_sha256": "104a05144a3c939cacee4f9afc88cd7b233dcb7cc4e139fb28ff05de2e728fbb",
+      "environment": "env/concord-selector.lock.yml",
+      "related_claims": [
+        "resolve-exact-artifact-evaluation"
+      ],
+      "provenance_note": "Original evaluated serialization retained byte for byte. Training in the public package produces new objects under the concord namespace."
+    },
+    {
+      "id": "model-serialization-migration-v1",
+      "path": "config/model_serialization_migration.json",
+      "role": "equivalence record between evaluated and release-runtime model serializations",
+      "media_type": "application/json",
+      "byte_size": 955,
+      "sha256": "92c143afe891d797d7fe16b98b97e1fca0e2af711a65c98d077b9b5f9bba2d4c",
+      "license": "CC-BY-4.0",
+      "source_version": "CONCORD namespace migration v1",
+      "generator_command": "python -m workflow.migrate_model_namespace --legacy-dir results/evaluated_artifacts --output-dir results/work/migration --record results/work/migration.json",
+      "configuration_sha256": "104a05144a3c939cacee4f9afc88cd7b233dcb7cc4e139fb28ff05de2e728fbb",
+      "environment": "env/concord-selector.lock.yml",
+      "related_claims": [
+        "trust-exact-artifact-evaluation",
+        "resolve-exact-artifact-evaluation"
+      ]
+    },
+    {
+      "id": "m4.1-exact-artifact-results",
+      "path": "results/studies/M4.1_sealed_final_eval/sealed_final_results.json",
+      "role": "immutable evaluation event result",
+      "media_type": "application/json",
+      "byte_size": 7316,
+      "sha256": "2bc67c88b5edecf2e15cfc4c9653480e065b64ac72cbbe571de09ef1157cf226",
+      "license": "CC-BY-4.0",
+      "source_version": "M4.1 exact-artifact evaluation v1",
+      "generator_command": "python -m concord.audit.sealed_final_eval --out results/work/heldout_heads.json",
+      "configuration_sha256": "104a05144a3c939cacee4f9afc88cd7b233dcb7cc4e139fb28ff05de2e728fbb",
+      "environment": "env/concord-selector.lock.yml",
+      "related_claims": [
+        "trust-exact-artifact-evaluation",
+        "resolve-exact-artifact-evaluation"
+      ]
+    },
+    {
+      "id": "multicausal-production-summary-v1",
+      "path": "results/studies/M2.4_multicausal_production/production_summary.json",
+      "role": "compact multi-causal reduction input",
+      "media_type": "application/json",
+      "byte_size": 4983,
+      "sha256": "ec086be4d49f7926b2db5600acd1d3cb5b3d5b402d6131114be5a5b1022f2d4b",
+      "license": "CC-BY-4.0",
+      "source_version": "DGP-v2 production reduction v1",
+      "configuration_sha256": "05a7e462f95a09b67739db28f769ce859957d8cd44ab2b388419494eedc23300",
+      "environment": "workflow/cluster/locks/conda-linux-64.lock",
+      "related_claims": [
+        "multicausal-campaign-completeness"
+      ],
+      "provenance_note": "Recorded summary from the original multi-causal campaign. The original worker outputs are external."
+    },
+    {
+      "id": "multicausal-gate-results-v1",
+      "path": "results/studies/M2.5_multicausal_gate_adjudication/gate_results.json",
+      "role": "multi-causal claim decision table",
+      "media_type": "application/json",
+      "byte_size": 2697,
+      "sha256": "a01f8f3bb48d4f194c32954e2f7d96ad00236caa4adc7265f1fb19a0066386c9",
+      "license": "CC-BY-4.0",
+      "source_version": "M2.5 gate adjudication v1",
+      "generator_command": "python -m workflow.cluster.eval_dgpv2_reduce --eval-dir results/work/eval --out-dir results/work/multicausal --production-summary results/studies/M2.4_multicausal_production/production_summary.json",
+      "configuration_sha256": "05a7e462f95a09b67739db28f769ce859957d8cd44ab2b388419494eedc23300",
+      "environment": "env/concord-selector.lock.yml",
+      "related_claims": [
+        "multicausal-scope-boundary",
+        "multicausal-divergence"
+      ]
+    },
+    {
+      "id": "per-run-diagnostics-v1",
+      "path": "data/derived/per_run_diagnostics.parquet",
+      "role": "development per-run diagnostics, including failures",
+      "media_type": "application/vnd.apache.parquet",
+      "byte_size": 5460000,
+      "sha256": "5399dfa3745f6262cca72c157ad35329ff20b37f1faed73eb145926d21e572ac",
+      "license": "CC-BY-4.0",
+      "source_version": "ICIIBMS 2026",
+      "generator_command": "python -m analysis.saturation.diagnostics --reps 50",
+      "configuration_sha256": "104a05144a3c939cacee4f9afc88cd7b233dcb7cc4e139fb28ff05de2e728fbb",
+      "environment": "env/paper.txt",
+      "related_claims": [
+        "saturation-by-method",
+        "pair-block-attribution",
+        "two-cell-development"
+      ]
+    },
+    {
+      "id": "two-cell-v1",
+      "path": "src/concord/artifacts/two_cell.json",
+      "role": "breakpoints reconstructed from the development rows",
+      "media_type": "application/json",
+      "byte_size": 34966,
+      "sha256": "a97aab6e1a0a3c26593be1e89e6c426f9a5f0a9680337ca6d11104a2439aba87",
+      "license": "CC-BY-4.0",
+      "source_version": "ICIIBMS 2026",
+      "generator_command": "python -m analysis.saturation.heldout",
+      "configuration_sha256": "104a05144a3c939cacee4f9afc88cd7b233dcb7cc4e139fb28ff05de2e728fbb",
+      "environment": "env/paper.txt",
+      "related_claims": [
+        "two-cell-heldout"
+      ]
+    },
+    {
+      "id": "confidence-ladder-v1",
+      "path": "results/saturation/confidence_ladder.json",
+      "role": "paper evidence and reproducibility checks",
+      "media_type": "application/json",
+      "byte_size": 1897,
+      "sha256": "d616de0715385e5d9cb614380c7b4514607da7211b94f8fc9b610e0356092d2c",
+      "license": "CC-BY-4.0",
+      "source_version": "ICIIBMS 2026",
+      "generator_command": "python -m analysis.saturation.ladder",
+      "configuration_sha256": "104a05144a3c939cacee4f9afc88cd7b233dcb7cc4e139fb28ff05de2e728fbb",
+      "environment": "env/paper.txt",
+      "related_claims": [
+        "saturation-by-method"
+      ]
+    },
+    {
+      "id": "saturation-restricted-v1",
+      "path": "results/saturation/saturation_restricted.json",
+      "role": "paper evidence and reproducibility checks",
+      "media_type": "application/json",
+      "byte_size": 49812,
+      "sha256": "cf8640944b23747153419df315f2e8d0f503bcb0002c2e505b3ae9088804f61e",
+      "license": "CC-BY-4.0",
+      "source_version": "ICIIBMS 2026",
+      "generator_command": "python -m analysis.saturation.attribution",
+      "configuration_sha256": "104a05144a3c939cacee4f9afc88cd7b233dcb7cc4e139fb28ff05de2e728fbb",
+      "environment": "env/paper.txt",
+      "related_claims": [
+        "pair-block-attribution"
+      ]
+    },
+    {
+      "id": "saturation-flag-baselines-v1",
+      "path": "results/saturation/saturation_flag_baselines.json",
+      "role": "paper evidence and reproducibility checks",
+      "media_type": "application/json",
+      "byte_size": 59210,
+      "sha256": "326e0a90d27050a20877205bf78dd06a8e9f051fc5471d0a9db4173d605d6bc7",
+      "license": "CC-BY-4.0",
+      "source_version": "ICIIBMS 2026",
+      "generator_command": "python -m analysis.saturation.baselines",
+      "configuration_sha256": "104a05144a3c939cacee4f9afc88cd7b233dcb7cc4e139fb28ff05de2e728fbb",
+      "environment": "env/paper.txt",
+      "related_claims": [
+        "two-cell-development"
+      ]
+    },
+    {
+      "id": "heldout-two-cell-recalibration-v1",
+      "path": "results/saturation/heldout_two_cell_recalibration.json",
+      "role": "paper evidence and reproducibility checks",
+      "media_type": "application/json",
+      "byte_size": 6305,
+      "sha256": "267ca3844f47f1219b62e8273516e037379211e765ef6dd63b9141860b837320",
+      "license": "CC-BY-4.0",
+      "source_version": "ICIIBMS 2026",
+      "generator_command": "python -m analysis.saturation.heldout --bootstrap",
+      "configuration_sha256": "104a05144a3c939cacee4f9afc88cd7b233dcb7cc4e139fb28ff05de2e728fbb",
+      "environment": "env/paper.txt",
+      "related_claims": [
+        "two-cell-heldout"
+      ]
+    },
+    {
+      "id": "summary-v1",
+      "path": "results/saturation/summary.json",
+      "role": "paper evidence and reproducibility checks",
+      "media_type": "application/json",
+      "byte_size": 10853,
+      "sha256": "4f25dce19cd9b46cbadb7d6e6e01808536d28b65787120efe69c137aebb34ab8",
+      "license": "CC-BY-4.0",
+      "source_version": "ICIIBMS 2026",
+      "generator_command": "python -m analysis.saturation.summary",
+      "configuration_sha256": "104a05144a3c939cacee4f9afc88cd7b233dcb7cc4e139fb28ff05de2e728fbb",
+      "environment": "env/paper.txt",
+      "related_claims": [
+        "realdata-saturation"
+      ]
+    },
+    {
+      "id": "fig02-data-v1",
+      "path": "results/displays/fig02_data.csv",
+      "role": "display data",
+      "media_type": "text/csv",
+      "byte_size": 1030,
+      "sha256": "590a6310173962713acebbcd9ddc672074256541da40f7d88324cb5671035f23",
+      "license": "CC-BY-4.0",
+      "source_version": "ICIIBMS 2026",
+      "generator_command": "python -m figures.make_all fig02",
+      "configuration_sha256": "104a05144a3c939cacee4f9afc88cd7b233dcb7cc4e139fb28ff05de2e728fbb",
+      "environment": "env/paper.txt",
+      "related_claims": [
+        "g2-single-causal-divergence",
+        "multicausal-scope-boundary"
+      ]
+    },
+    {
+      "id": "fig03-data-v1",
+      "path": "results/displays/fig03_data.csv",
+      "role": "display data",
+      "media_type": "text/csv",
+      "byte_size": 299,
+      "sha256": "655e74ef170051ce7d4f3e5019914857f242b4ae3fa1b4a65089e2084a2171e3",
+      "license": "CC-BY-4.0",
+      "source_version": "ICIIBMS 2026",
+      "generator_command": "python -m figures.make_all fig03",
+      "configuration_sha256": "104a05144a3c939cacee4f9afc88cd7b233dcb7cc4e139fb28ff05de2e728fbb",
+      "environment": "env/paper.txt",
+      "related_claims": [
+        "saturation-by-method"
+      ]
+    },
+    {
+      "id": "fig04-data-v1",
+      "path": "results/displays/fig04_data.csv",
+      "role": "display data",
+      "media_type": "text/csv",
+      "byte_size": 9911,
+      "sha256": "3975dcd26910d77e17d5399d89f599f3543911469c3901a6ca979e852e14c6ed",
+      "license": "CC-BY-4.0",
+      "source_version": "ICIIBMS 2026",
+      "generator_command": "python -m figures.make_all fig04",
+      "configuration_sha256": "104a05144a3c939cacee4f9afc88cd7b233dcb7cc4e139fb28ff05de2e728fbb",
+      "environment": "env/paper.txt",
+      "related_claims": [
+        "trust-development-calibration",
+        "trust-exact-artifact-evaluation"
+      ]
+    },
+    {
+      "id": "table01-data-v1",
+      "path": "results/displays/table01_data.csv",
+      "role": "display data",
+      "media_type": "text/csv",
+      "byte_size": 5640,
+      "sha256": "3b929dbc994c1b18976a30991906fc2b9f4b558451411fe803870339bbc54bd0",
+      "license": "CC-BY-4.0",
+      "source_version": "ICIIBMS 2026",
+      "generator_command": "python -m figures.make_all table01",
+      "configuration_sha256": "104a05144a3c939cacee4f9afc88cd7b233dcb7cc4e139fb28ff05de2e728fbb",
+      "environment": "env/paper.txt",
+      "related_claims": [
+        "split-roles"
+      ]
+    },
+    {
+      "id": "table02-data-v1",
+      "path": "results/displays/table02_data.csv",
+      "role": "display data",
+      "media_type": "text/csv",
+      "byte_size": 993,
+      "sha256": "cc64bee0de58d722a64d54aa3a2b784c96cb67ea1c0d72a8c74e40872f59fbdb",
+      "license": "CC-BY-4.0",
+      "source_version": "ICIIBMS 2026",
+      "generator_command": "python -m figures.make_all table02",
+      "configuration_sha256": "104a05144a3c939cacee4f9afc88cd7b233dcb7cc4e139fb28ff05de2e728fbb",
+      "environment": "env/paper.txt",
+      "related_claims": [
+        "pair-block-attribution"
+      ]
+    },
+    {
+      "id": "table03-data-v1",
+      "path": "results/displays/table03_data.csv",
+      "role": "display data",
+      "media_type": "text/csv",
+      "byte_size": 2031,
+      "sha256": "bda78cac121424e79f2efa93aea2f45074128c874a125a4a952dc3ab4d721bf6",
+      "license": "CC-BY-4.0",
+      "source_version": "ICIIBMS 2026",
+      "generator_command": "python -m figures.make_all table03",
+      "configuration_sha256": "104a05144a3c939cacee4f9afc88cd7b233dcb7cc4e139fb28ff05de2e728fbb",
+      "environment": "env/paper.txt",
+      "related_claims": [
+        "two-cell-development",
+        "two-cell-heldout"
+      ]
+    }
+  ]
+}
